@@ -1,0 +1,4374 @@
+{
+ "states": [
+  {
+   "id": "west-bengal",
+   "name": "West Bengal",
+   "type": "state",
+   "formed": "1947-08-15",
+   "formedText": "Created on 15 August 1947 from the western part of the Bengal Province when Bengal was partitioned under the Indian Independence Act, 1947. It became a Part A State under the Constitution in 1950.",
+   "act": "Indian Independence Act, 1947",
+   "predecessors": [],
+   "capital": "Kolkata",
+   "seats": {
+    "assembly": 294,
+    "lokSabha": 42
+   },
+   "cms": [
+    {
+     "name": "Prafulla Chandra Ghosh",
+     "wd": "Q7237579",
+     "party": "inc",
+     "from": "1947-08-15",
+     "to": "1948-01-23",
+     "unit": null,
+     "acting": false,
+     "note": "Premier of West Bengal (the title used until 26 January 1950)"
+    },
+    {
+     "name": "Bidhan Chandra Roy",
+     "wd": "Q2901773",
+     "party": "inc",
+     "from": "1948-01-23",
+     "to": "1962-07-01",
+     "unit": null,
+     "acting": false,
+     "note": "Styled Premier until 26 January 1950; died in office"
+    },
+    {
+     "name": "Prafulla Chandra Sen",
+     "wd": "Q7237582",
+     "party": "inc",
+     "from": "1962-07-02",
+     "to": "1962-07-09",
+     "unit": null,
+     "acting": true,
+     "note": "Discharged the functions of Chief Minister after B. C. Roy's death, pending his election as Congress legislature party leader"
+    },
+    {
+     "name": "Prafulla Chandra Sen",
+     "wd": "Q7237582",
+     "party": "inc",
+     "from": "1962-07-09",
+     "to": "1967-03-01",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Ajoy Mukherjee",
+     "wd": "Q3347922",
+     "party": "bc",
+     "from": "1967-03-01",
+     "to": "1967-11-21",
+     "unit": null,
+     "acting": false,
+     "note": "United Front coalition government"
+    },
+    {
+     "name": "Prafulla Chandra Ghosh",
+     "wd": "Q7237579",
+     "party": "ind",
+     "from": "1967-11-21",
+     "to": "1968-02-20",
+     "unit": null,
+     "acting": false,
+     "note": "Led the Progressive Democratic Front government with Congress support"
+    },
+    {
+     "name": "Ajoy Mukherjee",
+     "wd": "Q3347922",
+     "party": "bc",
+     "from": "1969-02-25",
+     "to": "1970-07-30",
+     "unit": null,
+     "acting": false,
+     "note": "United Front coalition government"
+    },
+    {
+     "name": "Ajoy Mukherjee",
+     "wd": "Q3347922",
+     "party": "bc",
+     "from": "1971-04-02",
+     "to": "1971-06-29",
+     "unit": null,
+     "acting": false,
+     "note": "Democratic Coalition government"
+    },
+    {
+     "name": "Siddhartha Shankar Ray",
+     "wd": "Q983457",
+     "party": "incr",
+     "from": "1972-03-20",
+     "to": "1977-04-30",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Jyoti Basu",
+     "wd": "Q335284",
+     "party": "cpim",
+     "from": "1977-06-21",
+     "to": "2000-11-06",
+     "unit": null,
+     "acting": false,
+     "note": "Left Front government"
+    },
+    {
+     "name": "Buddhadeb Bhattacharjee",
+     "wd": "Q1000836",
+     "party": "cpim",
+     "from": "2000-11-06",
+     "to": "2011-05-20",
+     "unit": null,
+     "acting": false,
+     "note": "Left Front government"
+    },
+    {
+     "name": "Mamata Banerjee",
+     "wd": "Q465041",
+     "party": "aitc",
+     "from": "2011-05-20",
+     "to": "2026-05-07",
+     "unit": null,
+     "acting": false,
+     "note": "Ceased to hold office when the Governor dissolved the Legislative Assembly on 7 May 2026 after the 2026 election results; according to news reports she had declined to resign"
+    },
+    {
+     "name": "Suvendu Adhikari",
+     "wd": "Q7650495",
+     "party": "bjp",
+     "from": "2026-05-09",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "C. Rajagopalachari",
+     "wd": "Q378404",
+     "from": "1947-08-15",
+     "to": "1948-06-21",
+     "acting": false,
+     "title": "Governor",
+     "note": "Left to become Governor-General of India"
+    },
+    {
+     "name": "Kailash Nath Katju",
+     "wd": "Q6347919",
+     "from": "1948-06-21",
+     "to": "1951-11-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Harendra Coomar Mookerjee",
+     "wd": "Q5656886",
+     "from": "1951-11-01",
+     "to": "1956-08-07",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "Phani Bhusan Chakravartti",
+     "wd": "Q46573113",
+     "from": "1956-08-08",
+     "to": "1956-11-03",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Padmaja Naidu",
+     "wd": "Q7123843",
+     "from": "1956-11-03",
+     "to": "1967-06-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Dharma Vira",
+     "wd": "Q5269254",
+     "from": "1967-06-01",
+     "to": "1969-04-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Deep Narayan Sinha",
+     "wd": "Q51949690",
+     "from": "1969-04-01",
+     "to": "1969-09-19",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Shanti Swaroop Dhavan",
+     "wd": "Q7489081",
+     "from": "1969-09-19",
+     "to": "1971-08-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Anthony Lancelot Dias",
+     "wd": "Q4772916",
+     "from": "1971-08-21",
+     "to": "1979-11-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Tribhuvan Narain Singh",
+     "wd": "Q7840413",
+     "from": "1979-11-06",
+     "to": "1981-09-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhairab Dutt Pande",
+     "wd": "Q4900784",
+     "from": "1981-09-12",
+     "to": "1983-10-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Anant Prasad Sharma",
+     "wd": "Q16012160",
+     "from": "1983-10-10",
+     "to": "1984-08-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Satish Chandra",
+     "wd": "Q60786458",
+     "from": "1984-08-16",
+     "to": "1984-10-01",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "from": "1984-10-01",
+     "to": "1986-08-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Nurul Hasan",
+     "wd": "Q7402580",
+     "from": "1986-08-12",
+     "to": "1989-03-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "T. V. Rajeswar",
+     "wd": "Q6061749",
+     "from": "1989-03-20",
+     "to": "1990-02-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Nurul Hasan",
+     "wd": "Q7402580",
+     "from": "1990-02-07",
+     "to": "1991-01-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1991-01-04",
+     "to": "1991-01-23",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Nurul Hasan",
+     "wd": "Q7402580",
+     "from": "1991-01-24",
+     "to": "1992-01-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mohammad Shafi Qureshi",
+     "wd": "Q6892413",
+     "from": "1992-01-03",
+     "to": "1992-01-23",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Nurul Hasan",
+     "wd": "Q7402580",
+     "from": "1992-01-24",
+     "to": "1993-07-12",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "B. Satya Narayan Reddy",
+     "wd": "Q4834212",
+     "from": "1993-07-13",
+     "to": "1993-08-14",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1993-08-14",
+     "to": "1998-04-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Akhlaqur Rahman Kidwai",
+     "wd": "Q3633158",
+     "from": "1998-04-27",
+     "to": "1999-05-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shyamal Kumar Sen",
+     "wd": "Q7505960",
+     "from": "1999-05-18",
+     "to": "1999-12-04",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Viren J. Shah",
+     "wd": "Q7933688",
+     "from": "1999-12-04",
+     "to": "2004-12-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gopalkrishna Gandhi",
+     "wd": "Q3347330",
+     "from": "2004-12-14",
+     "to": "2009-12-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Devanand Konwar",
+     "wd": "Q1896474",
+     "from": "2009-12-14",
+     "to": "2010-01-23",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "M. K. Narayanan",
+     "wd": "Q1898651",
+     "from": "2010-01-24",
+     "to": "2014-06-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "D. Y. Patil",
+     "wd": "Q301947",
+     "from": "2014-07-03",
+     "to": "2014-07-17",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Keshari Nath Tripathi",
+     "wd": "Q6394963",
+     "from": "2014-07-24",
+     "to": "2019-07-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jagdeep Dhankhar",
+     "wd": "Q50410280",
+     "from": "2019-07-30",
+     "to": "2022-07-17",
+     "acting": false,
+     "title": "Governor",
+     "note": "Resigned on election as Vice-President"
+    },
+    {
+     "name": "La. Ganesan",
+     "wd": "Q6462710",
+     "from": "2022-07-18",
+     "to": "2022-11-23",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "C. V. Ananda Bose",
+     "wd": "Q5015116",
+     "from": "2022-11-23",
+     "to": "2026-03-05",
+     "acting": false,
+     "title": "Governor",
+     "note": "Resignation accepted by the President on 5 March 2026"
+    },
+    {
+     "name": "R. N. Ravi",
+     "wd": "Q67179816",
+     "from": "2026-03-12",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "List of chief ministers of West Bengal (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_West_Bengal"
+    },
+    {
+     "t": "List of governors of West Bengal (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_West_Bengal"
+    },
+    {
+     "t": "All India Radio News: Suvendu Adhikari takes oath as CM of West Bengal (9 May 2026)",
+     "u": "https://newsonair.gov.in/suvendu-adhikari-takes-oath-as-first-bjp-cm-of-west-bengal/"
+    },
+    {
+     "t": "President's Secretariat press communique on Governors (March 2026)",
+     "u": "https://presidentofindia.nic.in/press_releases/press-communique-32"
+    }
+   ]
+  },
+  {
+   "id": "odisha",
+   "name": "Odisha",
+   "type": "state",
+   "formed": "1936-04-01",
+   "formedText": "Orissa was constituted as a separate province of British India on 1 April 1936 and became a Part A State in 1950; princely states were merged into it in 1948–49. Its name was changed to Odisha in 2011.",
+   "act": null,
+   "predecessors": [],
+   "capital": "Bhubaneswar",
+   "seats": {
+    "assembly": 147,
+    "lokSabha": 21
+   },
+   "cms": [
+    {
+     "name": "Harekrushna Mahatab",
+     "wd": "Q5092244",
+     "party": "inc",
+     "from": "1947-08-15",
+     "to": "1950-05-12",
+     "unit": null,
+     "acting": false,
+     "note": "Premier of Orissa (in office since 23 April 1946) until 26 January 1950"
+    },
+    {
+     "name": "Nabakrushna Choudhuri",
+     "wd": "Q5092340",
+     "party": "inc",
+     "from": "1950-05-12",
+     "to": "1956-10-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Harekrushna Mahatab",
+     "wd": "Q5092244",
+     "party": "inc",
+     "from": "1956-10-19",
+     "to": "1961-02-25",
+     "unit": null,
+     "acting": false,
+     "note": "Coalition with the Ganatantra Parishad from 1959"
+    },
+    {
+     "name": "Biju Patnaik",
+     "wd": "Q3526595",
+     "party": "inc",
+     "from": "1961-06-23",
+     "to": "1963-10-02",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Biren Mitra",
+     "wd": "Q4916189",
+     "party": "inc",
+     "from": "1963-10-02",
+     "to": "1965-02-21",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Sadashiva Tripathy",
+     "wd": "Q5092751",
+     "party": "inc",
+     "from": "1965-02-21",
+     "to": "1967-03-08",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Rajendra Narayan Singh Deo",
+     "wd": "Q5092831",
+     "party": "swa",
+     "from": "1967-03-08",
+     "to": "1971-01-09",
+     "unit": null,
+     "acting": false,
+     "note": "Swatantra–Jana Congress coalition"
+    },
+    {
+     "name": "Bishwanath Das",
+     "wd": "Q4918639",
+     "party": "ind",
+     "from": "1971-04-03",
+     "to": "1972-06-14",
+     "unit": null,
+     "acting": false,
+     "note": "Headed a coalition of the Utkal Congress, Swatantra Party and Jharkhand Party"
+    },
+    {
+     "name": "Nandini Satpathy",
+     "wd": "Q467189",
+     "party": "incr",
+     "from": "1972-06-14",
+     "to": "1973-03-03",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Nandini Satpathy",
+     "wd": "Q467189",
+     "party": "incr",
+     "from": "1974-03-06",
+     "to": "1976-12-16",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Binayak Acharya",
+     "wd": "Q4913940",
+     "party": "incr",
+     "from": "1976-12-29",
+     "to": "1977-04-30",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Nilamani Routray",
+     "wd": "Q5092131",
+     "party": "janata",
+     "from": "1977-06-26",
+     "to": "1980-02-17",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Janaki Ballabh Patnaik",
+     "wd": "Q1896096",
+     "party": "inc",
+     "from": "1980-06-09",
+     "to": "1989-12-07",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Hemananda Biswal",
+     "wd": "Q5091883",
+     "party": "inc",
+     "from": "1989-12-07",
+     "to": "1990-03-05",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Biju Patnaik",
+     "wd": "Q3526595",
+     "party": "jd",
+     "from": "1990-03-05",
+     "to": "1995-03-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Janaki Ballabh Patnaik",
+     "wd": "Q1896096",
+     "party": "inc",
+     "from": "1995-03-15",
+     "to": "1999-02-17",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Giridhar Gamang",
+     "wd": "Q5091746",
+     "party": "inc",
+     "from": "1999-02-17",
+     "to": "1999-12-06",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Hemananda Biswal",
+     "wd": "Q5091883",
+     "party": "inc",
+     "from": "1999-12-06",
+     "to": "2000-03-05",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Naveen Patnaik",
+     "wd": "Q1190856",
+     "party": "bjd",
+     "from": "2000-03-05",
+     "to": "2024-06-12",
+     "unit": null,
+     "acting": false,
+     "note": "In coalition with the BJP until March 2009"
+    },
+    {
+     "name": "Mohan Charan Majhi",
+     "wd": "Q23762152",
+     "party": "bjp",
+     "from": "2024-06-12",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "Kailash Nath Katju",
+     "wd": "Q6347919",
+     "from": "1947-08-15",
+     "to": "1948-06-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Asaf Ali",
+     "wd": "Q684845",
+     "from": "1948-06-21",
+     "to": "1951-05-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "V. P. Menon",
+     "wd": "Q2505272",
+     "from": "1951-05-06",
+     "to": "1951-07-17",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Asaf Ali",
+     "wd": "Q684845",
+     "from": "1951-07-18",
+     "to": "1952-06-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Fazl Ali",
+     "wd": "Q5439145",
+     "from": "1952-06-07",
+     "to": "1954-02-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. S. Kumaraswamy Raja",
+     "wd": "Q7117506",
+     "from": "1954-02-10",
+     "to": "1956-09-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhim Sen Sachar",
+     "wd": "Q3576672",
+     "from": "1956-09-12",
+     "to": "1957-07-31",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Y. N. Sukthankar",
+     "wd": "Q8045759",
+     "from": "1957-07-31",
+     "to": "1962-09-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ajudhia Nath Khosla",
+     "wd": "Q4699972",
+     "from": "1962-09-16",
+     "to": "1966-08-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Khaleel Ahmed",
+     "wd": null,
+     "from": "1966-08-05",
+     "to": "1966-09-11",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Ajudhia Nath Khosla",
+     "wd": "Q4699972",
+     "from": "1966-09-12",
+     "to": "1968-01-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shaukatullah Shah Ansari",
+     "wd": "Q16078947",
+     "from": "1968-01-31",
+     "to": "1971-09-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jogendra Singh",
+     "wd": "Q25203542",
+     "from": "1971-09-20",
+     "to": "1972-06-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gati Krushna Misra",
+     "wd": "Q20644495",
+     "from": "1972-07-01",
+     "to": "1972-11-08",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Basappa Danappa Jatti",
+     "wd": "Q555247",
+     "from": "1972-11-08",
+     "to": "1974-08-20",
+     "acting": false,
+     "title": "Governor",
+     "note": "Resigned on election as Vice-President"
+    },
+    {
+     "name": "Gati Krushna Misra",
+     "wd": "Q20644495",
+     "from": "1974-08-21",
+     "to": "1974-10-25",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Akbar Ali Khan",
+     "wd": "Q4700399",
+     "from": "1974-10-25",
+     "to": "1976-04-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Siba Narayan Sankar",
+     "wd": null,
+     "from": "1976-04-17",
+     "to": "1977-02-07",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Harcharan Singh Brar",
+     "wd": "Q1584960",
+     "from": "1977-02-07",
+     "to": "1977-09-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhagwat Dayal Sharma",
+     "wd": "Q4833952",
+     "from": "1977-09-23",
+     "to": "1980-04-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. M. Poonacha",
+     "wd": "Q3667173",
+     "from": "1980-04-30",
+     "to": "1980-09-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sukanta Kishore Ray",
+     "wd": "Q104665991",
+     "from": "1980-10-01",
+     "to": "1980-11-03",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "C. M. Poonacha",
+     "wd": "Q3667173",
+     "from": "1980-11-04",
+     "to": "1982-06-24",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ranganath Misra",
+     "wd": "Q12448533",
+     "from": "1982-06-25",
+     "to": "1982-08-31",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "C. M. Poonacha",
+     "wd": "Q3667173",
+     "from": "1982-09-01",
+     "to": "1983-08-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bishambhar Nath Pande",
+     "wd": "Q4917321",
+     "from": "1983-08-17",
+     "to": "1988-11-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Nurul Hasan",
+     "wd": "Q7402580",
+     "from": "1988-11-20",
+     "to": "1990-02-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Yagya Dutt Sharma",
+     "wd": "Q8046765",
+     "from": "1990-02-07",
+     "to": "1993-02-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Nurul Hasan",
+     "wd": "Q7402580",
+     "from": "1993-02-01",
+     "to": "1993-05-31",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "B. Satya Narayan Reddy",
+     "wd": "Q4834212",
+     "from": "1993-06-01",
+     "to": "1995-06-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gopala Ramanujam",
+     "wd": "Q5584209",
+     "from": "1995-06-18",
+     "to": "1997-01-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1997-01-31",
+     "to": "1997-02-12",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Gopala Ramanujam",
+     "wd": "Q5584209",
+     "from": "1997-02-13",
+     "to": "1997-12-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1997-12-13",
+     "to": "1998-04-27",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "C. Rangarajan",
+     "wd": "Q3531998",
+     "from": "1998-04-27",
+     "to": "1999-11-14",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "M. M. Rajendran",
+     "wd": "Q6712872",
+     "from": "1999-11-15",
+     "to": "2004-11-17",
+     "acting": false,
+     "title": "Governor",
+     "note": "Surjit Singh Barnala held additional charge during his leave in 2003"
+    },
+    {
+     "name": "Rameshwar Thakur",
+     "wd": "Q7289466",
+     "from": "2004-11-18",
+     "to": "2007-08-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Murlidhar Chandrakant Bhandare",
+     "wd": "Q1897304",
+     "from": "2007-08-21",
+     "to": "2013-03-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "from": "2013-03-21",
+     "to": "2018-03-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Satya Pal Malik",
+     "wd": "Q7426876",
+     "from": "2018-03-21",
+     "to": "2018-05-28",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Ganeshi Lal",
+     "wd": "Q54165683",
+     "from": "2018-05-29",
+     "to": "2023-10-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Raghubar Das",
+     "wd": "Q7282990",
+     "from": "2023-10-31",
+     "to": "2025-01-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kambhampati Hari Babu",
+     "wd": "Q16897892",
+     "from": "2025-01-03",
+     "to": "2026-10-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Braj Mohan Ram",
+     "wd": "Q28076284",
+     "from": "2026-10-18",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Odisha (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Odisha"
+    },
+    {
+     "t": "List of governors of Odisha (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Odisha"
+    },
+    {
+     "t": "Odisha Reference Annual: Governors of Odisha (Government of Odisha)",
+     "u": "https://magazines.odisha.gov.in/orissaannualreference/ORA-2005/pdf/name_of_governor.pdf"
+    },
+    {
+     "t": "All India Radio News: Braj Mohan Ram takes oath as Odisha Governor (18 October 2026)",
+     "u": "https://newsonair.gov.in/braj-mohan-ram-takes-oath-as-odisha-governor-at-lok-bhavan-in-bhubaneswar/"
+    }
+   ]
+  },
+  {
+   "id": "assam",
+   "name": "Assam",
+   "type": "state",
+   "formed": "1912-04-01",
+   "formedText": "Assam was re-constituted as a separate province on 1 April 1912 and became a Part A State in 1950. Nagaland (1963), Meghalaya (1972) and Mizoram (1972) were later carved out of its territory.",
+   "act": null,
+   "predecessors": [],
+   "capital": "Dispur",
+   "seats": {
+    "assembly": 126,
+    "lokSabha": 14
+   },
+   "cms": [
+    {
+     "name": "Gopinath Bordoloi",
+     "wd": "Q737324",
+     "party": "inc",
+     "from": "1947-08-15",
+     "to": "1950-08-05",
+     "unit": null,
+     "acting": false,
+     "note": "Premier of Assam (in office since 11 February 1946) until 26 January 1950; died in office"
+    },
+    {
+     "name": "Bishnuram Medhi",
+     "wd": "Q1434066",
+     "party": "inc",
+     "from": "1950-08-09",
+     "to": "1957-12-28",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Bimala Prasad Chaliha",
+     "wd": "Q1434097",
+     "party": "inc",
+     "from": "1957-12-28",
+     "to": "1970-11-11",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Mahendra Mohan Choudhry",
+     "wd": "Q6733751",
+     "party": "inc",
+     "from": "1970-11-11",
+     "to": "1972-01-31",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Sarat Chandra Sinha",
+     "wd": "Q3950432",
+     "party": "inc",
+     "from": "1972-01-31",
+     "to": "1978-03-12",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Golap Borbora",
+     "wd": "Q1384221",
+     "party": "janata",
+     "from": "1978-03-12",
+     "to": "1979-09-09",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Jogendra Nath Hazarika",
+     "wd": "Q986861",
+     "party": "janata",
+     "from": "1979-09-09",
+     "to": "1979-12-12",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Anwara Taimur",
+     "wd": "Q1528278",
+     "party": "inc",
+     "from": "1980-12-06",
+     "to": "1981-06-30",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Keshab Chandra Gogoi",
+     "wd": "Q1526591",
+     "party": "inc",
+     "from": "1982-01-13",
+     "to": "1982-03-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Hiteswar Saikia",
+     "wd": "Q1621138",
+     "party": "inc",
+     "from": "1983-02-27",
+     "to": "1985-12-24",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Prafulla Kumar Mahanta",
+     "wd": "Q3533627",
+     "party": "agp",
+     "from": "1985-12-24",
+     "to": "1990-11-28",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Hiteswar Saikia",
+     "wd": "Q1621138",
+     "party": "inc",
+     "from": "1991-06-30",
+     "to": "1996-04-22",
+     "unit": null,
+     "acting": false,
+     "note": "Died in office"
+    },
+    {
+     "name": "Bhumidhar Barman",
+     "wd": "Q986849",
+     "party": "inc",
+     "from": "1996-04-22",
+     "to": "1996-05-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Prafulla Kumar Mahanta",
+     "wd": "Q3533627",
+     "party": "agp",
+     "from": "1996-05-15",
+     "to": "2001-05-18",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Tarun Gogoi",
+     "wd": "Q3349343",
+     "party": "inc",
+     "from": "2001-05-18",
+     "to": "2016-05-24",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Sarbananda Sonowal",
+     "wd": "Q7423486",
+     "party": "bjp",
+     "from": "2016-05-24",
+     "to": "2021-05-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Himanta Biswa Sarma",
+     "wd": "Q5765114",
+     "party": "bjp",
+     "from": "2021-05-10",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": "Sworn in for a second term on 12 May 2026 after the 2026 election"
+    }
+   ],
+   "governors": [
+    {
+     "name": "Muhammad Saleh Akbar Hydari",
+     "wd": "Q255002",
+     "from": "1947-08-15",
+     "to": "1948-12-28",
+     "acting": false,
+     "title": "Governor",
+     "note": "In office since 4 May 1947; died in office"
+    },
+    {
+     "name": "Ronald Francis Lodge",
+     "wd": "Q108484637",
+     "from": "1948-12-30",
+     "to": "1949-02-15",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Sri Prakasa",
+     "wd": "Q7586186",
+     "from": "1949-02-16",
+     "to": "1950-05-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jairamdas Daulatram",
+     "wd": "Q6124202",
+     "from": "1950-05-27",
+     "to": "1956-05-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Saiyid Fazl Ali",
+     "wd": "Q5439145",
+     "from": "1956-05-15",
+     "to": "1959-08-22",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "Chandreswar Prasad Sinha",
+     "wd": "Q115801768",
+     "from": "1959-08-23",
+     "to": "1959-10-13",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. Shrinagesh",
+     "wd": "Q7426948",
+     "from": "1959-10-14",
+     "to": "1960-11-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Vishnu Sahay",
+     "wd": "Q7935980",
+     "from": "1960-11-12",
+     "to": "1961-02-12",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. Shrinagesh",
+     "wd": "Q7426948",
+     "from": "1961-02-13",
+     "to": "1962-09-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Vishnu Sahay",
+     "wd": "Q7935980",
+     "from": "1962-09-08",
+     "to": "1968-04-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Braj Kumar Nehru",
+     "wd": "Q743568",
+     "from": "1968-04-17",
+     "to": "1970-12-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Parbati Kumar Goswami",
+     "wd": "Q59655850",
+     "from": "1970-12-08",
+     "to": "1971-01-04",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Braj Kumar Nehru",
+     "wd": "Q743568",
+     "from": "1971-01-05",
+     "to": "1973-09-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lallan Prasad Singh",
+     "wd": "Q6480473",
+     "from": "1973-09-19",
+     "to": "1981-08-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Prakash Mehrotra",
+     "wd": "Q62168410",
+     "from": "1981-08-12",
+     "to": "1984-03-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Tribeni Sahai Misra",
+     "wd": "Q48726658",
+     "from": "1984-03-28",
+     "to": "1984-04-15",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "from": "1984-04-15",
+     "to": "1989-05-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hari Dev Joshi",
+     "wd": "Q1585339",
+     "from": "1989-05-10",
+     "to": "1989-07-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Anisetti Raghuvir",
+     "wd": "Q48726670",
+     "from": "1989-07-27",
+     "to": "1990-05-01",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Devi Das Thakur",
+     "wd": "Q21402603",
+     "from": "1990-05-02",
+     "to": "1991-03-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lokanath Misra",
+     "wd": "Q18912880",
+     "from": "1991-03-17",
+     "to": "1997-09-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. K. Sinha",
+     "wd": "Q7586449",
+     "from": "1997-09-01",
+     "to": "2003-04-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Arvind Dave",
+     "wd": "Q4802473",
+     "from": "2003-04-21",
+     "to": "2003-06-05",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Ajai Singh",
+     "wd": "Q4699512",
+     "from": "2003-06-05",
+     "to": "2008-07-04",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shiv Charan Mathur",
+     "wd": "Q442981",
+     "from": "2008-07-04",
+     "to": "2009-06-25",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "K. Sankaranarayanan",
+     "wd": "Q1898192",
+     "from": "2009-06-26",
+     "to": "2009-07-26",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Syed Sibtey Razi",
+     "wd": "Q3633497",
+     "from": "2009-07-27",
+     "to": "2009-12-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Janaki Ballabh Patnaik",
+     "wd": "Q1896096",
+     "from": "2009-12-11",
+     "to": "2014-12-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Padmanabha Acharya",
+     "wd": "Q17355773",
+     "from": "2014-12-11",
+     "to": "2016-08-21",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Banwarilal Purohit",
+     "wd": "Q4857338",
+     "from": "2016-08-22",
+     "to": "2017-10-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jagdish Mukhi",
+     "wd": "Q6122326",
+     "from": "2017-10-10",
+     "to": "2023-02-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gulab Chand Kataria",
+     "wd": "Q5617192",
+     "from": "2023-02-22",
+     "to": "2024-07-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lakshman Prasad Acharya",
+     "wd": "Q28794126",
+     "from": "2024-07-30",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Assam (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Assam"
+    },
+    {
+     "t": "List of governors of Assam (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Assam"
+    }
+   ]
+  },
+  {
+   "id": "arunachal-pradesh",
+   "name": "Arunachal Pradesh",
+   "type": "state",
+   "formed": "1987-02-20",
+   "formedText": "The former North-East Frontier Agency became the Union Territory of Arunachal Pradesh on 21 January 1972 and a full State on 20 February 1987. A Legislative Assembly and Council of Ministers were first constituted in 1975.",
+   "act": "State of Arunachal Pradesh Act, 1986",
+   "predecessors": [
+    "assam"
+   ],
+   "capital": "Itanagar",
+   "seats": {
+    "assembly": 60,
+    "lokSabha": 2
+   },
+   "cms": [
+    {
+     "name": "Prem Khandu Thungon",
+     "wd": "Q7240137",
+     "party": "ind",
+     "from": "1975-08-13",
+     "to": "1978-03-14",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Prem Khandu Thungon",
+     "wd": "Q7240137",
+     "party": "janata",
+     "from": "1978-03-14",
+     "to": "1979-09-18",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Tomo Riba",
+     "wd": "Q7820073",
+     "party": "ppa",
+     "from": "1979-09-18",
+     "to": "1979-11-03",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Gegong Apang",
+     "wd": "Q3595612",
+     "party": "inc",
+     "from": "1980-01-18",
+     "to": "1987-02-20",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Gegong Apang",
+     "wd": "Q3595612",
+     "party": "inc",
+     "from": "1987-02-20",
+     "to": "1999-01-19",
+     "unit": null,
+     "acting": false,
+     "note": "Left the INC in 1996 and formed the Arunachal Congress"
+    },
+    {
+     "name": "Mukut Mithi",
+     "wd": "Q5989347",
+     "party": "inc",
+     "from": "1999-01-19",
+     "to": "2003-08-03",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Gegong Apang",
+     "wd": "Q3595612",
+     "party": "udfar",
+     "from": "2003-08-03",
+     "to": "2003-08-30",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Gegong Apang",
+     "wd": "Q3595612",
+     "party": "bjp",
+     "from": "2003-08-30",
+     "to": "2004-10-16",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Gegong Apang",
+     "wd": "Q3595612",
+     "party": "inc",
+     "from": "2004-10-16",
+     "to": "2007-04-09",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Dorjee Khandu",
+     "wd": "Q376465",
+     "party": "inc",
+     "from": "2007-04-09",
+     "to": "2011-04-30",
+     "unit": null,
+     "acting": false,
+     "note": "Died in office"
+    },
+    {
+     "name": "Jarbom Gamlin",
+     "wd": "Q6159584",
+     "party": "inc",
+     "from": "2011-05-05",
+     "to": "2011-11-01",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Nabam Tuki",
+     "wd": "Q3595251",
+     "party": "inc",
+     "from": "2011-11-01",
+     "to": "2016-01-26",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Kalikho Pul",
+     "wd": "Q16734776",
+     "party": "ppa",
+     "from": "2016-02-19",
+     "to": "2016-07-13",
+     "unit": null,
+     "acting": false,
+     "note": "Formed government with dissident INC legislators; the Supreme Court's judgment of 13 July 2016 restored the previous government"
+    },
+    {
+     "name": "Nabam Tuki",
+     "wd": "Q3595251",
+     "party": "inc",
+     "from": "2016-07-13",
+     "to": "2016-07-17",
+     "unit": null,
+     "acting": false,
+     "note": "Restored by the Supreme Court judgment of 13 July 2016"
+    },
+    {
+     "name": "Pema Khandu",
+     "wd": "Q7161834",
+     "party": "inc",
+     "from": "2016-07-17",
+     "to": "2016-09-16",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Pema Khandu",
+     "wd": "Q7161834",
+     "party": "ppa",
+     "from": "2016-09-16",
+     "to": "2016-12-31",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Pema Khandu",
+     "wd": "Q7161834",
+     "party": "bjp",
+     "from": "2016-12-31",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "K. A. A. Raja",
+     "wd": "Q140312038",
+     "from": "1975-08-15",
+     "to": "1979-01-18",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "R. N. Haldipur",
+     "wd": null,
+     "from": "1979-01-18",
+     "to": "1981-07-23",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "H. S. Dubey",
+     "wd": null,
+     "from": "1981-07-23",
+     "to": "1983-08-10",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "T. V. Rajeswar",
+     "wd": "Q6061749",
+     "from": "1983-08-10",
+     "to": "1985-11-21",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Shiva Swaroop",
+     "wd": "Q17495895",
+     "from": "1985-11-21",
+     "to": "1987-02-20",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "from": "1987-02-20",
+     "to": "1987-03-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. D. Pradhan",
+     "wd": "Q7273569",
+     "from": "1987-03-18",
+     "to": "1990-03-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gopal Singh",
+     "wd": "Q5584200",
+     "from": "1990-03-16",
+     "to": "1990-05-08",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Devi Das Thakur",
+     "wd": "Q21402603",
+     "from": "1990-05-08",
+     "to": "1991-03-16",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Lokanath Misra",
+     "wd": "Q18912880",
+     "from": "1991-03-17",
+     "to": "1991-03-25",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Surendranath Dwivedy",
+     "wd": "Q18627511",
+     "from": "1991-03-26",
+     "to": "1993-07-04",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Madhukar Dighe",
+     "wd": "Q17478627",
+     "from": "1993-07-04",
+     "to": "1993-10-20",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Mata Prasad",
+     "wd": "Q12446323",
+     "from": "1993-10-20",
+     "to": "1999-05-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. K. Sinha",
+     "wd": "Q7586449",
+     "from": "1999-05-16",
+     "to": "1999-08-01",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Arvind Dave",
+     "wd": "Q4802473",
+     "from": "1999-08-01",
+     "to": "2003-06-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "V. C. Pande",
+     "wd": "Q7906017",
+     "from": "2003-06-12",
+     "to": "2004-12-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shilendra Kumar Singh",
+     "wd": "Q2276467",
+     "from": "2004-12-16",
+     "to": "2007-01-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "M. M. Jacob",
+     "wd": "Q6625143",
+     "from": "2007-01-24",
+     "to": "2007-04-06",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "K. Sankaranarayanan",
+     "wd": "Q1898192",
+     "from": "2007-04-07",
+     "to": "2007-04-14",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Shilendra Kumar Singh",
+     "wd": "Q2276467",
+     "from": "2007-04-15",
+     "to": "2007-09-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. Sankaranarayanan",
+     "wd": "Q1898192",
+     "from": "2007-09-04",
+     "to": "2008-01-26",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Joginder Jaswant Singh",
+     "wd": "Q1895936",
+     "from": "2008-01-26",
+     "to": "2013-05-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Nirbhay Sharma",
+     "wd": "Q13426008",
+     "from": "2013-05-28",
+     "to": "2015-05-31",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jyoti Prasad Rajkhowa",
+     "wd": "Q6319425",
+     "from": "2015-06-01",
+     "to": "2016-07-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Tathagata Roy",
+     "wd": "Q7688028",
+     "from": "2016-07-10",
+     "to": "2016-08-12",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Jyoti Prasad Rajkhowa",
+     "wd": "Q6319425",
+     "from": "2016-08-13",
+     "to": "2016-09-13",
+     "acting": false,
+     "title": "Governor",
+     "note": "Removed from office by the President"
+    },
+    {
+     "name": "V. Shanmuganathan",
+     "wd": "Q19901237",
+     "from": "2016-09-14",
+     "to": "2017-01-27",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Padmanabha Acharya",
+     "wd": "Q17355773",
+     "from": "2017-01-28",
+     "to": "2017-10-02",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "B. D. Mishra",
+     "wd": "Q41694037",
+     "from": "2017-10-03",
+     "to": "2023-02-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kaiwalya Trivikram Parnaik",
+     "wd": "Q116770430",
+     "from": "2023-02-16",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Arunachal Pradesh (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Arunachal_Pradesh"
+    },
+    {
+     "t": "List of governors of Arunachal Pradesh (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Arunachal_Pradesh"
+    }
+   ]
+  },
+  {
+   "id": "nagaland",
+   "name": "Nagaland",
+   "type": "state",
+   "formed": "1963-12-01",
+   "formedText": "Formed on 1 December 1963 from the Naga Hills–Tuensang Area, which had been part of Assam. Its Governor was also the Governor of Assam until 1973.",
+   "act": "State of Nagaland Act, 1962",
+   "predecessors": [
+    "assam"
+   ],
+   "capital": "Kohima",
+   "seats": {
+    "assembly": 60,
+    "lokSabha": 1
+   },
+   "cms": [
+    {
+     "name": "P. Shilu Ao",
+     "wd": "Q7117542",
+     "party": "nno",
+     "from": "1963-12-01",
+     "to": "1966-08-14",
+     "unit": null,
+     "acting": false,
+     "note": "Headed the interim government from statehood and continued after the 1964 election"
+    },
+    {
+     "name": "T. N. Angami",
+     "wd": "Q17146533",
+     "party": "nno",
+     "from": "1966-08-14",
+     "to": "1969-02-22",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Hokishe Sema",
+     "wd": "Q5878019",
+     "party": "nno",
+     "from": "1969-02-22",
+     "to": "1974-02-26",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Vizol Angami",
+     "wd": "Q24952220",
+     "party": "udf",
+     "from": "1974-02-26",
+     "to": "1975-03-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "John Bosco Jasokie",
+     "wd": "Q24952222",
+     "party": "nndp",
+     "from": "1975-03-10",
+     "to": "1975-03-20",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Vizol Angami",
+     "wd": "Q24952220",
+     "party": "udf",
+     "from": "1977-11-25",
+     "to": "1980-04-18",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "party": "udfp",
+     "from": "1980-04-18",
+     "to": "1980-06-05",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "John Bosco Jasokie",
+     "wd": "Q24952222",
+     "party": "nndp",
+     "from": "1980-06-05",
+     "to": "1982-11-18",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "party": "inc",
+     "from": "1982-11-18",
+     "to": "1986-10-28",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Hokishe Sema",
+     "wd": "Q5878019",
+     "party": "inc",
+     "from": "1986-10-28",
+     "to": "1988-08-07",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "party": "inc",
+     "from": "1989-01-25",
+     "to": "1990-05-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "K. L. Chishi",
+     "wd": "Q6323524",
+     "party": "inc",
+     "from": "1990-05-16",
+     "to": "1990-06-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Vamüzo Phesao",
+     "wd": "Q1490828",
+     "party": "npc",
+     "from": "1990-06-19",
+     "to": "1992-04-02",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "party": "inc",
+     "from": "1993-02-22",
+     "to": "2003-03-06",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Neiphiu Rio",
+     "wd": "Q3530214",
+     "party": "npf",
+     "from": "2003-03-06",
+     "to": "2008-01-03",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Neiphiu Rio",
+     "wd": "Q3530214",
+     "party": "npf",
+     "from": "2008-03-12",
+     "to": "2014-05-24",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "T. R. Zeliang",
+     "wd": "Q7668627",
+     "party": "npf",
+     "from": "2014-05-24",
+     "to": "2017-02-22",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Shürhozelie Liezietsu",
+     "wd": "Q7506061",
+     "party": "npf",
+     "from": "2017-02-22",
+     "to": "2017-07-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "T. R. Zeliang",
+     "wd": "Q7668627",
+     "party": "npf",
+     "from": "2017-07-19",
+     "to": "2018-03-08",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Neiphiu Rio",
+     "wd": "Q3530214",
+     "party": "ndpp",
+     "from": "2018-03-08",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "Vishnu Sahay",
+     "wd": "Q7935980",
+     "from": "1963-12-01",
+     "to": "1968-04-16",
+     "acting": false,
+     "title": "Governor",
+     "note": "Also Governor of Assam"
+    },
+    {
+     "name": "Braj Kumar Nehru",
+     "wd": "Q743568",
+     "from": "1968-04-17",
+     "to": "1973-09-18",
+     "acting": false,
+     "title": "Governor",
+     "note": "Also Governor of Assam"
+    },
+    {
+     "name": "Lallan Prasad Singh",
+     "wd": "Q6480473",
+     "from": "1973-09-19",
+     "to": "1981-08-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. H. Burney",
+     "wd": "Q7387654",
+     "from": "1981-08-10",
+     "to": "1984-06-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Krishna Rao",
+     "wd": "Q6324156",
+     "from": "1984-06-13",
+     "to": "1989-07-19",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gopal Singh",
+     "wd": "Q5584200",
+     "from": "1989-07-20",
+     "to": "1990-05-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "M. M. Thomas",
+     "wd": "Q2264195",
+     "from": "1990-05-09",
+     "to": "1992-04-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lokanath Misra",
+     "wd": "Q18912880",
+     "from": "1992-04-13",
+     "to": "1993-10-01",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "V. K. Nayar",
+     "wd": "Q86800476",
+     "from": "1993-10-02",
+     "to": "1994-08-04",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Oudh Narayan Shrivastava",
+     "wd": "Q21598302",
+     "from": "1994-08-05",
+     "to": "1996-11-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Om Prakash Sharma",
+     "wd": "Q86800621",
+     "from": "1996-11-12",
+     "to": "2002-01-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shyamal Datta",
+     "wd": "Q7505959",
+     "from": "2002-01-28",
+     "to": "2007-02-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. Sankaranarayanan",
+     "wd": "Q1898192",
+     "from": "2007-02-03",
+     "to": "2009-07-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gurbachan Jagat",
+     "wd": "Q1897789",
+     "from": "2009-07-28",
+     "to": "2009-10-14",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Nikhil Kumar",
+     "wd": "Q1897475",
+     "from": "2009-10-15",
+     "to": "2013-03-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ashwani Kumar",
+     "wd": "Q13426864",
+     "from": "2013-03-21",
+     "to": "2014-07-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Krishan Kant Paul",
+     "wd": "Q16122210",
+     "from": "2014-07-02",
+     "to": "2014-07-19",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Padmanabha Acharya",
+     "wd": "Q17355773",
+     "from": "2014-07-19",
+     "to": "2019-07-31",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. N. Ravi",
+     "wd": "Q67179816",
+     "from": "2019-08-01",
+     "to": "2021-09-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jagdish Mukhi",
+     "wd": "Q6122326",
+     "from": "2021-09-17",
+     "to": "2023-02-19",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "La. Ganesan",
+     "wd": "Q6462710",
+     "from": "2023-02-20",
+     "to": "2025-08-15",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "Ajay Kumar Bhalla",
+     "wd": "Q84214668",
+     "from": "2025-08-25",
+     "to": "2026-03-13",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Nand Kishore Yadav",
+     "wd": "Q6963115",
+     "from": "2026-03-13",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Nagaland (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Nagaland"
+    },
+    {
+     "t": "List of governors of Nagaland (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Nagaland"
+    },
+    {
+     "t": "President's Secretariat press communique on Governors (March 2026)",
+     "u": "https://presidentofindia.nic.in/press_releases/press-communique-32"
+    }
+   ]
+  },
+  {
+   "id": "manipur",
+   "name": "Manipur",
+   "type": "state",
+   "formed": "1972-01-21",
+   "formedText": "The former princely state merged with India in 1949, was a Part C State from 1950 and a Union Territory from 1956, and became a full State on 21 January 1972. It had an elected Council of Ministers from 1963.",
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971",
+   "predecessors": [],
+   "capital": "Imphal",
+   "seats": {
+    "assembly": 60,
+    "lokSabha": 2
+   },
+   "cms": [
+    {
+     "name": "Mairembam Koireng Singh",
+     "wd": "Q6736926",
+     "party": "inc",
+     "from": "1963-07-01",
+     "to": "1967-01-11",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Mairembam Koireng Singh",
+     "wd": "Q6736926",
+     "party": "inc",
+     "from": "1967-03-20",
+     "to": "1967-10-04",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Longjam Thambou Singh",
+     "wd": "Q37999572",
+     "party": "muf",
+     "from": "1967-10-04",
+     "to": "1967-10-24",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Mairembam Koireng Singh",
+     "wd": "Q6736926",
+     "party": "inc",
+     "from": "1968-02-19",
+     "to": "1969-10-16",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Mohammed Alimuddin",
+     "wd": "Q24284529",
+     "party": "mpp",
+     "from": "1972-03-23",
+     "to": "1973-03-27",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Mohammed Alimuddin",
+     "wd": "Q24284529",
+     "party": "mpp",
+     "from": "1974-03-04",
+     "to": "1974-07-09",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Yangmaso Shaiza",
+     "wd": "Q8048602",
+     "party": "mhu",
+     "from": "1974-07-10",
+     "to": "1974-12-05",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Raj Kumar Dorendra Singh",
+     "wd": "Q7285314",
+     "party": "inc",
+     "from": "1974-12-06",
+     "to": "1977-05-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Yangmaso Shaiza",
+     "wd": "Q8048602",
+     "party": "janata",
+     "from": "1977-06-29",
+     "to": "1979-11-13",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Raj Kumar Dorendra Singh",
+     "wd": "Q7285314",
+     "party": "inc",
+     "from": "1980-01-14",
+     "to": "1980-11-26",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Rishang Keishing",
+     "wd": "Q7336021",
+     "party": "inc",
+     "from": "1980-11-27",
+     "to": "1981-02-27",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Rishang Keishing",
+     "wd": "Q7336021",
+     "party": "inc",
+     "from": "1981-06-19",
+     "to": "1988-03-03",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Raj Kumar Jaichandra Singh",
+     "wd": "Q28967511",
+     "party": "inc",
+     "from": "1988-03-04",
+     "to": "1990-02-22",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Raj Kumar Ranbir Singh",
+     "wd": "Q38464739",
+     "party": "mpp",
+     "from": "1990-02-23",
+     "to": "1992-01-06",
+     "unit": null,
+     "acting": false,
+     "note": "Headed a United Legislature Front coalition"
+    },
+    {
+     "name": "Raj Kumar Dorendra Singh",
+     "wd": "Q7285314",
+     "party": "inc",
+     "from": "1992-04-08",
+     "to": "1993-12-31",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Rishang Keishing",
+     "wd": "Q7336021",
+     "party": "inc",
+     "from": "1994-12-14",
+     "to": "1997-12-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Wahengbam Nipamacha Singh",
+     "wd": "Q7959768",
+     "party": "mscp",
+     "from": "1997-12-16",
+     "to": "2001-02-14",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Radhabinod Koijam",
+     "wd": "Q7280206",
+     "party": "samata",
+     "from": "2001-02-15",
+     "to": "2001-06-01",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Okram Ibobi Singh",
+     "wd": "Q2017412",
+     "party": "inc",
+     "from": "2002-03-07",
+     "to": "2017-03-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "N. Biren Singh",
+     "wd": "Q7049407",
+     "party": "bjp",
+     "from": "2017-03-15",
+     "to": "2025-02-13",
+     "unit": null,
+     "acting": false,
+     "note": "Resigned on 9 February 2025 and continued until President's Rule was imposed on 13 February 2025"
+    },
+    {
+     "name": "Yumnam Khemchand Singh",
+     "wd": "Q70088090",
+     "party": "bjp",
+     "from": "2026-02-04",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "Braj Kumar Nehru",
+     "wd": "Q743568",
+     "from": "1972-01-21",
+     "to": "1973-09-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lallan Prasad Singh",
+     "wd": "Q6480473",
+     "from": "1973-09-21",
+     "to": "1981-08-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. H. Burney",
+     "wd": "Q7387654",
+     "from": "1981-08-11",
+     "to": "1984-06-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Krishna Rao",
+     "wd": "Q6324156",
+     "from": "1984-06-11",
+     "to": "1989-07-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Chintamani Panigrahi",
+     "wd": "Q5101319",
+     "from": "1989-07-10",
+     "to": "1993-03-19",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1993-03-20",
+     "to": "1993-08-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "V. K. Nayar",
+     "wd": "Q86800476",
+     "from": "1993-08-30",
+     "to": "1994-12-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Oudh Narayan Shrivastava",
+     "wd": "Q21598302",
+     "from": "1994-12-23",
+     "to": "1999-12-01",
+     "acting": false,
+     "title": "Governor",
+     "note": "Additional charge (as Governor of Nagaland) until 11 November 1996"
+    },
+    {
+     "name": "Ved Marwah",
+     "wd": "Q7917873",
+     "from": "1999-12-02",
+     "to": "2003-06-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Arvind Dave",
+     "wd": "Q4802473",
+     "from": "2003-06-13",
+     "to": "2004-08-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shivinder Singh Sidhu",
+     "wd": "Q7499406",
+     "from": "2004-08-06",
+     "to": "2008-07-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gurbachan Jagat",
+     "wd": "Q1897789",
+     "from": "2008-07-23",
+     "to": "2013-07-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ashwani Kumar",
+     "wd": "Q13426864",
+     "from": "2013-07-29",
+     "to": "2013-12-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "V. K. Duggal",
+     "wd": "Q7906065",
+     "from": "2013-12-31",
+     "to": "2014-09-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Krishan Kant Paul",
+     "wd": "Q16122210",
+     "from": "2014-09-16",
+     "to": "2015-05-15",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Syed Ahmed",
+     "wd": "Q1896941",
+     "from": "2015-05-16",
+     "to": "2015-09-27",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "V. Shanmuganathan",
+     "wd": "Q19901237",
+     "from": "2015-09-30",
+     "to": "2016-08-20",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Najma Heptulla",
+     "wd": "Q1963905",
+     "from": "2016-08-21",
+     "to": "2018-05-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jagdish Mukhi",
+     "wd": "Q6122326",
+     "from": "2018-05-02",
+     "to": "2018-05-30",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Najma Heptulla",
+     "wd": "Q1963905",
+     "from": "2018-05-31",
+     "to": "2019-06-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Padmanabha Acharya",
+     "wd": "Q17355773",
+     "from": "2019-06-27",
+     "to": "2019-07-22",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Najma Heptulla",
+     "wd": "Q1963905",
+     "from": "2019-07-23",
+     "to": "2021-08-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ganga Prasad",
+     "wd": "Q42308903",
+     "from": "2021-08-12",
+     "to": "2021-08-26",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "La. Ganesan",
+     "wd": "Q6462710",
+     "from": "2021-08-27",
+     "to": "2023-02-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Anusuiya Uikey",
+     "wd": "Q4777946",
+     "from": "2023-02-22",
+     "to": "2024-07-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lakshman Prasad Acharya",
+     "wd": "Q28794126",
+     "from": "2024-07-31",
+     "to": "2025-01-02",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Ajay Kumar Bhalla",
+     "wd": "Q84214668",
+     "from": "2025-01-03",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Manipur (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Manipur"
+    },
+    {
+     "t": "List of governors of Manipur (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Manipur"
+    }
+   ]
+  },
+  {
+   "id": "meghalaya",
+   "name": "Meghalaya",
+   "type": "state",
+   "formed": "1972-01-21",
+   "formedText": "Set up as an autonomous State within Assam on 2 April 1970 and made a full State on 21 January 1972.",
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971",
+   "predecessors": [
+    "assam"
+   ],
+   "capital": "Shillong",
+   "seats": {
+    "assembly": 60,
+    "lokSabha": 2
+   },
+   "cms": [
+    {
+     "name": "Williamson A. Sangma",
+     "wd": "Q8021201",
+     "party": "aphlc",
+     "from": "1970-04-02",
+     "to": "1972-01-21",
+     "unit": "Autonomous State within Assam",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Williamson A. Sangma",
+     "wd": "Q8021201",
+     "party": "aphlc",
+     "from": "1972-01-21",
+     "to": "1976-11-16",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Williamson A. Sangma",
+     "wd": "Q8021201",
+     "party": "inc",
+     "from": "1976-11-16",
+     "to": "1978-03-03",
+     "unit": null,
+     "acting": false,
+     "note": "Joined the INC with a section of the APHLC"
+    },
+    {
+     "name": "Darwin Diengdoh Pugh",
+     "wd": "Q5225965",
+     "party": "aphlc",
+     "from": "1978-03-10",
+     "to": "1979-05-06",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "B. B. Lyngdoh",
+     "wd": "Q917451",
+     "party": "aphlc",
+     "from": "1979-05-07",
+     "to": "1981-05-07",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Williamson A. Sangma",
+     "wd": "Q8021201",
+     "party": "inc",
+     "from": "1981-05-07",
+     "to": "1983-03-02",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "B. B. Lyngdoh",
+     "wd": "Q917451",
+     "party": "aphlc",
+     "from": "1983-03-02",
+     "to": "1983-04-01",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Williamson A. Sangma",
+     "wd": "Q8021201",
+     "party": "inc",
+     "from": "1983-04-02",
+     "to": "1988-02-05",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "P. A. Sangma",
+     "wd": "Q2741772",
+     "party": "inc",
+     "from": "1988-02-06",
+     "to": "1990-03-25",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "B. B. Lyngdoh",
+     "wd": "Q917451",
+     "party": "hpu",
+     "from": "1990-03-26",
+     "to": "1991-10-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "D. D. Lapang",
+     "wd": "Q5203550",
+     "party": "inc",
+     "from": "1992-02-05",
+     "to": "1993-02-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "S. C. Marak",
+     "wd": "Q1616593",
+     "party": "inc",
+     "from": "1993-02-19",
+     "to": "1998-03-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "B. B. Lyngdoh",
+     "wd": "Q917451",
+     "party": "udp",
+     "from": "1998-03-10",
+     "to": "2000-03-08",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "E. K. Mawlong",
+     "wd": "Q5321621",
+     "party": "udp",
+     "from": "2000-03-08",
+     "to": "2001-12-08",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Flinder Anderson Khonglam",
+     "wd": "Q5459403",
+     "party": "ind",
+     "from": "2001-12-08",
+     "to": "2003-03-04",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "D. D. Lapang",
+     "wd": "Q5203550",
+     "party": "inc",
+     "from": "2003-03-04",
+     "to": "2006-06-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "J. Dringwell Rymbai",
+     "wd": "Q6105426",
+     "party": "inc",
+     "from": "2006-06-15",
+     "to": "2007-03-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "D. D. Lapang",
+     "wd": "Q5203550",
+     "party": "inc",
+     "from": "2007-03-10",
+     "to": "2008-03-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Donkupar Roy",
+     "wd": "Q5296254",
+     "party": "udp",
+     "from": "2008-03-19",
+     "to": "2009-03-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "D. D. Lapang",
+     "wd": "Q5203550",
+     "party": "inc",
+     "from": "2009-05-13",
+     "to": "2010-04-19",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Mukul Sangma",
+     "wd": "Q5094601",
+     "party": "inc",
+     "from": "2010-04-20",
+     "to": "2018-03-06",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Conrad Sangma",
+     "wd": "Q5162596",
+     "party": "npp",
+     "from": "2018-03-06",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "Braj Kumar Nehru",
+     "wd": "Q743568",
+     "from": "1972-01-21",
+     "to": "1973-09-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lallan Prasad Singh",
+     "wd": "Q6480473",
+     "from": "1973-09-19",
+     "to": "1981-08-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Prakash Mehrotra",
+     "wd": "Q62168410",
+     "from": "1981-08-12",
+     "to": "1984-03-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Tribeni Sahai Misra",
+     "wd": "Q48726658",
+     "from": "1984-03-29",
+     "to": "1984-04-15",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "from": "1984-04-16",
+     "to": "1989-05-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hari Dev Joshi",
+     "wd": "Q1585339",
+     "from": "1989-05-11",
+     "to": "1989-07-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "A. A. Rahim",
+     "wd": "Q4647494",
+     "from": "1989-07-27",
+     "to": "1990-05-08",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Madhukar Dighe",
+     "wd": "Q17478627",
+     "from": "1990-05-09",
+     "to": "1995-06-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "M. M. Jacob",
+     "wd": "Q6625143",
+     "from": "1995-06-19",
+     "to": "2007-04-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Banwari Lal Joshi",
+     "wd": "Q1898542",
+     "from": "2007-04-12",
+     "to": "2007-10-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shivinder Singh Sidhu",
+     "wd": "Q7499406",
+     "from": "2007-10-29",
+     "to": "2008-06-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Ranjit Shekhar Mooshahary",
+     "wd": "Q1897635",
+     "from": "2008-07-01",
+     "to": "2013-06-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Krishan Kant Paul",
+     "wd": "Q16122210",
+     "from": "2013-07-01",
+     "to": "2015-01-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Keshari Nath Tripathi",
+     "wd": "Q6394963",
+     "from": "2015-01-06",
+     "to": "2015-05-19",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "V. Shanmuganathan",
+     "wd": "Q19901237",
+     "from": "2015-05-20",
+     "to": "2017-01-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Banwarilal Purohit",
+     "wd": "Q4857338",
+     "from": "2017-01-27",
+     "to": "2017-10-05",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Ganga Prasad",
+     "wd": "Q42308903",
+     "from": "2017-10-05",
+     "to": "2018-08-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Tathagata Roy",
+     "wd": "Q7688028",
+     "from": "2018-08-25",
+     "to": "2019-12-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. N. Ravi",
+     "wd": "Q67179816",
+     "from": "2019-12-18",
+     "to": "2020-01-26",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Tathagata Roy",
+     "wd": "Q7688028",
+     "from": "2020-01-27",
+     "to": "2020-08-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Satya Pal Malik",
+     "wd": "Q7426876",
+     "from": "2020-08-18",
+     "to": "2022-10-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. D. Mishra",
+     "wd": "Q41694037",
+     "from": "2022-10-04",
+     "to": "2023-02-17",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Phagu Chauhan",
+     "wd": "Q30109908",
+     "from": "2023-02-18",
+     "to": "2024-07-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. H. Vijayashankar",
+     "wd": "Q5006506",
+     "from": "2024-07-30",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Meghalaya (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Meghalaya"
+    },
+    {
+     "t": "List of governors of Meghalaya (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Meghalaya"
+    }
+   ]
+  },
+  {
+   "id": "mizoram",
+   "name": "Mizoram",
+   "type": "state",
+   "formed": "1987-02-20",
+   "formedText": "The Mizo Hills district of Assam became the Union Territory of Mizoram on 21 January 1972 and a full State on 20 February 1987, following the Mizoram Peace Accord of 1986.",
+   "act": "State of Mizoram Act, 1986",
+   "predecessors": [
+    "assam"
+   ],
+   "capital": "Aizawl",
+   "seats": {
+    "assembly": 40,
+    "lokSabha": 1
+   },
+   "cms": [
+    {
+     "name": "C. Chhunga",
+     "wd": "Q5065891",
+     "party": "mu",
+     "from": "1972-05-03",
+     "to": "1977-05-10",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "T. Sailo",
+     "wd": "Q7668693",
+     "party": "mpc",
+     "from": "1978-06-02",
+     "to": "1978-11-10",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "T. Sailo",
+     "wd": "Q7668693",
+     "party": "mpc",
+     "from": "1979-05-08",
+     "to": "1984-05-04",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Lal Thanhawla",
+     "wd": "Q5094693",
+     "party": "inc",
+     "from": "1984-05-05",
+     "to": "1986-08-20",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Laldenga",
+     "wd": "Q457664",
+     "party": "mnf",
+     "from": "1986-08-21",
+     "to": "1987-02-20",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": "Took office after the Mizoram Peace Accord of 30 June 1986"
+    },
+    {
+     "name": "Laldenga",
+     "wd": "Q457664",
+     "party": "mnf",
+     "from": "1987-02-20",
+     "to": "1988-09-07",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Lal Thanhawla",
+     "wd": "Q5094693",
+     "party": "inc",
+     "from": "1989-01-24",
+     "to": "1998-12-03",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Zoramthanga",
+     "wd": "Q1362153",
+     "party": "mnf",
+     "from": "1998-12-03",
+     "to": "2008-12-11",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Lal Thanhawla",
+     "wd": "Q5094693",
+     "party": "inc",
+     "from": "2008-12-11",
+     "to": "2018-12-15",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Zoramthanga",
+     "wd": "Q1362153",
+     "party": "mnf",
+     "from": "2018-12-15",
+     "to": "2023-12-08",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Lalduhoma",
+     "wd": "Q7503817",
+     "party": "zpm",
+     "from": "2023-12-08",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "S. P. Mukherjee",
+     "wd": null,
+     "from": "1972-04-24",
+     "to": "1974-06-12",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "S. K. Chhibber",
+     "wd": null,
+     "from": "1974-06-13",
+     "to": "1977-09-26",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "N. P. Mathur",
+     "wd": null,
+     "from": "1977-09-27",
+     "to": "1981-04-15",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "S. N. Kohli",
+     "wd": null,
+     "from": "1981-04-16",
+     "to": "1983-08-09",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "H. S. Dubey",
+     "wd": null,
+     "from": "1983-08-10",
+     "to": "1986-12-10",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Hiteswar Saikia",
+     "wd": "Q1621138",
+     "from": "1986-12-11",
+     "to": "1987-02-20",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Hiteswar Saikia",
+     "wd": "Q1621138",
+     "from": "1987-02-20",
+     "to": "1989-04-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Krishna Rao",
+     "wd": "Q6324156",
+     "from": "1989-05-01",
+     "to": "1989-07-20",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Williamson A. Sangma",
+     "wd": "Q8021201",
+     "from": "1989-07-21",
+     "to": "1990-02-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Swaraj Kaushal",
+     "wd": "Q7653845",
+     "from": "1990-02-08",
+     "to": "1993-02-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Paty Ripple Kyndiah",
+     "wd": "Q7148799",
+     "from": "1993-02-10",
+     "to": "1998-01-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Siddheshwar Prasad",
+     "wd": "Q7508157",
+     "from": "1998-01-14",
+     "to": "1998-01-28",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Arun Prasad Mukherjee",
+     "wd": "Q100989207",
+     "from": "1998-01-29",
+     "to": "1998-05-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "A. Padmanabhan",
+     "wd": "Q4648249",
+     "from": "1998-05-02",
+     "to": "2000-11-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ved Marwah",
+     "wd": "Q7917873",
+     "from": "2000-12-01",
+     "to": "2001-05-17",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Amolak Rattan Kohli",
+     "wd": "Q4747495",
+     "from": "2001-05-18",
+     "to": "2006-07-24",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Madan Mohan Lakhera",
+     "wd": "Q6726424",
+     "from": "2006-07-25",
+     "to": "2011-09-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Vakkom Purushothaman",
+     "wd": "Q1897563",
+     "from": "2011-09-02",
+     "to": "2014-07-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kamla Beniwal",
+     "wd": "Q1892258",
+     "from": "2014-07-09",
+     "to": "2014-08-06",
+     "acting": false,
+     "title": "Governor",
+     "note": "Removed from office by the President"
+    },
+    {
+     "name": "V. K. Duggal",
+     "wd": "Q7906065",
+     "from": "2014-08-08",
+     "to": "2014-09-16",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Krishan Kant Paul",
+     "wd": "Q16122210",
+     "from": "2014-09-16",
+     "to": "2015-01-08",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Aziz Qureshi",
+     "wd": "Q1898569",
+     "from": "2015-01-09",
+     "to": "2015-04-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Keshari Nath Tripathi",
+     "wd": "Q6394963",
+     "from": "2015-04-04",
+     "to": "2015-05-25",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Nirbhay Sharma",
+     "wd": "Q13426008",
+     "from": "2015-05-26",
+     "to": "2018-05-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kummanam Rajasekharan",
+     "wd": "Q11103115",
+     "from": "2018-05-29",
+     "to": "2019-03-08",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jagdish Mukhi",
+     "wd": "Q6122326",
+     "from": "2019-03-09",
+     "to": "2019-11-04",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "P. S. Sreedharan Pillai",
+     "wd": "Q6815509",
+     "from": "2019-11-05",
+     "to": "2021-07-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kambhampati Hari Babu",
+     "wd": "Q16897892",
+     "from": "2021-07-19",
+     "to": "2021-08-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. D. Mishra",
+     "wd": "Q41694037",
+     "from": "2021-08-11",
+     "to": "2021-11-06",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Kambhampati Hari Babu",
+     "wd": "Q16897892",
+     "from": "2021-11-07",
+     "to": "2024-09-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Indrasena Reddy",
+     "wd": "Q16735070",
+     "from": "2024-09-30",
+     "to": "2024-10-09",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Kambhampati Hari Babu",
+     "wd": "Q16897892",
+     "from": "2024-10-09",
+     "to": "2025-01-02",
+     "acting": false,
+     "title": "Governor",
+     "note": "Took office as Governor of Odisha on 3 January 2025"
+    },
+    {
+     "name": "Vijay Kumar Singh",
+     "wd": "Q7929176",
+     "from": "2025-01-16",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Mizoram (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Mizoram"
+    },
+    {
+     "t": "List of governors of Mizoram (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Mizoram"
+    }
+   ]
+  },
+  {
+   "id": "tripura",
+   "name": "Tripura",
+   "type": "state",
+   "formed": "1972-01-21",
+   "formedText": "The former princely state merged with India in 1949, was a Part C State from 1950 and a Union Territory from 1956, and became a full State on 21 January 1972. It had an elected Council of Ministers from 1963.",
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971",
+   "predecessors": [],
+   "capital": "Agartala",
+   "seats": {
+    "assembly": 60,
+    "lokSabha": 2
+   },
+   "cms": [
+    {
+     "name": "Sachindra Lal Singh",
+     "wd": "Q7396755",
+     "party": "inc",
+     "from": "1963-07-01",
+     "to": "1971-11-01",
+     "unit": "Union Territory",
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Sukhamoy Sen Gupta",
+     "wd": "Q7635772",
+     "party": "inc",
+     "from": "1972-03-20",
+     "to": "1977-04-01",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Prafulla Kumar Das",
+     "wd": null,
+     "party": "cfd",
+     "from": "1977-04-01",
+     "to": "1977-07-26",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Radhika Ranjan Gupta",
+     "wd": "Q7280245",
+     "party": "janata",
+     "from": "1977-07-26",
+     "to": "1977-11-04",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Nripen Chakraborty",
+     "wd": "Q5606368",
+     "party": "cpim",
+     "from": "1978-01-05",
+     "to": "1988-02-05",
+     "unit": null,
+     "acting": false,
+     "note": "Left Front government"
+    },
+    {
+     "name": "Sudhir Ranjan Majumdar",
+     "wd": "Q2363290",
+     "party": "inc",
+     "from": "1988-02-05",
+     "to": "1992-02-19",
+     "unit": null,
+     "acting": false,
+     "note": "INC–Tripura Upajati Juba Samiti coalition"
+    },
+    {
+     "name": "Samir Ranjan Barman",
+     "wd": "Q7409541",
+     "party": "inc",
+     "from": "1992-02-19",
+     "to": "1993-03-10",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Dasarath Deb",
+     "wd": "Q5226518",
+     "party": "cpim",
+     "from": "1993-04-10",
+     "to": "1998-03-11",
+     "unit": null,
+     "acting": false,
+     "note": "Left Front government"
+    },
+    {
+     "name": "Manik Sarkar",
+     "wd": "Q578135",
+     "party": "cpim",
+     "from": "1998-03-11",
+     "to": "2018-03-09",
+     "unit": null,
+     "acting": false,
+     "note": "Left Front government"
+    },
+    {
+     "name": "Biplab Kumar Deb",
+     "wd": "Q47463042",
+     "party": "bjp",
+     "from": "2018-03-09",
+     "to": "2022-05-14",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Manik Saha",
+     "wd": "Q111341502",
+     "party": "bjp",
+     "from": "2022-05-15",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "Braj Kumar Nehru",
+     "wd": "Q743568",
+     "from": "1972-01-21",
+     "to": "1973-09-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lallan Prasad Singh",
+     "wd": "Q6480473",
+     "from": "1973-09-23",
+     "to": "1981-08-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. H. Burney",
+     "wd": "Q7387654",
+     "from": "1981-08-14",
+     "to": "1984-06-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Krishna Rao",
+     "wd": "Q6324156",
+     "from": "1984-06-14",
+     "to": "1989-07-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sultan Singh",
+     "wd": "Q18645853",
+     "from": "1989-07-12",
+     "to": "1990-02-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1990-02-12",
+     "to": "1993-08-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Romesh Bhandari",
+     "wd": "Q7363169",
+     "from": "1993-08-15",
+     "to": "1995-06-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Siddheshwar Prasad",
+     "wd": "Q7508157",
+     "from": "1995-06-16",
+     "to": "2000-06-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Krishna Mohan Seth",
+     "wd": "Q6437456",
+     "from": "2000-06-23",
+     "to": "2003-05-31",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Dinesh Nandan Sahay",
+     "wd": "Q3630251",
+     "from": "2003-06-02",
+     "to": "2009-10-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kamla Beniwal",
+     "wd": "Q1892258",
+     "from": "2009-10-15",
+     "to": "2009-11-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "D. Y. Patil",
+     "wd": "Q301947",
+     "from": "2009-11-27",
+     "to": "2013-03-24",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Devanand Konwar",
+     "wd": "Q1896474",
+     "from": "2013-03-25",
+     "to": "2014-06-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Vakkom Purushothaman",
+     "wd": "Q1897563",
+     "from": "2014-06-30",
+     "to": "2014-07-08",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Padmanabha Acharya",
+     "wd": "Q17355773",
+     "from": "2014-07-21",
+     "to": "2015-05-19",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Tathagata Roy",
+     "wd": "Q7688028",
+     "from": "2015-05-20",
+     "to": "2015-09-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Keshari Nath Tripathi",
+     "wd": "Q6394963",
+     "from": "2015-09-30",
+     "to": "2015-11-20",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Tathagata Roy",
+     "wd": "Q7688028",
+     "from": "2015-11-20",
+     "to": "2018-06-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Keshari Nath Tripathi",
+     "wd": "Q6394963",
+     "from": "2018-06-15",
+     "to": "2018-08-25",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Kaptan Singh Solanki",
+     "wd": "Q16105216",
+     "from": "2018-08-25",
+     "to": "2019-07-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ramesh Bais",
+     "wd": "Q7289378",
+     "from": "2019-07-29",
+     "to": "2021-07-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Satyadeo Narain Arya",
+     "wd": "Q20312274",
+     "from": "2021-07-14",
+     "to": "2023-10-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Indrasena Reddy",
+     "wd": "Q16735070",
+     "from": "2023-10-26",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Tripura (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Tripura"
+    },
+    {
+     "t": "List of governors of Tripura (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Tripura"
+    }
+   ]
+  },
+  {
+   "id": "sikkim",
+   "name": "Sikkim",
+   "type": "state",
+   "formed": "1975-05-16",
+   "formedText": "Sikkim, previously a kingdom under Indian protection and briefly an associate state under the Government of Sikkim Act, 1974, became the 22nd State of India on 16 May 1975.",
+   "act": "Constitution (Thirty-sixth Amendment) Act, 1975",
+   "predecessors": [],
+   "capital": "Gangtok",
+   "seats": {
+    "assembly": 32,
+    "lokSabha": 1
+   },
+   "cms": [
+    {
+     "name": "Kazi Lhendup Dorjee",
+     "wd": "Q2072011",
+     "party": "snc",
+     "from": "1974-07-23",
+     "to": "1975-05-16",
+     "unit": "Sikkim under the Government of Sikkim Act, 1974 (before statehood)",
+     "acting": false,
+     "note": "Headed the elected government formed under the Government of Sikkim Act, 1974; some sources style the post Prime Minister"
+    },
+    {
+     "name": "Kazi Lhendup Dorjee",
+     "wd": "Q2072011",
+     "party": "snc",
+     "from": "1975-05-16",
+     "to": "1979-08-18",
+     "unit": null,
+     "acting": false,
+     "note": "First Chief Minister of the State of Sikkim"
+    },
+    {
+     "name": "Nar Bahadur Bhandari",
+     "wd": "Q3277025",
+     "party": "sjp",
+     "from": "1979-10-18",
+     "to": "1984-05-11",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Bhim Bahadur Gurung",
+     "wd": null,
+     "party": "inc",
+     "from": "1984-05-11",
+     "to": "1984-05-25",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Nar Bahadur Bhandari",
+     "wd": "Q3277025",
+     "party": "sspa",
+     "from": "1985-03-08",
+     "to": "1994-05-17",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Sanchaman Limboo",
+     "wd": "Q16875274",
+     "party": "sspa",
+     "from": "1994-05-18",
+     "to": "1994-12-12",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Pawan Kumar Chamling",
+     "wd": "Q2475703",
+     "party": "sdf",
+     "from": "1994-12-12",
+     "to": "2019-05-27",
+     "unit": null,
+     "acting": false,
+     "note": null
+    },
+    {
+     "name": "Prem Singh Tamang",
+     "wd": "Q23879743",
+     "party": "skm",
+     "from": "2019-05-27",
+     "to": null,
+     "unit": null,
+     "acting": false,
+     "note": null
+    }
+   ],
+   "governors": [
+    {
+     "name": "B. B. Lal",
+     "wd": "Q107283518",
+     "from": "1975-05-16",
+     "to": "1981-01-09",
+     "acting": false,
+     "title": "Governor",
+     "note": "Previously Chief Executive of Sikkim (1973–75)"
+    },
+    {
+     "name": "Homi J. H. Taleyarkhan",
+     "wd": "Q5890746",
+     "from": "1981-01-10",
+     "to": "1984-06-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kona Prabhakara Rao",
+     "wd": "Q3763821",
+     "from": "1984-06-18",
+     "to": "1985-05-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "from": "1985-05-31",
+     "to": "1985-11-20",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "T. V. Rajeswar",
+     "wd": "Q6061749",
+     "from": "1985-11-21",
+     "to": "1989-03-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. K. Bhatnagar",
+     "wd": "Q7387575",
+     "from": "1989-03-02",
+     "to": "1990-02-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. H. Tahiliani",
+     "wd": "Q7280209",
+     "from": "1990-02-08",
+     "to": "1994-09-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "from": "1994-09-21",
+     "to": "1995-11-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. V. Raghunatha Reddy",
+     "wd": "Q6324166",
+     "from": "1995-11-12",
+     "to": "1996-02-09",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Chaudhary Randhir Singh",
+     "wd": "Q41777545",
+     "from": "1996-02-10",
+     "to": "2001-05-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kidar Nath Sahani",
+     "wd": "Q6088290",
+     "from": "2001-05-18",
+     "to": "2002-10-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "V. Rama Rao",
+     "wd": "Q7906200",
+     "from": "2002-10-26",
+     "to": "2006-07-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. S. Gavai",
+     "wd": "Q3595288",
+     "from": "2006-07-13",
+     "to": "2006-08-12",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "V. Rama Rao",
+     "wd": "Q7906200",
+     "from": "2006-08-13",
+     "to": "2007-10-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sudarshan Agarwal",
+     "wd": "Q7633453",
+     "from": "2007-10-25",
+     "to": "2008-07-08",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Balmiki Prasad Singh",
+     "wd": "Q1898326",
+     "from": "2008-07-09",
+     "to": "2013-07-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shriniwas Dadasaheb Patil",
+     "wd": "Q7504125",
+     "from": "2013-07-20",
+     "to": "2018-08-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ganga Prasad",
+     "wd": "Q42308903",
+     "from": "2018-08-26",
+     "to": "2023-02-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Lakshman Prasad Acharya",
+     "wd": "Q28794126",
+     "from": "2023-02-16",
+     "to": "2024-07-31",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Om Prakash Mathur",
+     "wd": "Q7089353",
+     "from": "2024-07-31",
+     "to": "2026-10-19",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Dushyant Kumar Gautam",
+     "wd": "Q87899172",
+     "from": "2026-10-19",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chief Minister of Sikkim (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Sikkim"
+    },
+    {
+     "t": "List of governors of Sikkim (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Sikkim"
+    },
+    {
+     "t": "Northeast Now: President appoints Governors, Dushyant Gautam for Sikkim (October 2026)",
+     "u": "https://nenow.in/national/president-murmu-appoints-governors-for-six-states-names-dushyant-gautam-for-sikkim.html"
+    }
+   ]
+  }
+ ],
+ "newParties": {
+  "bc": "Bangla Congress",
+  "ppa": "People's Party of Arunachal",
+  "udfar": "United Democratic Front (Arunachal Pradesh, 2003)",
+  "nno": "Naga Nationalist Organisation",
+  "udf": "United Democratic Front (Nagaland)",
+  "udfp": "United Democratic Front–Progressive (Nagaland)",
+  "nndp": "Naga National Democratic Party",
+  "npc": "Nagaland People's Council",
+  "muf": "Manipur United Front",
+  "mpp": "Manipur Peoples Party",
+  "mhu": "Manipur Hills Union",
+  "mscp": "Manipur State Congress Party",
+  "samata": "Samata Party",
+  "aphlc": "All Party Hill Leaders Conference",
+  "hpu": "Hill People's Union",
+  "udp": "United Democratic Party (Meghalaya)",
+  "mu": "Mizo Union",
+  "mpc": "Mizoram People's Conference",
+  "cfd": "Congress for Democracy",
+  "snc": "Sikkim National Congress",
+  "sjp": "Sikkim Janata Parishad",
+  "sspa": "Sikkim Sangram Parishad"
+ },
+ "unverified": [
+  "West Bengal: no Governor is recorded between C. V. Ananda Bose's resignation (accepted 5 March 2026) and R. N. Ravi's oath (12 March 2026); whether anyone held charge in between was not established.",
+  "West Bengal: between Mamata Banerjee ceasing to hold office (7 May 2026) and Suvendu Adhikari's oath (9 May 2026) no Chief Minister is listed; this was not President's Rule.",
+  "West Bengal: party label for Ajoy Mukherjee's 1971 government given as Bangla Congress; some lists show INC for that term.",
+  "Odisha: Surjit Singh Barnala held additional charge as Governor during M. M. Rajendran's leave in 2003; start and end dates conflict between sources (4 March vs late October 2003 start; 13 vs 16 November end), so it is not listed as a separate record.",
+  "Odisha: Jogendra Singh (1971–72) is described as acting in some lists; recorded here as Governor (acting=false).",
+  "Assam: Golap Borbora's end/Jogendra Nath Hazarika's start date — Wikidata gives Borbora to 4 September 1979, other lists 9 September 1979; 9 September used.",
+  "Assam: Janaki Ballabh Patnaik's start as Governor given as 27 November 2009 (Wikidata) vs 11 December 2009 (other lists); 11 December used.",
+  "Assam: Hari Dev Joshi's start as Governor 10, 11 or 12 May 1989 depending on source.",
+  "Arunachal Pradesh: heads of the Union Territory administration between 21 January 1972 and 15 August 1975 (Chief Commissioners) not listed; dates not established.",
+  "Arunachal Pradesh / Mizoram: Lieutenant Governor dates (1972–87) come from secondary lists only; Wikidata IDs not found for several of them.",
+  "Nagaland: Oudh Narayan Shrivastava's start as Governor taken as 5 August 1994 (Wikidata); one list gives 23 December 1994.",
+  "Nagaland: party for S. C. Jamir's 1982–86 government recorded as INC; one list shows United Democratic Front–Progressive. K. L. Chishi's 1990 party recorded as INC (not confirmed).",
+  "Nagaland: Gopal Singh Wikidata ID conflicts between baseline entries (Q5584200 vs Q63536789); Q5584200 used.",
+  "Manipur: Chief Commissioners / Lieutenant Governors of the Union Territory before 21 January 1972 not listed.",
+  "Manipur: Longjam Thambou Singh's start 4 October 1967 (lists) vs 13 October 1967 (Wikidata); Raj Kumar Dorendra Singh's 1992–93 term end 31 December 1993 (lists) vs 10 April 1993 (Wikidata); Rishang Keishing's 1981 return 19 June 1981 used.",
+  "Tripura: Chief Commissioners / Lieutenant Governors of the Union Territory before 21 January 1972 not listed.",
+  "Tripura: Prafulla Kumar Das's Wikidata ID not confirmed (left null).",
+  "Mizoram: no Governor listed between Kambhampati Hari Babu's move to Odisha (3 January 2025) and Vijay Kumar Singh's oath (16 January 2025).",
+  "Mizoram: B. D. Mishra's acting tenure (August–November 2021) and Indrasena Reddy's (September–October 2024) taken from a single secondary list.",
+  "Sikkim: Kazi Lhendup Dorjee's party after statehood (Sikkim National Congress merged into the INC, and he later joined the Janata Party, according to some accounts) — recorded as Sikkim National Congress throughout.",
+  "Sikkim: Pawan Kumar Chamling's start 12 December 1994 (Wikidata) vs 13 December 1994 (other lists).",
+  "Sikkim: Bhim Bahadur Gurung's Wikidata ID not found (left null).",
+  "Meghalaya: Williamson A. Sangma's end date in 1978 (3 March) leaves a gap to D. D. Pugh's oath (10 March); not clarified."
+ ]
+}

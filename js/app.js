@@ -1110,7 +1110,7 @@ What it should say (and a source, if you have one):
         <div>
           ${ex ? plainCard("art:" + a.id, [{ cls: "s", t: ex.s }, { t: ex.e }])
                : `<div class="notice">Plain-language explanation not yet written for this article.</div>`}
-          ${((window.COI_UPDATES || {})[a.id] || []).map(u => `<div class="update-note"><b>Update since this text edition (${esc(u.date)}):</b> ${esc(u.text)} ${(u.sources || []).filter(x => /^https?:/.test(x)).map(x => `<a href="${esc(x)}" target="_blank" rel="noopener noreferrer">Source</a>`).join(" ")}</div>`).join("")}
+          ${updateNotes(a.id)}
           ${VIS ? VIS.forArticle(a.id).map(v => VIS.card(v, false)).join("") : ""}
           <div class="verbatim" id="verbatim"><div class="label"><span id="vlabel">Verbatim text <span class="muted" style="font-weight:500;text-transform:none;letter-spacing:0">· as on 1 May 2024</span></span><span class="label-actions">${tmAvailable(a) ? `<button class="tmbtn" id="tmToggle" title="See how this article read on an earlier date">⏱ Time machine</button>` : ""}${readToolbar()}</span></div><div id="tmbar"></div><div id="vbody">${renderVerbatim(a.text, a.fn, a.omitted, a.notes)}</div></div>
           <div class="partpos small muted">Article ${a.part.articles.indexOf(a) + 1} of ${a.part.articles.length} in Part ${a.part.id} <span class="bar"><span style="width:${((a.part.articles.indexOf(a) + 1) / a.part.articles.length * 100).toFixed(1)}%"></span></span> <span class="kbd-hint">Use <kbd>←</kbd> <kbd>→</kbd> to move between articles</span></div>
@@ -1188,6 +1188,9 @@ What it should say (and a source, if you have one):
         title: `${esc(sc.id)} Schedule — ${esc((SCHMETA[sc.id] || {}).title || "")}`, sub: esc((SCHMETA[sc.id] || {}).about || "") })))}`, "schedules");
   }
 
+  function updateNotes(key) {
+    return ((window.COI_UPDATES || {})[key] || []).map(u => `<div class="update-note"><b>Update since this text edition (${esc(u.date)}):</b> ${esc(u.text)} ${(u.sources || []).filter(x => /^https?:/.test(x)).map(x => `<a href="${esc(x)}" target="_blank" rel="noopener noreferrer">Source</a>`).join(" ")}</div>`).join("");
+  }
   function viewSchedule(id) {
     const s = T.schedules.find(x => x.id === id);
     if (!s) return notFound();
@@ -1202,6 +1205,7 @@ What it should say (and a source, if you have one):
         <div>
           ${plainCard("sch:" + id, [{ t: meta.about || "" }])}
           ${id === "First" ? `<div class="notice">In the official edition this Schedule is a two-column table (Name | Territories). Text extracted from the PDF keeps every word in order, but some State names and their territory descriptions appear on separate lines rather than side by side.</div>` : ""}
+          ${updateNotes("Sch-" + id)}
           <div class="verbatim"><div class="label">Verbatim text</div>${renderVerbatim(txt, s.fn, false, s.notes)}</div>
         </div>
         <aside class="side">${historyCard("Sch-" + id, hist)}</aside>
@@ -1589,6 +1593,7 @@ What it should say (and a source, if you have one):
   (window.COI_RIGHTS || []).forEach(r => SEARCH.push({ type: "Know your rights", title: r.q, sub: r.short, href: "#/rights/" + r.id, ttl: (r.q + " " + r.tags.join(" ")).toLowerCase(), text: (r.short + " " + r.steps.join(" ")).toLowerCase() }));
   LKEY.forEach(k => SEARCH.push({ type: "Law · " + k.year, title: k.title, sub: k.summary, href: "#/law/" + k.id, ttl: (k.title + " " + k.short).toLowerCase(), text: (k.summary + " " + k.why + " " + (k.points || []).join(" ")).toLowerCase() }));
   LACTS.forEach(x => { if (!x.k) SEARCH.push({ type: "Central Act · " + x.y, title: x.t, sub: x.lt || "", href: "#/laws", ext: indiaCode(x.u), ttl: x.t.toLowerCase(), text: (x.lt || "").toLowerCase(), low: true }); });
+  (window.COI_SEARCH_EXTRA || []).forEach(x => SEARCH.push(x));
   T.schedules.forEach(s => SEARCH.push({ type: "Schedule", title: s.id + " Schedule — " + ((SCHMETA[s.id] || {}).title || ""), sub: (SCHMETA[s.id] || {}).about, href: "#/schedule/" + s.id, ttl: (s.id + " schedule " + ((SCHMETA[s.id] || {}).title || "")).toLowerCase(), text: "" }));
 
   function search(q) {
@@ -1710,9 +1715,15 @@ What it should say (and a source, if you have one):
       case "graph":
         render(`<div id="graphRoot"></div>`, "graph");
         return window.COI_GRAPH ? window.COI_GRAPH.mount($("#graphRoot"), params) : null;
-      default: return notFound();
+      default: {
+        // views registered by other modules (e.g. js/govt.js) get the app's helpers
+        const ext = (window.COI_ROUTES || {})[seg[0]];
+        return ext ? ext(APP, seg, params) : notFound();
+      }
     }
   }
+  const APP = { render, esc, $, view, plainCard, dirRow, dirGroup, sourcesCard, notFound, ordinal, artLink, refLink,
+    AMENDS, amendByN, CASES, caseById, LACTS, LKEY, lawById, indiaCode, isoDate: d => d.toISOString().slice(0, 10) };
 
   // expose shared model for graph.js
   window.COI_MODEL = { ARTS, byId, PARTS, THEMES, themesOf, CASES, caseById, XREFS, EXPLAIN, AMENDS, amendsOf, esc };

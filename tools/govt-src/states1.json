@@ -1,0 +1,4128 @@
+{
+ "states": [
+  {
+   "id": "maharashtra",
+   "name": "Maharashtra",
+   "type": "state",
+   "formed": "1960-05-01",
+   "formedText": "Maharashtra was created on 1 May 1960 when the bilingual Bombay State was divided into Maharashtra and Gujarat. Bombay State had itself been enlarged on 1 November 1956 under the States Reorganisation Act, 1956.",
+   "act": "The Bombay Reorganisation Act, 1960",
+   "predecessors": [
+    {
+     "name": "Province of Bombay",
+     "from": "1947-08-15",
+     "to": "1950-01-25"
+    },
+    {
+     "name": "Bombay State",
+     "from": "1950-01-26",
+     "to": "1960-04-30"
+    }
+   ],
+   "capital": "Mumbai",
+   "seats": {
+    "assembly": 288,
+    "lokSabha": 48
+   },
+   "cms": [
+    {
+     "name": "B. G. Kher",
+     "wd": "Q1010258",
+     "party": "inc",
+     "from": "1947-08-15",
+     "to": "1952-04-21",
+     "acting": false,
+     "note": "Premier of the Province of Bombay from 30 April 1946; listed here from 15 August 1947. Became Chief Minister of Bombay State when the Constitution came into force on 26 January 1950.",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "inc",
+     "from": "1952-04-21",
+     "to": "1956-10-31",
+     "acting": false,
+     "note": "",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Yashwantrao Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "from": "1956-11-01",
+     "to": "1960-04-30",
+     "acting": false,
+     "note": "Chief Minister of the enlarged bilingual Bombay State formed under the States Reorganisation Act, 1956.",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Yashwantrao Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "from": "1960-05-01",
+     "to": "1962-11-20",
+     "acting": false,
+     "note": "Left office on moving to the Union Cabinet as Defence Minister; end date as given in the state's list of Chief Ministers."
+    },
+    {
+     "name": "Marotrao Kannamwar",
+     "wd": "Q6772400",
+     "party": "inc",
+     "from": "1962-11-20",
+     "to": "1963-11-24",
+     "acting": false,
+     "note": "Died in office."
+    },
+    {
+     "name": "P. K. Sawant",
+     "wd": "Q16911380",
+     "party": "inc",
+     "from": "1963-11-25",
+     "to": "1963-12-05",
+     "acting": true,
+     "note": "Interim Chief Minister after Kannamwar's death."
+    },
+    {
+     "name": "Vasantrao Naik",
+     "wd": "Q6002332",
+     "party": "inc",
+     "from": "1963-12-05",
+     "to": "1975-02-21",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Shankarrao Chavan",
+     "wd": "Q5607249",
+     "party": "inc",
+     "from": "1975-02-21",
+     "to": "1977-05-17",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Vasantdada Patil",
+     "wd": "Q7405828",
+     "party": "inc",
+     "from": "1977-05-17",
+     "to": "1978-07-18",
+     "acting": false,
+     "note": "From 5 March 1978 headed a coalition of the two Congress parties formed after the January 1978 split."
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "ics",
+     "from": "1978-07-18",
+     "to": "1980-02-17",
+     "acting": false,
+     "note": "Headed the Progressive Democratic Front coalition after breaking away from the Congress."
+    },
+    {
+     "name": "A. R. Antulay",
+     "wd": "Q3595206",
+     "party": "inci",
+     "from": "1980-06-09",
+     "to": "1982-01-21",
+     "acting": false,
+     "note": "Resigned on 12 January 1982; successor sworn in on 21 January 1982."
+    },
+    {
+     "name": "Babasaheb Bhosale",
+     "wd": "Q797584",
+     "party": "inci",
+     "from": "1982-01-21",
+     "to": "1983-02-02",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Vasantdada Patil",
+     "wd": "Q7405828",
+     "party": "inci",
+     "from": "1983-02-02",
+     "to": "1985-06-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Shivajirao Patil Nilangekar",
+     "wd": "Q7406368",
+     "party": "inc",
+     "from": "1985-06-03",
+     "to": "1986-03-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Shankarrao Chavan",
+     "wd": "Q5607249",
+     "party": "inc",
+     "from": "1986-03-12",
+     "to": "1988-06-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "inc",
+     "from": "1988-06-26",
+     "to": "1991-06-25",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Sudhakarrao Naik",
+     "wd": "Q7406163",
+     "party": "inc",
+     "from": "1991-06-25",
+     "to": "1993-03-06",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "inc",
+     "from": "1993-03-06",
+     "to": "1995-03-14",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Manohar Joshi",
+     "wd": "Q3629885",
+     "party": "ss",
+     "from": "1995-03-14",
+     "to": "1999-02-01",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Narayan Rane",
+     "wd": "Q3631470",
+     "party": "ss",
+     "from": "1999-02-01",
+     "to": "1999-10-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "from": "1999-10-18",
+     "to": "2003-01-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Sushilkumar Shinde",
+     "wd": "Q3504490",
+     "party": "inc",
+     "from": "2003-01-18",
+     "to": "2004-11-01",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "from": "2004-11-01",
+     "to": "2008-12-08",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Ashok Chavan",
+     "wd": "Q3345623",
+     "party": "inc",
+     "from": "2008-12-08",
+     "to": "2010-11-11",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Prithviraj Chavan",
+     "wd": "Q3520217",
+     "party": "inc",
+     "from": "2010-11-11",
+     "to": "2014-09-28",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Devendra Fadnavis",
+     "wd": "Q16728896",
+     "party": "bjp",
+     "from": "2014-10-31",
+     "to": "2019-11-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Devendra Fadnavis",
+     "wd": "Q16728896",
+     "party": "bjp",
+     "from": "2019-11-23",
+     "to": "2019-11-28",
+     "acting": false,
+     "note": "Resigned on 26 November 2019 before a floor test."
+    },
+    {
+     "name": "Uddhav Thackeray",
+     "wd": "Q3634346",
+     "party": "ss",
+     "from": "2019-11-28",
+     "to": "2022-06-30",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Eknath Shinde",
+     "wd": "Q18750400",
+     "party": "ss",
+     "from": "2022-06-30",
+     "to": "2024-12-05",
+     "acting": false,
+     "note": "The Election Commission of India recognised the faction he led as the Shiv Sena in February 2023."
+    },
+    {
+     "name": "Devendra Fadnavis",
+     "wd": "Q16728896",
+     "party": "bjp",
+     "from": "2024-12-05",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "John Colville",
+     "wd": "Q6226788",
+     "from": "1947-08-15",
+     "to": "1948-01-05",
+     "acting": false,
+     "title": "Governor",
+     "note": "Governor since 24 March 1943; listed here from 15 August 1947.",
+     "unit": "Province of Bombay"
+    },
+    {
+     "name": "Raja Maharaj Singh",
+     "wd": "Q7285483",
+     "from": "1948-01-06",
+     "to": "1952-05-30",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Girija Shankar Bajpai",
+     "wd": "Q5564275",
+     "from": "1952-05-30",
+     "to": "1954-12-05",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office.",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "from": "1954-12-05",
+     "to": "1955-03-02",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court.",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Harekrushna Mahatab",
+     "wd": "Q5092244",
+     "from": "1955-03-02",
+     "to": "1956-10-14",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "from": "1956-10-14",
+     "to": "1956-12-10",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court.",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Sri Prakasa",
+     "wd": "Q7586186",
+     "from": "1956-12-10",
+     "to": "1960-04-30",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Bombay State"
+    },
+    {
+     "name": "Sri Prakasa",
+     "wd": "Q7586186",
+     "from": "1960-05-01",
+     "to": "1962-04-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. Subbarayan",
+     "wd": "Q7117559",
+     "from": "1962-04-17",
+     "to": "1962-10-06",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "H. K. Chainani",
+     "wd": "Q55419018",
+     "from": "1962-10-06",
+     "to": "1962-11-28",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court."
+    },
+    {
+     "name": "Vijaya Lakshmi Pandit",
+     "wd": "Q465047",
+     "from": "1962-11-28",
+     "to": "1964-10-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "H. K. Chainani",
+     "wd": "Q55419018",
+     "from": "1964-10-18",
+     "to": "1964-11-14",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "P. V. Cherian",
+     "wd": "Q7117582",
+     "from": "1964-11-14",
+     "to": "1969-11-08",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "S. P. Kotval",
+     "wd": "Q7387736",
+     "from": "1969-11-08",
+     "to": "1970-02-26",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court."
+    },
+    {
+     "name": "Ali Yavar Jung",
+     "wd": "Q4725266",
+     "from": "1970-02-26",
+     "to": "1976-12-11",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "R. M. Kantawala",
+     "wd": "Q44884967",
+     "from": "1976-12-11",
+     "to": "1977-04-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court."
+    },
+    {
+     "name": "Sadiq Ali",
+     "wd": "Q7586241",
+     "from": "1977-04-30",
+     "to": "1980-11-03",
+     "acting": false,
+     "title": "Governor",
+     "note": "Sources differ on the end date (3 or 8 November 1980); he took office as Governor of Tamil Nadu on 4 November 1980."
+    },
+    {
+     "name": "Om Prakash Mehra",
+     "wd": "Q7089355",
+     "from": "1980-11-03",
+     "to": "1982-03-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Idris Hasan Latif",
+     "wd": "Q5989609",
+     "from": "1982-03-06",
+     "to": "1985-04-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Konda Madhava Reddy",
+     "wd": "Q16013936",
+     "from": "1985-04-16",
+     "to": "1985-05-31",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court."
+    },
+    {
+     "name": "Kona Prabhakara Rao",
+     "wd": "Q3763821",
+     "from": "1985-05-31",
+     "to": "1986-04-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shankar Dayal Sharma",
+     "wd": "Q332157",
+     "from": "1986-04-03",
+     "to": "1987-09-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. K. Desai",
+     "wd": "",
+     "from": "1987-09-03",
+     "to": "1987-11-02",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "Chittatosh Mookerjee",
+     "wd": "Q53535583",
+     "from": "1987-11-02",
+     "to": "1988-02-20",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court."
+    },
+    {
+     "name": "Kasu Brahmananda Reddy",
+     "wd": "Q3764086",
+     "from": "1988-02-20",
+     "to": "1990-01-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Chittatosh Mookerjee",
+     "wd": "Q53535583",
+     "from": "1990-01-18",
+     "to": "1990-02-14",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "from": "1990-02-15",
+     "to": "1992-04-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sarup Singh",
+     "wd": "Q25589250",
+     "from": "1992-04-24",
+     "to": "1992-05-15",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge."
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "from": "1992-05-16",
+     "to": "1993-01-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. C. Alexander",
+     "wd": "Q3521378",
+     "from": "1993-01-12",
+     "to": "2002-07-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. K. Thakker",
+     "wd": "Q5006625",
+     "from": "2002-07-13",
+     "to": "2002-10-10",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Bombay High Court."
+    },
+    {
+     "name": "Mohammed Fazal",
+     "wd": "Q6893082",
+     "from": "2002-10-10",
+     "to": "2004-12-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. Krishna",
+     "wd": "Q58292",
+     "from": "2004-12-12",
+     "to": "2008-03-08",
+     "acting": false,
+     "title": "Governor",
+     "note": "Some sources give 6 December 2004 as the start date."
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "from": "2008-03-09",
+     "to": "2010-01-22",
+     "acting": false,
+     "title": "Governor",
+     "note": "Held additional charge until 20 July 2008, then appointed full-time."
+    },
+    {
+     "name": "K. Sankaranarayanan",
+     "wd": "Q1898192",
+     "from": "2010-01-22",
+     "to": "2014-08-24",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Om Prakash Kohli",
+     "wd": "Q17355671",
+     "from": "2014-08-24",
+     "to": "2014-08-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Gujarat)."
+    },
+    {
+     "name": "C. Vidyasagar Rao",
+     "wd": "Q13631996",
+     "from": "2014-08-30",
+     "to": "2019-09-04",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhagat Singh Koshyari",
+     "wd": "Q4900607",
+     "from": "2019-09-05",
+     "to": "2023-02-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ramesh Bais",
+     "wd": "Q7289378",
+     "from": "2023-02-18",
+     "to": "2024-07-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. P. Radhakrishnan",
+     "wd": "Q15472832",
+     "from": "2024-07-31",
+     "to": "2025-09-11",
+     "acting": false,
+     "title": "Governor",
+     "note": "Left office on election as Vice-President of India."
+    },
+    {
+     "name": "Acharya Devvrat",
+     "wd": "Q20781437",
+     "from": "2025-09-15",
+     "to": "2026-03-09",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Gujarat)."
+    },
+    {
+     "name": "Jishnu Dev Varma",
+     "wd": "Q50385022",
+     "from": "2026-03-10",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Maharashtra (list, cross-checked)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Maharashtra"
+    },
+    {
+     "t": "Wikipedia: List of governors of Maharashtra (incl. Bombay State)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Maharashtra"
+    },
+    {
+     "t": "Wikipedia: Governor of Bombay",
+     "u": "https://en.wikipedia.org/wiki/Governor_of_Bombay"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "andhra-pradesh",
+   "name": "Andhra Pradesh",
+   "type": "state",
+   "formed": "1956-11-01",
+   "formedText": "Andhra State was carved out of Madras State on 1 October 1953; on 1 November 1956 it was merged with the Telugu-speaking Telangana region of Hyderabad State to form Andhra Pradesh. The present, residual state dates from 2 June 2014, when Telangana was separated from it.",
+   "act": "The States Reorganisation Act, 1956",
+   "predecessors": [
+    {
+     "name": "Andhra State",
+     "from": "1953-10-01",
+     "to": "1956-10-31"
+    }
+   ],
+   "capital": "Amaravati",
+   "seats": {
+    "assembly": 175,
+    "lokSabha": 25
+   },
+   "cms": [
+    {
+     "name": "Tanguturi Prakasam",
+     "wd": "Q3523054",
+     "party": "inc",
+     "from": "1953-10-01",
+     "to": "1954-11-15",
+     "acting": false,
+     "note": "",
+     "unit": "Andhra State"
+    },
+    {
+     "name": "Bezawada Gopala Reddy",
+     "wd": "Q4900304",
+     "party": "inc",
+     "from": "1955-03-28",
+     "to": "1956-10-31",
+     "acting": false,
+     "note": "",
+     "unit": "Andhra State"
+    },
+    {
+     "name": "Neelam Sanjiva Reddy",
+     "wd": "Q336913",
+     "party": "inc",
+     "from": "1956-11-01",
+     "to": "1960-01-11",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Damodaram Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "from": "1960-01-11",
+     "to": "1962-03-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Neelam Sanjiva Reddy",
+     "wd": "Q336913",
+     "party": "inc",
+     "from": "1962-03-12",
+     "to": "1964-02-20",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Kasu Brahmananda Reddy",
+     "wd": "Q3764086",
+     "party": "inc",
+     "from": "1964-02-21",
+     "to": "1971-09-30",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "incr",
+     "from": "1971-09-30",
+     "to": "1973-01-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Jalagam Vengala Rao",
+     "wd": "Q6125834",
+     "party": "incr",
+     "from": "1973-12-10",
+     "to": "1978-03-06",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Marri Chenna Reddy",
+     "wd": "Q3764358",
+     "party": "inci",
+     "from": "1978-03-06",
+     "to": "1980-10-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Tanguturi Anjaiah",
+     "wd": "Q3764370",
+     "party": "inci",
+     "from": "1980-10-11",
+     "to": "1982-02-24",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Bhavanam Venkatarami Reddy",
+     "wd": "Q4901518",
+     "party": "inci",
+     "from": "1982-02-24",
+     "to": "1982-09-20",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Kotla Vijaya Bhaskara Reddy",
+     "wd": "Q3763961",
+     "party": "inci",
+     "from": "1982-09-20",
+     "to": "1983-01-09",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. T. Rama Rao",
+     "wd": "Q2646553",
+     "party": "tdp",
+     "from": "1983-01-09",
+     "to": "1984-08-16",
+     "acting": false,
+     "note": "Removed from office by the Governor on 16 August 1984; reinstated on 16 September 1984."
+    },
+    {
+     "name": "Nadendla Bhaskara Rao",
+     "wd": "Q6957542",
+     "party": "tdp",
+     "from": "1984-08-16",
+     "to": "1984-09-16",
+     "acting": false,
+     "note": "Led a breakaway group of Telugu Desam legislators supported by the Congress; resigned before a floor test."
+    },
+    {
+     "name": "N. T. Rama Rao",
+     "wd": "Q2646553",
+     "party": "tdp",
+     "from": "1984-09-16",
+     "to": "1989-12-02",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Marri Chenna Reddy",
+     "wd": "Q3764358",
+     "party": "inc",
+     "from": "1989-12-03",
+     "to": "1990-12-17",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Janardhana Reddy",
+     "wd": "Q3764382",
+     "party": "inc",
+     "from": "1990-12-17",
+     "to": "1992-10-09",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Kotla Vijaya Bhaskara Reddy",
+     "wd": "Q3763961",
+     "party": "inc",
+     "from": "1992-10-09",
+     "to": "1994-12-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. T. Rama Rao",
+     "wd": "Q2646553",
+     "party": "tdp",
+     "from": "1994-12-12",
+     "to": "1995-09-01",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Chandrababu Naidu",
+     "wd": "Q3518013",
+     "party": "tdp",
+     "from": "1995-09-01",
+     "to": "2004-05-13",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Y. S. Rajasekhara Reddy",
+     "wd": "Q2063696",
+     "party": "inc",
+     "from": "2004-05-14",
+     "to": "2009-09-02",
+     "acting": false,
+     "note": "Died in office."
+    },
+    {
+     "name": "K. Rosaiah",
+     "wd": "Q1898405",
+     "party": "inc",
+     "from": "2009-09-03",
+     "to": "2010-11-24",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Kiran Kumar Reddy",
+     "wd": "Q2114952",
+     "party": "inc",
+     "from": "2010-11-25",
+     "to": "2014-03-01",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Chandrababu Naidu",
+     "wd": "Q3518013",
+     "party": "tdp",
+     "from": "2014-06-08",
+     "to": "2019-05-29",
+     "acting": false,
+     "note": "First Chief Minister of the residual state after the bifurcation of 2 June 2014."
+    },
+    {
+     "name": "Y. S. Jagan Mohan Reddy",
+     "wd": "Q3531971",
+     "party": "ysrcp",
+     "from": "2019-05-30",
+     "to": "2024-06-11",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Chandrababu Naidu",
+     "wd": "Q3518013",
+     "party": "tdp",
+     "from": "2024-06-12",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "Chandulal Madhavlal Trivedi",
+     "wd": "Q5071509",
+     "from": "1953-10-01",
+     "to": "1956-10-31",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Andhra State"
+    },
+    {
+     "name": "Chandulal Madhavlal Trivedi",
+     "wd": "Q5071509",
+     "from": "1956-11-01",
+     "to": "1957-07-31",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhim Sen Sachar",
+     "wd": "Q3576672",
+     "from": "1957-08-01",
+     "to": "1962-09-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. Shrinagesh",
+     "wd": "Q7426948",
+     "from": "1962-09-08",
+     "to": "1964-05-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Pattom A. Thanu Pillai",
+     "wd": "Q3595542",
+     "from": "1964-05-04",
+     "to": "1968-04-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Khandubhai Kasanji Desai",
+     "wd": "Q17495751",
+     "from": "1968-04-11",
+     "to": "1975-01-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. Obul Reddy",
+     "wd": "Q7387726",
+     "from": "1975-01-25",
+     "to": "1976-01-09",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Andhra Pradesh High Court."
+    },
+    {
+     "name": "Mohan Lal Sukhadia",
+     "wd": "Q1942799",
+     "from": "1976-01-10",
+     "to": "1976-06-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. D. Bhandare",
+     "wd": "Q7289285",
+     "from": "1976-06-16",
+     "to": "1977-02-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. J. Divan",
+     "wd": "Q4833807",
+     "from": "1977-02-17",
+     "to": "1977-05-04",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Andhra Pradesh High Court."
+    },
+    {
+     "name": "Sharda Mukherjee",
+     "wd": "Q7489462",
+     "from": "1977-05-05",
+     "to": "1978-08-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. C. Abraham",
+     "wd": "Q13111511",
+     "from": "1978-08-15",
+     "to": "1983-08-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Thakur Ram Lal",
+     "wd": "Q2155313",
+     "from": "1983-08-15",
+     "to": "1984-08-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shankar Dayal Sharma",
+     "wd": "Q332157",
+     "from": "1984-08-29",
+     "to": "1985-11-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kumudben Joshi",
+     "wd": "Q6444064",
+     "from": "1985-11-26",
+     "to": "1990-02-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Krishan Kant",
+     "wd": "Q983744",
+     "from": "1990-02-07",
+     "to": "1997-08-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gopala Ramanujam",
+     "wd": "Q5584209",
+     "from": "1997-08-22",
+     "to": "1997-11-23",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge."
+    },
+    {
+     "name": "C. Rangarajan",
+     "wd": "Q3531998",
+     "from": "1997-11-24",
+     "to": "2003-01-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "from": "2003-01-03",
+     "to": "2004-11-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sushilkumar Shinde",
+     "wd": "Q3504490",
+     "from": "2004-11-04",
+     "to": "2006-01-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Rameshwar Thakur",
+     "wd": "Q7289466",
+     "from": "2006-01-29",
+     "to": "2007-08-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "from": "2007-08-22",
+     "to": "2009-12-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "E. S. L. Narasimhan",
+     "wd": "Q1895619",
+     "from": "2009-12-28",
+     "to": "2019-07-24",
+     "acting": false,
+     "title": "Governor",
+     "note": "Held additional charge until 22 January 2010; also Governor of Telangana from 2 June 2014."
+    },
+    {
+     "name": "Biswabhusan Harichandan",
+     "wd": "Q61556023",
+     "from": "2019-07-24",
+     "to": "2023-02-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. Abdul Nazeer",
+     "wd": "Q28962585",
+     "from": "2023-02-24",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Andhra Pradesh",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Andhra_Pradesh"
+    },
+    {
+     "t": "Wikipedia: List of governors of Andhra Pradesh",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Andhra_Pradesh"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "telangana",
+   "name": "Telangana",
+   "type": "state",
+   "formed": "2014-06-02",
+   "formedText": "Telangana became India's 29th state on 2 June 2014, when it was separated from Andhra Pradesh. The region had formed most of Hyderabad State until 1956 and was part of Andhra Pradesh from 1 November 1956.",
+   "act": "The Andhra Pradesh Reorganisation Act, 2014",
+   "predecessors": [
+    {
+     "name": "Hyderabad State",
+     "from": "1950-01-26",
+     "to": "1956-10-31"
+    },
+    {
+     "name": "Andhra Pradesh",
+     "from": "1956-11-01",
+     "to": "2014-06-01"
+    }
+   ],
+   "capital": "Hyderabad",
+   "seats": {
+    "assembly": 119,
+    "lokSabha": 17
+   },
+   "cms": [
+    {
+     "name": "M. K. Vellodi",
+     "wd": "Q3631395",
+     "party": "none",
+     "from": "1949-12-01",
+     "to": "1952-03-06",
+     "acting": false,
+     "note": "Civil servant appointed by the Government of India to head Hyderabad's civilian government.",
+     "unit": "Hyderabad State"
+    },
+    {
+     "name": "Burgula Ramakrishna Rao",
+     "wd": "Q3595576",
+     "party": "inc",
+     "from": "1952-03-06",
+     "to": "1956-10-31",
+     "acting": false,
+     "note": "",
+     "unit": "Hyderabad State"
+    },
+    {
+     "name": "K. Chandrashekar Rao",
+     "wd": "Q33168",
+     "party": "brs",
+     "from": "2014-06-02",
+     "to": "2023-12-06",
+     "acting": false,
+     "note": "Party was named Telangana Rashtra Samithi until 2022."
+    },
+    {
+     "name": "Revanth Reddy",
+     "wd": "Q7317733",
+     "party": "inc",
+     "from": "2023-12-07",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "Mir Osman Ali Khan",
+     "wd": "Q468298",
+     "from": "1950-01-26",
+     "to": "1956-10-31",
+     "acting": false,
+     "title": "Rajpramukh",
+     "note": "The Nizam of Hyderabad, recognised as Rajpramukh under the Constitution.",
+     "unit": "Hyderabad State"
+    },
+    {
+     "name": "E. S. L. Narasimhan",
+     "wd": "Q1895619",
+     "from": "2014-06-02",
+     "to": "2019-09-07",
+     "acting": false,
+     "title": "Governor",
+     "note": "Also Governor of Andhra Pradesh until 24 July 2019."
+    },
+    {
+     "name": "Tamilisai Soundararajan",
+     "wd": "Q17198781",
+     "from": "2019-09-08",
+     "to": "2024-03-19",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. P. Radhakrishnan",
+     "wd": "Q15472832",
+     "from": "2024-03-20",
+     "to": "2024-07-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Jharkhand)."
+    },
+    {
+     "name": "Jishnu Dev Varma",
+     "wd": "Q50385022",
+     "from": "2024-07-31",
+     "to": "2026-03-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shiv Pratap Shukla",
+     "wd": "Q7499213",
+     "from": "2026-03-11",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Telangana",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Telangana"
+    },
+    {
+     "t": "Wikipedia: List of governors of Telangana",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Telangana"
+    },
+    {
+     "t": "Wikipedia: Hyderabad State (1948-1956)",
+     "u": "https://en.wikipedia.org/wiki/Hyderabad_State_(1948–1956)"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "karnataka",
+   "name": "Karnataka",
+   "type": "state",
+   "formed": "1956-11-01",
+   "formedText": "The former Mysore State was enlarged on 1 November 1956 by adding Kannada-speaking areas of Bombay, Madras and Hyderabad states and Coorg. The enlarged state kept the name Mysore until it was renamed Karnataka on 1 November 1973.",
+   "act": "The States Reorganisation Act, 1956",
+   "predecessors": [
+    {
+     "name": "Mysore (princely state)",
+     "from": "1947-08-15",
+     "to": "1950-01-25"
+    },
+    {
+     "name": "Mysore State",
+     "from": "1950-01-26",
+     "to": "1973-10-31"
+    }
+   ],
+   "capital": "Bengaluru",
+   "seats": {
+    "assembly": 224,
+    "lokSabha": 28
+   },
+   "cms": [
+    {
+     "name": "K. Chengalaraya Reddy",
+     "wd": "Q6323235",
+     "party": "inc",
+     "from": "1947-10-25",
+     "to": "1952-03-30",
+     "acting": false,
+     "note": "Headed the first popular ministry of the princely State of Mysore; continued as Chief Minister of Mysore State from 26 January 1950.",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Kengal Hanumanthaiah",
+     "wd": "Q6389169",
+     "party": "inc",
+     "from": "1952-03-30",
+     "to": "1956-08-19",
+     "acting": false,
+     "note": "",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Kadidal Manjappa",
+     "wd": "Q6345495",
+     "party": "inc",
+     "from": "1956-08-19",
+     "to": "1956-10-31",
+     "acting": false,
+     "note": "",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "S. Nijalingappa",
+     "wd": "Q554171",
+     "party": "inc",
+     "from": "1956-11-01",
+     "to": "1958-05-16",
+     "acting": false,
+     "note": "First Chief Minister of the enlarged Mysore State formed under the States Reorganisation Act, 1956.",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "B. D. Jatti",
+     "wd": "Q555247",
+     "party": "inc",
+     "from": "1958-05-16",
+     "to": "1962-03-14",
+     "acting": false,
+     "note": "",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "S. R. Kanthi",
+     "wd": "Q7387786",
+     "party": "inc",
+     "from": "1962-03-14",
+     "to": "1962-06-21",
+     "acting": false,
+     "note": "",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "S. Nijalingappa",
+     "wd": "Q554171",
+     "party": "inc",
+     "from": "1962-06-21",
+     "to": "1968-05-29",
+     "acting": false,
+     "note": "",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inco",
+     "from": "1968-05-29",
+     "to": "1971-03-18",
+     "acting": false,
+     "note": "Congress member until the November 1969 split; thereafter Congress (O).",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "D. Devaraj Urs",
+     "wd": "Q5203561",
+     "party": "inc",
+     "from": "1972-03-20",
+     "to": "1973-10-31",
+     "acting": false,
+     "note": "",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "D. Devaraj Urs",
+     "wd": "Q5203561",
+     "party": "inc",
+     "from": "1973-11-01",
+     "to": "1977-12-31",
+     "acting": false,
+     "note": "The state was renamed Karnataka on 1 November 1973."
+    },
+    {
+     "name": "D. Devaraj Urs",
+     "wd": "Q5203561",
+     "party": "inci",
+     "from": "1978-02-28",
+     "to": "1980-01-12",
+     "acting": false,
+     "note": "Elected on the Congress (I) ticket in 1978; broke with that party in 1979 and led the Congress (U)."
+    },
+    {
+     "name": "R. Gundu Rao",
+     "wd": "Q15716330",
+     "party": "inci",
+     "from": "1980-01-12",
+     "to": "1983-01-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Ramakrishna Hegde",
+     "wd": "Q982824",
+     "party": "janata",
+     "from": "1983-01-10",
+     "to": "1988-08-13",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "S. R. Bommai",
+     "wd": "Q7387781",
+     "party": "janata",
+     "from": "1988-08-13",
+     "to": "1989-04-21",
+     "acting": false,
+     "note": "The Janata Party in the state merged into the Janata Dal in October 1988."
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inc",
+     "from": "1989-11-30",
+     "to": "1990-10-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "S. Bangarappa",
+     "wd": "Q3536460",
+     "party": "inc",
+     "from": "1990-10-17",
+     "to": "1992-11-19",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. Veerappa Moily",
+     "wd": "Q3519659",
+     "party": "inc",
+     "from": "1992-11-19",
+     "to": "1994-12-11",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "H. D. Deve Gowda",
+     "wd": "Q377870",
+     "party": "jd",
+     "from": "1994-12-11",
+     "to": "1996-05-31",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "J. H. Patel",
+     "wd": "Q6105894",
+     "party": "jd",
+     "from": "1996-05-31",
+     "to": "1999-10-11",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "S. M. Krishna",
+     "wd": "Q58292",
+     "party": "inc",
+     "from": "1999-10-11",
+     "to": "2004-05-28",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Dharam Singh",
+     "wd": "Q562303",
+     "party": "inc",
+     "from": "2004-05-28",
+     "to": "2006-02-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "H. D. Kumaraswamy",
+     "wd": "Q251790",
+     "party": "jds",
+     "from": "2006-02-03",
+     "to": "2007-10-08",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "B. S. Yediyurappa",
+     "wd": "Q795241",
+     "party": "bjp",
+     "from": "2007-11-12",
+     "to": "2007-11-19",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "B. S. Yediyurappa",
+     "wd": "Q795241",
+     "party": "bjp",
+     "from": "2008-05-30",
+     "to": "2011-08-05",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "D. V. Sadananda Gowda",
+     "wd": "Q1151446",
+     "party": "bjp",
+     "from": "2011-08-05",
+     "to": "2012-07-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Jagadish Shettar",
+     "wd": "Q1416013",
+     "party": "bjp",
+     "from": "2012-07-12",
+     "to": "2013-05-13",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Siddaramaiah",
+     "wd": "Q7508046",
+     "party": "inc",
+     "from": "2013-05-13",
+     "to": "2018-05-17",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "B. S. Yediyurappa",
+     "wd": "Q795241",
+     "party": "bjp",
+     "from": "2018-05-17",
+     "to": "2018-05-23",
+     "acting": false,
+     "note": "Resigned on 19 May 2018 before a floor test."
+    },
+    {
+     "name": "H. D. Kumaraswamy",
+     "wd": "Q251790",
+     "party": "jds",
+     "from": "2018-05-23",
+     "to": "2019-07-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "B. S. Yediyurappa",
+     "wd": "Q795241",
+     "party": "bjp",
+     "from": "2019-07-26",
+     "to": "2021-07-28",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Basavaraj Bommai",
+     "wd": "Q4866288",
+     "party": "bjp",
+     "from": "2021-07-28",
+     "to": "2023-05-20",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Siddaramaiah",
+     "wd": "Q7508046",
+     "party": "inc",
+     "from": "2023-05-20",
+     "to": "2026-06-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "D. K. Shivakumar",
+     "wd": "Q17089931",
+     "party": "inc",
+     "from": "2026-06-03",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "Jayachamarajendra Wadiyar",
+     "wd": "Q1391321",
+     "from": "1950-01-26",
+     "to": "1956-10-31",
+     "acting": false,
+     "title": "Rajpramukh",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Jayachamarajendra Wadiyar",
+     "wd": "Q1391321",
+     "from": "1956-11-01",
+     "to": "1964-05-04",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "S. M. Shrinagesh",
+     "wd": "Q7426948",
+     "from": "1964-05-04",
+     "to": "1965-04-02",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "V. V. Giri",
+     "wd": "Q312557",
+     "from": "1965-04-02",
+     "to": "1967-05-12",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Gopal Swarup Pathak",
+     "wd": "Q1537793",
+     "from": "1967-05-13",
+     "to": "1969-08-30",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "A. R. Somanath Iyer",
+     "wd": "Q126326893",
+     "from": "1969-08-31",
+     "to": "1969-10-23",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Mysore High Court.",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Dharma Vira",
+     "wd": "Q5269254",
+     "from": "1969-10-23",
+     "to": "1972-02-01",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Mohan Lal Sukhadia",
+     "wd": "Q1942799",
+     "from": "1972-02-01",
+     "to": "1973-10-31",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Mysore State"
+    },
+    {
+     "name": "Mohan Lal Sukhadia",
+     "wd": "Q1942799",
+     "from": "1973-11-01",
+     "to": "1976-01-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "from": "1976-01-10",
+     "to": "1977-08-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Govind Narain",
+     "wd": "Q5589843",
+     "from": "1977-08-02",
+     "to": "1983-04-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ashoknath Banerji",
+     "wd": "Q13158428",
+     "from": "1983-04-16",
+     "to": "1988-02-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. Venkatasubbaiah",
+     "wd": "Q7162378",
+     "from": "1988-02-26",
+     "to": "1990-02-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. Mohan",
+     "wd": "Q110567106",
+     "from": "1990-02-05",
+     "to": "1990-05-08",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "Bhanu Pratap Singh",
+     "wd": "Q131303194",
+     "from": "1990-05-08",
+     "to": "1991-01-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Khurshed Alam Khan",
+     "wd": "Q6403123",
+     "from": "1991-01-06",
+     "to": "1999-12-02",
+     "acting": false,
+     "title": "Governor",
+     "note": "Sources differ on the start date (6 or 17 January 1991)."
+    },
+    {
+     "name": "V. S. Ramadevi",
+     "wd": "Q6543227",
+     "from": "1999-12-02",
+     "to": "2002-08-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "T. N. Chaturvedi",
+     "wd": "Q3633081",
+     "from": "2002-08-21",
+     "to": "2007-08-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Rameshwar Thakur",
+     "wd": "Q7289466",
+     "from": "2007-08-21",
+     "to": "2009-06-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "H. R. Bhardwaj",
+     "wd": "Q1897974",
+     "from": "2009-06-30",
+     "to": "2014-06-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. Rosaiah",
+     "wd": "Q1898405",
+     "from": "2014-06-29",
+     "to": "2014-08-31",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "Vajubhai Vala",
+     "wd": "Q2150026",
+     "from": "2014-09-01",
+     "to": "2021-07-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Thawar Chand Gehlot",
+     "wd": "Q7711496",
+     "from": "2021-07-11",
+     "to": "2026-10-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sudha Yadav",
+     "wd": "Q16887132",
+     "from": "2026-10-16",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Karnataka",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Karnataka"
+    },
+    {
+     "t": "Wikipedia: List of governors of Karnataka",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Karnataka"
+    },
+    {
+     "t": "Rashtrapati Bhavan press communique of 12 October 2026 (Governor appointments)",
+     "u": "https://www.presidentofindia.gov.in/press_releases/press-communique-38"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "kerala",
+   "name": "Keralam",
+   "type": "state",
+   "formed": "1956-11-01",
+   "formedText": "Kerala was formed on 1 November 1956 by joining Travancore-Cochin (minus its southern Tamil-speaking taluks) with the Malabar district and Kasaragod taluk of Madras State. Its official English name was changed from Kerala to Keralam with effect from 25 August 2026.",
+   "act": "The States Reorganisation Act, 1956",
+   "predecessors": [
+    {
+     "name": "Travancore-Cochin",
+     "from": "1949-07-01",
+     "to": "1956-10-31"
+    }
+   ],
+   "capital": "Thiruvananthapuram",
+   "seats": {
+    "assembly": 140,
+    "lokSabha": 20
+   },
+   "cms": [
+    {
+     "name": "Paravoor T. K. Narayana Pillai",
+     "wd": "Q13113121",
+     "party": "inc",
+     "from": "1949-07-01",
+     "to": "1951-02-28",
+     "acting": false,
+     "note": "Styled Prime Minister until 26 January 1950.",
+     "unit": "Travancore-Cochin"
+    },
+    {
+     "name": "C. Kesavan",
+     "wd": "Q5006635",
+     "party": "inc",
+     "from": "1951-02-28",
+     "to": "1952-03-12",
+     "acting": false,
+     "note": "",
+     "unit": "Travancore-Cochin"
+    },
+    {
+     "name": "A. J. John",
+     "wd": "Q4647934",
+     "party": "inc",
+     "from": "1952-03-12",
+     "to": "1954-03-16",
+     "acting": false,
+     "note": "",
+     "unit": "Travancore-Cochin"
+    },
+    {
+     "name": "Pattom A. Thanu Pillai",
+     "wd": "Q3595542",
+     "party": "psp",
+     "from": "1954-03-16",
+     "to": "1955-02-10",
+     "acting": false,
+     "note": "",
+     "unit": "Travancore-Cochin"
+    },
+    {
+     "name": "Panampilly Govinda Menon",
+     "wd": "Q7130023",
+     "party": "inc",
+     "from": "1955-02-10",
+     "to": "1956-03-23",
+     "acting": false,
+     "note": "",
+     "unit": "Travancore-Cochin"
+    },
+    {
+     "name": "E. M. S. Namboodiripad",
+     "wd": "Q1273532",
+     "party": "cpi",
+     "from": "1957-04-05",
+     "to": "1959-07-31",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Pattom A. Thanu Pillai",
+     "wd": "Q3595542",
+     "party": "psp",
+     "from": "1960-02-22",
+     "to": "1962-09-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "R. Sankar",
+     "wd": "Q7273982",
+     "party": "inc",
+     "from": "1962-09-26",
+     "to": "1964-09-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "E. M. S. Namboodiripad",
+     "wd": "Q1273532",
+     "party": "cpim",
+     "from": "1967-03-06",
+     "to": "1969-11-01",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "C. Achutha Menon",
+     "wd": "Q3530024",
+     "party": "cpi",
+     "from": "1969-11-01",
+     "to": "1970-08-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "C. Achutha Menon",
+     "wd": "Q3530024",
+     "party": "cpi",
+     "from": "1970-10-04",
+     "to": "1977-03-25",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "K. Karunakaran",
+     "wd": "Q3521777",
+     "party": "inc",
+     "from": "1977-03-25",
+     "to": "1977-04-27",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "A. K. Antony",
+     "wd": "Q278849",
+     "party": "inc",
+     "from": "1977-04-27",
+     "to": "1978-10-29",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "P. K. Vasudevan Nair",
+     "wd": "Q3595611",
+     "party": "cpi",
+     "from": "1978-10-29",
+     "to": "1979-10-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "C. H. Mohammed Koya",
+     "wd": "Q5006501",
+     "party": "iuml",
+     "from": "1979-10-12",
+     "to": "1979-12-04",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "E. K. Nayanar",
+     "wd": "Q3504500",
+     "party": "cpim",
+     "from": "1980-01-25",
+     "to": "1981-10-20",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "K. Karunakaran",
+     "wd": "Q3521777",
+     "party": "inc",
+     "from": "1981-12-28",
+     "to": "1982-03-17",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "K. Karunakaran",
+     "wd": "Q3521777",
+     "party": "inc",
+     "from": "1982-05-24",
+     "to": "1987-03-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "E. K. Nayanar",
+     "wd": "Q3504500",
+     "party": "cpim",
+     "from": "1987-03-26",
+     "to": "1991-06-24",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "K. Karunakaran",
+     "wd": "Q3521777",
+     "party": "inc",
+     "from": "1991-06-24",
+     "to": "1995-03-22",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "A. K. Antony",
+     "wd": "Q278849",
+     "party": "inc",
+     "from": "1995-03-22",
+     "to": "1996-05-20",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "E. K. Nayanar",
+     "wd": "Q3504500",
+     "party": "cpim",
+     "from": "1996-05-20",
+     "to": "2001-05-17",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "A. K. Antony",
+     "wd": "Q278849",
+     "party": "inc",
+     "from": "2001-05-17",
+     "to": "2004-08-31",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Oommen Chandy",
+     "wd": "Q1775400",
+     "party": "inc",
+     "from": "2004-08-31",
+     "to": "2006-05-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. S. Achuthanandan",
+     "wd": "Q3139221",
+     "party": "cpim",
+     "from": "2006-05-18",
+     "to": "2011-05-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Oommen Chandy",
+     "wd": "Q1775400",
+     "party": "inc",
+     "from": "2011-05-18",
+     "to": "2016-05-25",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Pinarayi Vijayan",
+     "wd": "Q3595385",
+     "party": "cpim",
+     "from": "2016-05-25",
+     "to": "2026-05-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. D. Satheesan",
+     "wd": "Q6956446",
+     "party": "inc",
+     "from": "2026-05-18",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "Chithira Thirunal Balarama Varma",
+     "wd": "Q1766094",
+     "from": "1949-07-01",
+     "to": "1956-10-31",
+     "acting": false,
+     "title": "Rajpramukh",
+     "unit": "Travancore-Cochin"
+    },
+    {
+     "name": "P. S. Rao",
+     "wd": "",
+     "from": "1956-11-01",
+     "to": "1956-11-21",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "Burgula Ramakrishna Rao",
+     "wd": "Q3595576",
+     "from": "1956-11-22",
+     "to": "1960-07-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "V. V. Giri",
+     "wd": "Q312557",
+     "from": "1960-07-01",
+     "to": "1965-04-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ajit Prasad Jain",
+     "wd": "Q4699796",
+     "from": "1965-04-02",
+     "to": "1966-02-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhagwan Sahay",
+     "wd": "Q4900675",
+     "from": "1966-02-06",
+     "to": "1967-05-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "V. Viswanathan",
+     "wd": "Q7906300",
+     "from": "1967-05-15",
+     "to": "1973-04-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "N. N. Wanchoo",
+     "wd": "Q6951723",
+     "from": "1973-04-01",
+     "to": "1977-10-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jothi Venkatachalam",
+     "wd": "Q6294462",
+     "from": "1977-10-14",
+     "to": "1982-10-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. Ramachandran",
+     "wd": "Q7117487",
+     "from": "1982-10-27",
+     "to": "1988-02-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ram Dulari Sinha",
+     "wd": "Q6323911",
+     "from": "1988-02-23",
+     "to": "1990-02-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sarup Singh",
+     "wd": "Q25589250",
+     "from": "1990-02-12",
+     "to": "1990-12-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. Rachaiah",
+     "wd": "Q4834168",
+     "from": "1990-12-20",
+     "to": "1995-04-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gopala Ramanujam",
+     "wd": "Q5584209",
+     "from": "1995-04-15",
+     "to": "1995-04-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "B. Rachaiah",
+     "wd": "Q4834168",
+     "from": "1995-05-01",
+     "to": "1995-11-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "from": "1995-11-12",
+     "to": "1996-05-04",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Khurshed Alam Khan",
+     "wd": "Q6403123",
+     "from": "1996-05-05",
+     "to": "1997-01-25",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Karnataka)."
+    },
+    {
+     "name": "Sukhdev Singh Kang",
+     "wd": "Q7635794",
+     "from": "1997-01-25",
+     "to": "2002-04-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sikander Bakht",
+     "wd": "Q3629904",
+     "from": "2002-04-18",
+     "to": "2004-02-23",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "T. N. Chaturvedi",
+     "wd": "Q3633081",
+     "from": "2004-02-25",
+     "to": "2004-06-23",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Karnataka)."
+    },
+    {
+     "name": "R. L. Bhatia",
+     "wd": "Q4357649",
+     "from": "2004-06-23",
+     "to": "2008-07-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. S. Gavai",
+     "wd": "Q3595288",
+     "from": "2008-07-11",
+     "to": "2011-09-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "M. O. H. Farook",
+     "wd": "Q1380115",
+     "from": "2011-09-08",
+     "to": "2012-01-26",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "H. R. Bhardwaj",
+     "wd": "Q1897974",
+     "from": "2012-01-26",
+     "to": "2013-03-22",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Karnataka)."
+    },
+    {
+     "name": "Nikhil Kumar",
+     "wd": "Q1897475",
+     "from": "2013-03-23",
+     "to": "2014-03-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Sheila Dikshit",
+     "wd": "Q464900",
+     "from": "2014-03-11",
+     "to": "2014-09-04",
+     "acting": false,
+     "title": "Governor",
+     "note": "Sources differ slightly on the dates (start 5 or 11 March 2014)."
+    },
+    {
+     "name": "P. Sathasivam",
+     "wd": "Q12438045",
+     "from": "2014-09-05",
+     "to": "2019-09-05",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Arif Mohammad Khan",
+     "wd": "Q4790546",
+     "from": "2019-09-06",
+     "to": "2025-01-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Rajendra Arlekar",
+     "wd": "Q15960598",
+     "from": "2025-01-02",
+     "to": "2026-10-23",
+     "acting": false,
+     "title": "Governor",
+     "note": "Also held additional charge of Tamil Nadu from 12 March 2026."
+    },
+    {
+     "name": "Om Prakash Mathur",
+     "wd": "Q7089353",
+     "from": "2026-10-23",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Kerala (incl. Travancore-Cochin)",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Kerala"
+    },
+    {
+     "t": "Wikipedia: List of governors of Kerala",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Kerala"
+    },
+    {
+     "t": "Rashtrapati Bhavan press communique of 12 October 2026 (Governor appointments)",
+     "u": "https://www.presidentofindia.gov.in/press_releases/press-communique-38"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "tamil-nadu",
+   "name": "Tamil Nadu",
+   "type": "state",
+   "formed": "1950-01-26",
+   "formedText": "The Province of Madras became Madras State when the Constitution came into force on 26 January 1950; it lost territory to Andhra State in 1953 and to Kerala and Mysore in 1956. It was renamed Tamil Nadu on 14 January 1969.",
+   "act": "The Madras State (Alteration of Name) Act, 1968",
+   "predecessors": [
+    {
+     "name": "Madras Province",
+     "from": "1947-08-15",
+     "to": "1950-01-25"
+    },
+    {
+     "name": "Madras State",
+     "from": "1950-01-26",
+     "to": "1969-01-13"
+    }
+   ],
+   "capital": "Chennai",
+   "seats": {
+    "assembly": 234,
+    "lokSabha": 39
+   },
+   "cms": [
+    {
+     "name": "O. P. Ramaswamy Reddiyar",
+     "wd": "Q7072159",
+     "party": "inc",
+     "from": "1947-08-15",
+     "to": "1949-04-06",
+     "acting": false,
+     "note": "Premier of Madras from 23 March 1947; listed here from 15 August 1947.",
+     "unit": "Madras Province"
+    },
+    {
+     "name": "P. S. Kumaraswamy Raja",
+     "wd": "Q7117506",
+     "party": "inc",
+     "from": "1949-04-06",
+     "to": "1952-04-09",
+     "acting": false,
+     "note": "Premier of Madras until 26 January 1950, then Chief Minister of Madras State.",
+     "unit": "Madras State"
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "wd": "Q378404",
+     "party": "inc",
+     "from": "1952-04-10",
+     "to": "1954-04-13",
+     "acting": false,
+     "note": "",
+     "unit": "Madras State"
+    },
+    {
+     "name": "K. Kamaraj",
+     "wd": "Q522048",
+     "party": "inc",
+     "from": "1954-04-13",
+     "to": "1963-10-02",
+     "acting": false,
+     "note": "",
+     "unit": "Madras State"
+    },
+    {
+     "name": "M. Bhaktavatsalam",
+     "wd": "Q12979672",
+     "party": "inc",
+     "from": "1963-10-02",
+     "to": "1967-03-05",
+     "acting": false,
+     "note": "",
+     "unit": "Madras State"
+    },
+    {
+     "name": "C. N. Annadurai",
+     "wd": "Q138765",
+     "party": "dmk",
+     "from": "1967-03-06",
+     "to": "1969-01-13",
+     "acting": false,
+     "note": "",
+     "unit": "Madras State"
+    },
+    {
+     "name": "C. N. Annadurai",
+     "wd": "Q138765",
+     "party": "dmk",
+     "from": "1969-01-14",
+     "to": "1969-02-03",
+     "acting": false,
+     "note": "The state was renamed Tamil Nadu on 14 January 1969. Died in office."
+    },
+    {
+     "name": "V. R. Nedunchezhiyan",
+     "wd": "Q469948",
+     "party": "dmk",
+     "from": "1969-02-03",
+     "to": "1969-02-10",
+     "acting": true,
+     "note": "Acting Chief Minister after Annadurai's death."
+    },
+    {
+     "name": "M. Karunanidhi",
+     "wd": "Q470875",
+     "party": "dmk",
+     "from": "1969-02-10",
+     "to": "1976-01-31",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. G. Ramachandran",
+     "wd": "Q127868",
+     "party": "aiadmk",
+     "from": "1977-06-30",
+     "to": "1980-02-17",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. G. Ramachandran",
+     "wd": "Q127868",
+     "party": "aiadmk",
+     "from": "1980-06-09",
+     "to": "1987-12-24",
+     "acting": false,
+     "note": "Died in office."
+    },
+    {
+     "name": "V. R. Nedunchezhiyan",
+     "wd": "Q469948",
+     "party": "aiadmk",
+     "from": "1987-12-24",
+     "to": "1988-01-07",
+     "acting": true,
+     "note": "Acting Chief Minister after M. G. Ramachandran's death."
+    },
+    {
+     "name": "V. N. Janaki Ramachandran",
+     "wd": "Q3535989",
+     "party": "aiadmk",
+     "from": "1988-01-07",
+     "to": "1988-01-30",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. Karunanidhi",
+     "wd": "Q470875",
+     "party": "dmk",
+     "from": "1989-01-27",
+     "to": "1991-01-30",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "J. Jayalalithaa",
+     "wd": "Q465018",
+     "party": "aiadmk",
+     "from": "1991-06-24",
+     "to": "1996-05-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. Karunanidhi",
+     "wd": "Q470875",
+     "party": "dmk",
+     "from": "1996-05-13",
+     "to": "2001-05-13",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "J. Jayalalithaa",
+     "wd": "Q465018",
+     "party": "aiadmk",
+     "from": "2001-05-14",
+     "to": "2001-09-21",
+     "acting": false,
+     "note": "Left office after the Supreme Court held her appointment invalid on 21 September 2001."
+    },
+    {
+     "name": "O. Panneerselvam",
+     "wd": "Q3523238",
+     "party": "aiadmk",
+     "from": "2001-09-21",
+     "to": "2002-03-02",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "J. Jayalalithaa",
+     "wd": "Q465018",
+     "party": "aiadmk",
+     "from": "2002-03-02",
+     "to": "2006-05-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. Karunanidhi",
+     "wd": "Q470875",
+     "party": "dmk",
+     "from": "2006-05-13",
+     "to": "2011-05-15",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "J. Jayalalithaa",
+     "wd": "Q465018",
+     "party": "aiadmk",
+     "from": "2011-05-16",
+     "to": "2014-09-27",
+     "acting": false,
+     "note": "Ceased to hold office after her conviction by a special court on 27 September 2014; the Karnataka High Court acquitted her in May 2015."
+    },
+    {
+     "name": "O. Panneerselvam",
+     "wd": "Q3523238",
+     "party": "aiadmk",
+     "from": "2014-09-28",
+     "to": "2015-05-23",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "J. Jayalalithaa",
+     "wd": "Q465018",
+     "party": "aiadmk",
+     "from": "2015-05-23",
+     "to": "2016-12-05",
+     "acting": false,
+     "note": "Died in office."
+    },
+    {
+     "name": "O. Panneerselvam",
+     "wd": "Q3523238",
+     "party": "aiadmk",
+     "from": "2016-12-06",
+     "to": "2017-02-15",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Edappadi K. Palaniswami",
+     "wd": "Q6323772",
+     "party": "aiadmk",
+     "from": "2017-02-16",
+     "to": "2021-05-06",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. K. Stalin",
+     "wd": "Q983475",
+     "party": "dmk",
+     "from": "2021-05-07",
+     "to": "2026-05-09",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "C. Joseph Vijay",
+     "wd": "Q528496",
+     "party": "tvk",
+     "from": "2026-05-10",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "Archibald Nye",
+     "wd": "Q4312366",
+     "from": "1947-08-15",
+     "to": "1948-09-06",
+     "acting": false,
+     "title": "Governor",
+     "note": "Governor since 6 May 1946; listed here from 15 August 1947.",
+     "unit": "Madras Province"
+    },
+    {
+     "name": "Krishna Kumarsinhji Bhavsinhji",
+     "wd": "Q2768078",
+     "from": "1948-09-07",
+     "to": "1952-03-11",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Sri Prakasa",
+     "wd": "Q7586186",
+     "from": "1952-03-12",
+     "to": "1956-12-09",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "A. J. John",
+     "wd": "Q4647934",
+     "from": "1956-12-10",
+     "to": "1957-09-30",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office.",
+     "unit": "Madras State"
+    },
+    {
+     "name": "P. V. Rajamannar",
+     "wd": "Q7117592",
+     "from": "1957-10-01",
+     "to": "1958-01-24",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Madras High Court.",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Bishnu Ram Medhi",
+     "wd": "Q1434066",
+     "from": "1958-01-24",
+     "to": "1964-05-03",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Jayachamarajendra Wadiyar",
+     "wd": "Q1391321",
+     "from": "1964-05-04",
+     "to": "1964-11-23",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "P. Chandra Reddy",
+     "wd": "Q7117175",
+     "from": "1964-11-24",
+     "to": "1965-02-07",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Madras High Court.",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Jayachamarajendra Wadiyar",
+     "wd": "Q1391321",
+     "from": "1965-02-08",
+     "to": "1965-08-13",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "P. Chandra Reddy",
+     "wd": "Q7117175",
+     "from": "1965-08-13",
+     "to": "1965-09-19",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting.",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Jayachamarajendra Wadiyar",
+     "wd": "Q1391321",
+     "from": "1965-09-20",
+     "to": "1966-01-03",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "P. Chandra Reddy",
+     "wd": "Q7117175",
+     "from": "1966-01-04",
+     "to": "1966-06-27",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting.",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Ujjal Singh",
+     "wd": "Q7423737",
+     "from": "1966-06-28",
+     "to": "1969-01-13",
+     "acting": false,
+     "title": "Governor",
+     "unit": "Madras State"
+    },
+    {
+     "name": "Ujjal Singh",
+     "wd": "Q7423737",
+     "from": "1969-01-14",
+     "to": "1971-05-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. K. Shah",
+     "wd": "Q6425223",
+     "from": "1971-05-26",
+     "to": "1976-06-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mohan Lal Sukhadia",
+     "wd": "Q1942799",
+     "from": "1976-06-16",
+     "to": "1977-04-08",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. Govindan Nair",
+     "wd": "Q27892744",
+     "from": "1977-04-09",
+     "to": "1977-04-26",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting."
+    },
+    {
+     "name": "Prabhudas Patwari",
+     "wd": "Q7237263",
+     "from": "1977-04-27",
+     "to": "1980-10-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "M. M. Ismail",
+     "wd": "Q6712862",
+     "from": "1980-10-27",
+     "to": "1980-11-03",
+     "acting": true,
+     "title": "Governor",
+     "note": "Acting; Chief Justice of the Madras High Court."
+    },
+    {
+     "name": "Sadiq Ali",
+     "wd": "Q7586241",
+     "from": "1980-11-04",
+     "to": "1982-09-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. L. Khurana",
+     "wd": "Q7639211",
+     "from": "1982-09-03",
+     "to": "1988-02-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. C. Alexander",
+     "wd": "Q3521378",
+     "from": "1988-02-17",
+     "to": "1990-05-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "from": "1990-05-24",
+     "to": "1991-02-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "from": "1991-02-15",
+     "to": "1993-05-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Marri Chenna Reddy",
+     "wd": "Q3764358",
+     "from": "1993-05-31",
+     "to": "1996-12-02",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "Krishan Kant",
+     "wd": "Q983744",
+     "from": "1996-12-02",
+     "to": "1997-01-24",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Andhra Pradesh)."
+    },
+    {
+     "name": "M. Fathima Beevi",
+     "wd": "Q5437755",
+     "from": "1997-01-25",
+     "to": "2001-07-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. Rangarajan",
+     "wd": "Q3531998",
+     "from": "2001-07-03",
+     "to": "2002-01-17",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Andhra Pradesh)."
+    },
+    {
+     "name": "P. S. Ramamohan Rao",
+     "wd": "Q7117515",
+     "from": "2002-01-18",
+     "to": "2004-11-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "from": "2004-11-03",
+     "to": "2011-08-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. Rosaiah",
+     "wd": "Q1898405",
+     "from": "2011-08-31",
+     "to": "2016-09-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "C. Vidyasagar Rao",
+     "wd": "Q13631996",
+     "from": "2016-09-02",
+     "to": "2017-10-05",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Maharashtra)."
+    },
+    {
+     "name": "Banwarilal Purohit",
+     "wd": "Q4857338",
+     "from": "2017-10-06",
+     "to": "2021-09-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "R. N. Ravi",
+     "wd": "Q67179816",
+     "from": "2021-09-18",
+     "to": "2026-03-12",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Rajendra Arlekar",
+     "wd": "Q15960598",
+     "from": "2026-03-12",
+     "to": "2026-10-15",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Kerala)."
+    },
+    {
+     "name": "Rajendra Arlekar",
+     "wd": "Q15960598",
+     "from": "2026-10-15",
+     "to": null,
+     "acting": false,
+     "title": "Governor",
+     "note": "Appointed full-time Governor of Tamil Nadu."
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Tamil Nadu",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Tamil_Nadu"
+    },
+    {
+     "t": "Wikipedia: List of governors of Tamil Nadu",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Tamil_Nadu"
+    },
+    {
+     "t": "Rashtrapati Bhavan press communique of 12 October 2026 (Governor appointments)",
+     "u": "https://www.presidentofindia.gov.in/press_releases/press-communique-38"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "puducherry",
+   "name": "Puducherry",
+   "type": "ut",
+   "formed": "1962-08-16",
+   "formedText": "The French establishments of Pondicherry, Karaikal, Mahe and Yanam came under Indian administration on 1 November 1954 and were formally ceded on 16 August 1962, becoming a Union Territory. A legislative assembly and council of ministers were provided from 1 July 1963; the territory was renamed Puducherry in 2006.",
+   "act": "The Constitution (Fourteenth Amendment) Act, 1962",
+   "predecessors": [
+    {
+     "name": "French establishments in India (Indian administration)",
+     "from": "1954-11-01",
+     "to": "1962-08-15"
+    }
+   ],
+   "capital": "Puducherry",
+   "seats": {
+    "assembly": 30,
+    "lokSabha": 1
+   },
+   "cms": [
+    {
+     "name": "Edouard Goubert",
+     "wd": "Q274315",
+     "party": "inc",
+     "from": "1963-07-01",
+     "to": "1964-09-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. Venkatasubba Reddiar",
+     "wd": "Q7906298",
+     "party": "inc",
+     "from": "1964-09-11",
+     "to": "1967-04-08",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. O. H. Farook",
+     "wd": "Q1380115",
+     "party": "inc",
+     "from": "1967-04-09",
+     "to": "1968-03-05",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. Venkatasubba Reddiar",
+     "wd": "Q7906298",
+     "party": "inc",
+     "from": "1968-03-06",
+     "to": "1968-09-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. O. H. Farook",
+     "wd": "Q1380115",
+     "party": "dmk",
+     "from": "1969-03-17",
+     "to": "1974-01-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "S. Ramassamy",
+     "wd": "Q7631898",
+     "party": "aiadmk",
+     "from": "1974-03-06",
+     "to": "1974-03-28",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "S. Ramassamy",
+     "wd": "Q7631898",
+     "party": "aiadmk",
+     "from": "1977-07-02",
+     "to": "1978-11-12",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. D. R. Ramachandran",
+     "wd": "Q6712514",
+     "party": "dmk",
+     "from": "1980-01-16",
+     "to": "1983-06-24",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. O. H. Farook",
+     "wd": "Q1380115",
+     "party": "inc",
+     "from": "1985-03-17",
+     "to": "1990-03-07",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "M. D. R. Ramachandran",
+     "wd": "Q6712514",
+     "party": "dmk",
+     "from": "1990-03-08",
+     "to": "1991-03-04",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. Vaithilingam",
+     "wd": "Q7906295",
+     "party": "inc",
+     "from": "1991-07-04",
+     "to": "1996-05-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "R. V. Janakiraman",
+     "wd": "Q61058833",
+     "party": "dmk",
+     "from": "1996-05-27",
+     "to": "2000-03-21",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "P. Shanmugam",
+     "wd": "Q4069263",
+     "party": "inc",
+     "from": "2000-03-22",
+     "to": "2001-10-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Rangasamy",
+     "wd": "Q599267",
+     "party": "inc",
+     "from": "2001-10-27",
+     "to": "2008-09-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. Vaithilingam",
+     "wd": "Q7906295",
+     "party": "inc",
+     "from": "2008-09-04",
+     "to": "2011-05-15",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "N. Rangasamy",
+     "wd": "Q599267",
+     "party": "ainrc",
+     "from": "2011-05-16",
+     "to": "2016-06-05",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "V. Narayanasamy",
+     "wd": "Q7906147",
+     "party": "inc",
+     "from": "2016-06-06",
+     "to": "2021-02-25",
+     "acting": false,
+     "note": "Resigned on 22 February 2021 after losing a confidence vote; President's Rule followed on 25 February 2021."
+    },
+    {
+     "name": "N. Rangasamy",
+     "wd": "Q599267",
+     "party": "ainrc",
+     "from": "2021-05-07",
+     "to": null,
+     "acting": false,
+     "note": "Sworn in for a further term on 13 May 2026 after the 2026 election."
+    }
+   ],
+   "governors": [
+    {
+     "name": "Kewal Singh",
+     "wd": "Q6397922",
+     "from": "1954-11-01",
+     "to": "1956-11-16",
+     "acting": false,
+     "title": "Chief Commissioner",
+     "note": "First head of the administration after the de facto transfer of the French establishments on 1 November 1954."
+    },
+    {
+     "name": "M. K. Kripalani",
+     "wd": "Q113127412",
+     "from": "1956-11-17",
+     "to": "1958-08-27",
+     "acting": false,
+     "title": "Chief Commissioner"
+    },
+    {
+     "name": "Lal Ram Saran Singh",
+     "wd": "Q113480340",
+     "from": "1958-08-30",
+     "to": "1961-02-08",
+     "acting": false,
+     "title": "Chief Commissioner"
+    },
+    {
+     "name": "Sisir Kumar Dutta",
+     "wd": "",
+     "from": "1961-05-02",
+     "to": "1963-08-01",
+     "acting": false,
+     "title": "Chief Commissioner"
+    },
+    {
+     "name": "K. J. Somasundaram",
+     "wd": "",
+     "from": "1963-08-02",
+     "to": "1963-10-13",
+     "acting": false,
+     "title": "Chief Commissioner"
+    },
+    {
+     "name": "S. L. Silam",
+     "wd": "Q7387634",
+     "from": "1963-10-14",
+     "to": "1968-10-13",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "B. D. Jatti",
+     "wd": "Q555247",
+     "from": "1968-10-14",
+     "to": "1972-11-07",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Chhedilal",
+     "wd": "Q5094865",
+     "from": "1972-11-08",
+     "to": "1976-08-29",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "B. T. Kulkarni",
+     "wd": "Q104373158",
+     "from": "1976-08-30",
+     "to": "1980-10-31",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "R. K. Vyas",
+     "wd": "Q28935643",
+     "from": "1980-11-01",
+     "to": "1981-04-15",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Sadiq Ali",
+     "wd": "Q7586241",
+     "from": "1981-04-16",
+     "to": "1981-07-26",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "R. N. Haldipur",
+     "wd": "",
+     "from": "1981-07-27",
+     "to": "1982-05-14",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "K. M. Chandy",
+     "wd": "Q6419212",
+     "from": "1982-05-15",
+     "to": "1983-08-05",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Kona Prabhakara Rao",
+     "wd": "Q3763821",
+     "from": "1983-09-02",
+     "to": "1984-06-17",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "S. L. Khurana",
+     "wd": "Q7639211",
+     "from": "1984-06-18",
+     "to": "1984-09-30",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "Tribhuvan Prasad Tewary",
+     "wd": "",
+     "from": "1984-10-01",
+     "to": "1988-06-21",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Ranjit Singh Dyal",
+     "wd": "Q7293171",
+     "from": "1988-06-22",
+     "to": "1990-02-19",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Chandrawati",
+     "wd": "Q5071476",
+     "from": "1990-02-19",
+     "to": "1990-12-18",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Har Swarup Singh",
+     "wd": "",
+     "from": "1990-12-19",
+     "to": "1993-02-05",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "from": "1993-02-06",
+     "to": "1993-05-31",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "Marri Chenna Reddy",
+     "wd": "Q3764358",
+     "from": "1993-05-31",
+     "to": "1995-05-01",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "Rajendra Kumari Bajpai",
+     "wd": "Q7285996",
+     "from": "1995-05-02",
+     "to": "1998-04-22",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Rajani Rai",
+     "wd": "Q7285739",
+     "from": "1998-04-23",
+     "to": "2002-07-29",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "K. R. Malkani",
+     "wd": "Q1740296",
+     "from": "2002-07-31",
+     "to": "2003-10-27",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "P. S. Ramamohan Rao",
+     "wd": "Q7117515",
+     "from": "2003-10-27",
+     "to": "2004-01-05",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "Nagendra Nath Jha",
+     "wd": "Q6958765",
+     "from": "2004-01-05",
+     "to": "2004-07-06",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Madan Mohan Lakhera",
+     "wd": "Q6726424",
+     "from": "2004-07-07",
+     "to": "2006-07-18",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Mukut Mithi",
+     "wd": "Q5989347",
+     "from": "2006-07-19",
+     "to": "2008-03-12",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Bhopinder Singh",
+     "wd": "Q1898823",
+     "from": "2008-03-15",
+     "to": "2008-07-22",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Govind Singh Gurjar",
+     "wd": "Q5589856",
+     "from": "2008-07-23",
+     "to": "2009-04-06",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "note": "Died in office."
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "from": "2009-04-09",
+     "to": "2009-07-27",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Tamil Nadu)."
+    },
+    {
+     "name": "Iqbal Singh",
+     "wd": "Q1898953",
+     "from": "2009-07-27",
+     "to": "2013-07-09",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Virendra Kataria",
+     "wd": "Q13590733",
+     "from": "2013-07-10",
+     "to": "2014-07-11",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "A. K. Singh",
+     "wd": "Q13607928",
+     "from": "2014-07-12",
+     "to": "2016-05-26",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Lieutenant Governor of the Andaman and Nicobar Islands)."
+    },
+    {
+     "name": "Kiran Bedi",
+     "wd": "Q2722085",
+     "from": "2016-05-28",
+     "to": "2021-02-16",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Tamilisai Soundararajan",
+     "wd": "Q17198781",
+     "from": "2021-02-18",
+     "to": "2024-03-18",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Telangana)."
+    },
+    {
+     "name": "C. P. Radhakrishnan",
+     "wd": "Q15472832",
+     "from": "2024-03-20",
+     "to": "2024-08-06",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Jharkhand)."
+    },
+    {
+     "name": "K. Kailashnathan",
+     "wd": "Q17180691",
+     "from": "2024-08-07",
+     "to": null,
+     "acting": false,
+     "title": "Lieutenant Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Puducherry",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Puducherry"
+    },
+    {
+     "t": "Wikipedia: List of lieutenant governors of Puducherry (incl. Chief Commissioners)",
+     "u": "https://en.wikipedia.org/wiki/List_of_lieutenant_governors_of_Puducherry"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  },
+  {
+   "id": "goa",
+   "name": "Goa",
+   "type": "state",
+   "formed": "1987-05-30",
+   "formedText": "Goa, Daman and Diu came under Indian administration on 19 December 1961 and was governed as a Union Territory, with an elected assembly from 1963. Goa became a separate state on 30 May 1987, while Daman and Diu remained a Union Territory.",
+   "act": "The Goa, Daman and Diu Reorganisation Act, 1987",
+   "predecessors": [
+    {
+     "name": "Goa, Daman and Diu",
+     "from": "1961-12-19",
+     "to": "1987-05-29"
+    }
+   ],
+   "capital": "Panaji",
+   "seats": {
+    "assembly": 40,
+    "lokSabha": 2
+   },
+   "cms": [
+    {
+     "name": "Dayanand Bandodkar",
+     "wd": "Q5243040",
+     "party": "mgp",
+     "from": "1963-12-20",
+     "to": "1966-12-02",
+     "acting": false,
+     "note": "",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Dayanand Bandodkar",
+     "wd": "Q5243040",
+     "party": "mgp",
+     "from": "1967-04-05",
+     "to": "1973-08-12",
+     "acting": false,
+     "note": "Died in office.",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Shashikala Kakodkar",
+     "wd": "Q7490568",
+     "party": "mgp",
+     "from": "1973-08-12",
+     "to": "1979-04-27",
+     "acting": false,
+     "note": "",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Pratapsingh Rane",
+     "wd": "Q6063091",
+     "party": "incu",
+     "from": "1980-01-16",
+     "to": "1987-05-29",
+     "acting": false,
+     "note": "Elected in 1980 on the Congress (U) ticket; later with the Indian National Congress.",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Pratapsingh Rane",
+     "wd": "Q6063091",
+     "party": "inc",
+     "from": "1987-05-30",
+     "to": "1990-03-27",
+     "acting": false,
+     "note": "Continued as first Chief Minister of the State of Goa."
+    },
+    {
+     "name": "Churchill Alemao",
+     "wd": "Q5118160",
+     "party": "gpdf",
+     "from": "1990-03-27",
+     "to": "1990-04-14",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Luis Proto Barbosa",
+     "wd": "Q18750330",
+     "party": "gpdf",
+     "from": "1990-04-14",
+     "to": "1990-12-14",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Ravi Naik",
+     "wd": "Q7296656",
+     "party": "inc",
+     "from": "1991-01-25",
+     "to": "1993-05-18",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Wilfred de Souza",
+     "wd": "Q16932365",
+     "party": "inc",
+     "from": "1993-05-18",
+     "to": "1994-04-02",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Ravi Naik",
+     "wd": "Q7296656",
+     "party": "inc",
+     "from": "1994-04-02",
+     "to": "1994-04-08",
+     "acting": false,
+     "note": "Sworn in after the Governor removed Wilfred de Souza; de Souza was restored to office on 8 April 1994."
+    },
+    {
+     "name": "Wilfred de Souza",
+     "wd": "Q16932365",
+     "party": "inc",
+     "from": "1994-04-08",
+     "to": "1994-12-16",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Pratapsingh Rane",
+     "wd": "Q6063091",
+     "party": "inc",
+     "from": "1994-12-16",
+     "to": "1998-07-29",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Wilfred de Souza",
+     "wd": "Q16932365",
+     "party": "grcp",
+     "from": "1998-07-29",
+     "to": "1998-11-26",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Luizinho Faleiro",
+     "wd": "Q16751112",
+     "party": "inc",
+     "from": "1998-11-26",
+     "to": "1999-02-10",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Luizinho Faleiro",
+     "wd": "Q16751112",
+     "party": "inc",
+     "from": "1999-06-09",
+     "to": "1999-11-24",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Francisco Sardinha",
+     "wd": "Q5483930",
+     "party": "gpc",
+     "from": "1999-11-24",
+     "to": "2000-10-24",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Manohar Parrikar",
+     "wd": "Q1391309",
+     "party": "bjp",
+     "from": "2000-10-24",
+     "to": "2005-02-03",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Pratapsingh Rane",
+     "wd": "Q6063091",
+     "party": "inc",
+     "from": "2005-02-03",
+     "to": "2005-03-04",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Pratapsingh Rane",
+     "wd": "Q6063091",
+     "party": "inc",
+     "from": "2005-06-07",
+     "to": "2007-06-08",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Digambar Kamat",
+     "wd": "Q3530153",
+     "party": "inc",
+     "from": "2007-06-08",
+     "to": "2012-03-09",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Manohar Parrikar",
+     "wd": "Q1391309",
+     "party": "bjp",
+     "from": "2012-03-09",
+     "to": "2014-11-08",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Laxmikant Parsekar",
+     "wd": "Q18515864",
+     "party": "bjp",
+     "from": "2014-11-08",
+     "to": "2017-03-14",
+     "acting": false,
+     "note": ""
+    },
+    {
+     "name": "Manohar Parrikar",
+     "wd": "Q1391309",
+     "party": "bjp",
+     "from": "2017-03-14",
+     "to": "2019-03-17",
+     "acting": false,
+     "note": "Died in office."
+    },
+    {
+     "name": "Pramod Sawant",
+     "wd": "Q28222879",
+     "party": "bjp",
+     "from": "2019-03-19",
+     "to": null,
+     "acting": false,
+     "note": ""
+    }
+   ],
+   "governors": [
+    {
+     "name": "K. P. Candeth",
+     "wd": "Q6444604",
+     "from": "1961-12-19",
+     "to": "1962-06-06",
+     "acting": false,
+     "title": "Military Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "T. Sivasankar",
+     "wd": "",
+     "from": "1962-06-07",
+     "to": "1963-09-01",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "M. R. Sachdev",
+     "wd": "Q32111528",
+     "from": "1963-09-02",
+     "to": "1964-12-08",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Hari Sharma",
+     "wd": "Q97189021",
+     "from": "1964-12-12",
+     "to": "1965-02-23",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "K. R. Damle",
+     "wd": "",
+     "from": "1965-02-24",
+     "to": "1967-04-17",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Nakul Sen",
+     "wd": "",
+     "from": "1967-04-18",
+     "to": "1972-11-15",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "S. K. Banerji",
+     "wd": "",
+     "from": "1972-11-16",
+     "to": "1977-11-15",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "P. S. Gill",
+     "wd": "",
+     "from": "1977-11-16",
+     "to": "1981-03-30",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "from": "1981-03-31",
+     "to": "1982-08-29",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Idris Hasan Latif",
+     "wd": "Q5989609",
+     "from": "1982-08-30",
+     "to": "1983-02-23",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Maharashtra).",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "K. T. Satarawala",
+     "wd": "Q23062552",
+     "from": "1983-02-24",
+     "to": "1984-07-03",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Idris Hasan Latif",
+     "wd": "Q5989609",
+     "from": "1984-07-04",
+     "to": "1984-09-23",
+     "acting": true,
+     "title": "Lieutenant Governor",
+     "note": "Additional charge (Governor of Maharashtra).",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Gopal Singh",
+     "wd": "Q63536789",
+     "from": "1984-09-24",
+     "to": "1987-05-29",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Goa, Daman and Diu"
+    },
+    {
+     "name": "Gopal Singh",
+     "wd": "Q63536789",
+     "from": "1987-05-30",
+     "to": "1989-07-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Khurshed Alam Khan",
+     "wd": "Q6403123",
+     "from": "1989-07-18",
+     "to": "1991-03-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhanu Prakash Singh",
+     "wd": "Q104666566",
+     "from": "1991-03-18",
+     "to": "1994-04-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. Rachaiah",
+     "wd": "Q4834168",
+     "from": "1994-04-04",
+     "to": "1994-08-03",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Kerala)."
+    },
+    {
+     "name": "Gopala Ramanujam",
+     "wd": "Q5584209",
+     "from": "1994-08-04",
+     "to": "1995-06-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Romesh Bhandari",
+     "wd": "Q7363169",
+     "from": "1995-06-16",
+     "to": "1996-07-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. C. Alexander",
+     "wd": "Q3521378",
+     "from": "1996-07-19",
+     "to": "1998-01-15",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Maharashtra)."
+    },
+    {
+     "name": "T. R. Satishchandran",
+     "wd": "Q56226123",
+     "from": "1998-01-16",
+     "to": "1998-04-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "J. F. R. Jacob",
+     "wd": "Q6105676",
+     "from": "1998-04-19",
+     "to": "1999-11-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mohammed Fazal",
+     "wd": "Q6893082",
+     "from": "1999-11-26",
+     "to": "2002-10-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kidar Nath Sahani",
+     "wd": "Q6088290",
+     "from": "2002-10-26",
+     "to": "2004-07-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mohammed Fazal",
+     "wd": "Q6893082",
+     "from": "2004-07-03",
+     "to": "2004-07-16",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Maharashtra)."
+    },
+    {
+     "name": "S. C. Jamir",
+     "wd": "Q3532549",
+     "from": "2004-07-17",
+     "to": "2008-07-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shivinder Singh Sidhu",
+     "wd": "Q7499406",
+     "from": "2008-07-21",
+     "to": "2011-09-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. Sankaranarayanan",
+     "wd": "Q1898192",
+     "from": "2011-09-08",
+     "to": "2012-05-03",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Maharashtra)."
+    },
+    {
+     "name": "Bharat Vir Wanchoo",
+     "wd": "Q1895524",
+     "from": "2012-05-04",
+     "to": "2014-07-11",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Margaret Alva",
+     "wd": "Q1897029",
+     "from": "2014-07-12",
+     "to": "2014-08-05",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Rajasthan)."
+    },
+    {
+     "name": "Om Prakash Kohli",
+     "wd": "Q17355671",
+     "from": "2014-08-06",
+     "to": "2014-08-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Gujarat)."
+    },
+    {
+     "name": "Mridula Sinha",
+     "wd": "Q12447464",
+     "from": "2014-08-31",
+     "to": "2019-11-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Satya Pal Malik",
+     "wd": "Q7426876",
+     "from": "2019-11-03",
+     "to": "2020-08-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhagat Singh Koshyari",
+     "wd": "Q4900607",
+     "from": "2020-08-18",
+     "to": "2021-07-14",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Maharashtra)."
+    },
+    {
+     "name": "P. S. Sreedharan Pillai",
+     "wd": "Q6815509",
+     "from": "2021-07-15",
+     "to": "2025-07-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Pusapati Ashok Gajapathi Raju",
+     "wd": "Q16887749",
+     "from": "2025-07-26",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Chief Minister of Goa",
+     "u": "https://en.wikipedia.org/wiki/Chief_Minister_of_Goa"
+    },
+    {
+     "t": "Wikipedia: List of governors of Goa (incl. Lieutenant Governors 1961-87)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Goa"
+    },
+    {
+     "t": "Wikidata office-holder data (position held, P39)",
+     "u": "https://query.wikidata.org/"
+    }
+   ]
+  }
+ ],
+ "newParties": {
+  "ics": "Indian Congress (Socialist)",
+  "incu": "Indian National Congress (U)",
+  "iuml": "Indian Union Muslim League",
+  "tvk": "Tamilaga Vettri Kazhagam",
+  "ainrc": "All India N.R. Congress",
+  "grcp": "Goa Rajiv Congress Party",
+  "gpc": "Goa People's Congress",
+  "gpdf": "Progressive Democratic Front (Goa)"
+ },
+ "unverified": [
+  "Karnataka Governor Khurshed Alam Khan: start date 6 January 1991 (Wikidata) vs 17 January 1991 (Wikipedia list); 6 January used.",
+  "Maharashtra Governor S. M. Krishna: start 12 December 2004 (Wikipedia list) vs 6 December 2004 (Wikidata); 12 December used, leaving 6-11 December 2004 unassigned.",
+  "Maharashtra Governor Sadiq Ali end / O. P. Mehra start: 3 November 1980 (Wikidata) vs 8 November 1980 (Wikipedia); 3 November used because he became Governor of Tamil Nadu on 4 November 1980.",
+  "Kerala Governor Sheila Dikshit: start 5 or 11 March 2014, end 26 August or 4 September 2014 in different sources; 11 March - 4 September used.",
+  "Madras Governor 1964-66: Wikipedia splits Jayachamarajendra Wadiyar's tenure with three acting spells by P. Chandra Reddy; Wikidata gives a single Chandra Reddy spell (24 Nov 1964 - 7 Dec 1965). Wikipedia's split used; one-day overlap on 13 August 1965 kept as in source.",
+  "Kerala Governor P. S. Rao (acting, 1-21 November 1956): no Wikipedia article or Wikidata item found; wd left empty.",
+  "No Wikidata Q-id found for: Har Swarup Singh, K. J. Somasundaram, K. R. Damle, Nakul Sen, P. S. Gill, R. N. Haldipur, S. K. Banerji, S. K. Desai, Sisir Kumar Dutta, T. Sivasankar, Tribhuvan Prasad Tewary.",
+  "Small one- to five-day gaps between some Governors (e.g. Kerala 11-13 Oct 1977; Puducherry 1983, 2008-09) are as given in the sources; the holder in those gaps is not established.",
+  "2026 changes (Karnataka CM D. K. Shivakumar from 3 June 2026; Keralam CM V. D. Satheesan from 18 May 2026; Tamil Nadu CM C. Joseph Vijay from 10 May 2026; Puducherry CM N. Rangasamy re-sworn 13 May 2026; Governor changes of March and October 2026) are taken from Wikipedia and Wikidata, with the October 2026 Governor appointments confirmed against the Rashtrapati Bhavan press communique; swearing-in dates were not checked against Raj Bhavan / state government sources."
+ ]
+}

@@ -1,0 +1,3489 @@
+{
+ "ministries": [
+  {
+   "id": "nehru-1",
+   "name": "First Nehru ministry",
+   "pm": {
+    "name": "Jawaharlal Nehru",
+    "wd": "Q1047"
+   },
+   "from": "1947-08-15",
+   "to": "1952-05-13",
+   "ls": null,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "Sworn in on 15 August 1947, when India became independent as a dominion. Nehru had led the Interim Government since September 1946 and brought several ministers from outside the Congress into the Cabinet. The ministry answered to the Constituent Assembly and, from 26 January 1950, to the Provisional Parliament.",
+   "ended": "After the first general election of 1951–52 returned a Congress majority, Nehru formed a new ministry on 13 May 1952, the day of the first sitting of the first Lok Sabha.",
+   "cabinet": [
+    {
+     "name": "Jawaharlal Nehru",
+     "wd": "Q1047",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "External Affairs and Commonwealth Relations",
+      "Scientific Research"
+     ],
+     "from": "1947-08-15",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "Vallabhbhai Patel",
+     "wd": "Q9455",
+     "party": "inc",
+     "ports": [
+      "Deputy Prime Minister",
+      "Home Affairs",
+      "States",
+      "Information and Broadcasting"
+     ],
+     "from": "1947-08-15",
+     "to": "1950-12-15",
+     "note": "died in office; Information and Broadcasting was handled by a Minister of State, R. R. Diwakar, from 1948"
+    },
+    {
+     "name": "Rajendra Prasad",
+     "wd": "Q197736",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1947-08-15",
+     "to": "1948-01-14",
+     "note": "left the Cabinet; continued as President of the Constituent Assembly"
+    },
+    {
+     "name": "Jairamdas Daulatram",
+     "wd": "Q6124202",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1948-01-19",
+     "to": "1950-05-13"
+    },
+    {
+     "name": "K. M. Munshi",
+     "wd": "Q2721812",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1950-05-13",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "Abul Kalam Azad",
+     "wd": "Q196617",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1947-08-15",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "John Matthai",
+     "wd": "Q6247132",
+     "party": "ind",
+     "ports": [
+      "Railways and Transport"
+     ],
+     "from": "1947-08-15",
+     "to": "1948-09-22"
+    },
+    {
+     "name": "John Matthai",
+     "wd": "Q6247132",
+     "party": "ind",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1948-09-22",
+     "to": "1950-06-01",
+     "note": "resigned"
+    },
+    {
+     "name": "R. K. Shanmukham Chetty",
+     "wd": "Q3532049",
+     "party": "ind",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1947-08-15",
+     "to": "1948-08-17",
+     "note": "resigned"
+    },
+    {
+     "name": "C. D. Deshmukh",
+     "wd": "Q3763779",
+     "party": "ind",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1950-06-01",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "Baldev Singh",
+     "wd": "Q4850423",
+     "party": "panthic",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1947-08-15",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1947-08-15",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "C. H. Bhabha",
+     "wd": "Q5168128",
+     "party": "ind",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1947-08-15",
+     "to": "1948-04-06",
+     "note": "end date is the date K. C. Neogy took over Commerce"
+    },
+    {
+     "name": "K. C. Neogy",
+     "wd": "Q16932773",
+     "party": "inc",
+     "ports": [
+      "Relief and Rehabilitation"
+     ],
+     "from": "1947-08-15",
+     "to": "1948-04-06"
+    },
+    {
+     "name": "K. C. Neogy",
+     "wd": "Q16932773",
+     "party": "inc",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1948-04-06",
+     "to": "1950-04-19",
+     "note": "resigned"
+    },
+    {
+     "name": "Sri Prakasa",
+     "wd": "Q7586186",
+     "party": "inc",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1950-05-29",
+     "to": "1950-12-26"
+    },
+    {
+     "name": "Sri Prakasa",
+     "wd": "Q7586186",
+     "party": "inc",
+     "ports": [
+      "Natural Resources and Scientific Research"
+     ],
+     "from": "1950-12-26",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "Rafi Ahmed Kidwai",
+     "wd": "Q7282619",
+     "party": "inc",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1947-08-15",
+     "to": "1951-08-02",
+     "note": "resigned"
+    },
+    {
+     "name": "Amrit Kaur",
+     "wd": "Q431601",
+     "party": "inc",
+     "ports": [
+      "Health"
+     ],
+     "from": "1947-08-15",
+     "to": "1951-08-02"
+    },
+    {
+     "name": "Amrit Kaur",
+     "wd": "Q431601",
+     "party": "inc",
+     "ports": [
+      "Health",
+      "Communications"
+     ],
+     "from": "1951-08-02",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "B. R. Ambedkar",
+     "wd": "Q231690",
+     "party": "scf",
+     "ports": [
+      "Law"
+     ],
+     "from": "1947-08-15",
+     "to": "1951-10",
+     "note": "resigned (letter of 27 September 1951); sources give 6 or 11 October 1951 as the effective date, so only the month is given"
+    },
+    {
+     "name": "Syama Prasad Mookerjee",
+     "wd": "Q3344992",
+     "party": "hms",
+     "ports": [
+      "Industry and Supply"
+     ],
+     "from": "1947-08-15",
+     "to": "1950-04-06",
+     "note": "resigned in protest against the Nehru–Liaquat Agreement"
+    },
+    {
+     "name": "Harekrushna Mahtab",
+     "wd": "Q5092244",
+     "party": "inc",
+     "ports": [
+      "Industry and Supply"
+     ],
+     "from": "1950-05-13",
+     "to": "1950-12-26"
+    },
+    {
+     "name": "Harekrushna Mahtab",
+     "wd": "Q5092244",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1950-12-26",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "N. V. Gadgil",
+     "wd": "Q6965275",
+     "party": "inc",
+     "ports": [
+      "Works, Mines and Power"
+     ],
+     "from": "1947-08-15",
+     "to": "1950-12-26"
+    },
+    {
+     "name": "N. V. Gadgil",
+     "wd": "Q6965275",
+     "party": "inc",
+     "ports": [
+      "Works, Production and Supply"
+     ],
+     "from": "1950-12-26",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "wd": "Q6036811",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1947-08-15",
+     "to": "1948-09-22"
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "wd": "Q6036811",
+     "party": "inc",
+     "ports": [
+      "Railways and Transport"
+     ],
+     "from": "1948-09-22",
+     "to": "1952-05-13"
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "wd": "Q378404",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1950-12-26",
+     "to": "1951-11-05",
+     "note": "resigned; Wikidata gives 25 October 1951 as the end date"
+    },
+    {
+     "name": "Kailash Nath Katju",
+     "wd": "Q6347919",
+     "party": "inc",
+     "ports": [
+      "Home Affairs",
+      "Law"
+     ],
+     "from": "1951-11-05",
+     "to": "1952-05-13"
+    }
+   ],
+   "events": [
+    "Integration of the princely states into the Indian Union, including the accession of Jammu and Kashmir (October 1947) and the police action in Hyderabad (September 1948).",
+    "First India–Pakistan war over Kashmir, from October 1947 until the UN-arranged ceasefire of 1 January 1949.",
+    "Mahatma Gandhi was assassinated on 30 January 1948.",
+    "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950, when India became a republic and Rajendra Prasad became President.",
+    "The Planning Commission was set up in March 1950; the First Five-Year Plan began in 1951.",
+    "The Constitution (First Amendment) Act, 1951 added the Ninth Schedule and new grounds for restricting free speech."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: First Nehru ministry",
+     "u": "https://en.wikipedia.org/wiki/First_Nehru_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Ministers appointed on and after 15/08/1947 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1947-Aug-15.1"
+    },
+    {
+     "t": "Cabinet Secretariat: Constitution of the Cabinet on 06/05/1950 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1950-May-06.1"
+    },
+    {
+     "t": "Wikipedia: Minister of Commerce and Industry (India), list of office holders",
+     "u": "https://en.wikipedia.org/wiki/Minister_of_Commerce_and_Industry_(India)"
+    }
+   ]
+  },
+  {
+   "id": "nehru-2",
+   "name": "Second Nehru ministry",
+   "pm": {
+    "name": "Jawaharlal Nehru",
+    "wd": "Q1047"
+   },
+   "from": "1952-05-13",
+   "to": "1957-04-17",
+   "ls": 1,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress won 364 of 489 elected seats in the 1951–52 general election. Nehru was sworn in again on 13 May 1952, when the first Lok Sabha met.",
+   "ended": "After the Congress won the 1957 general election, Nehru formed a new ministry on 17 April 1957.",
+   "cabinet": [
+    {
+     "name": "Jawaharlal Nehru",
+     "wd": "Q1047",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "External Affairs"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17",
+     "note": "also held Defence from 10 February 1953 to 10 January 1955 and from 30 January 1957, and Finance from 24 July to 30 August 1956"
+    },
+    {
+     "name": "Abul Kalam Azad",
+     "wd": "Q196617",
+     "party": "inc",
+     "ports": [
+      "Education",
+      "Natural Resources and Scientific Research"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "wd": "Q6036811",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1952-05-13",
+     "to": "1953-02-10",
+     "note": "died in office"
+    },
+    {
+     "name": "C. D. Deshmukh",
+     "wd": "Q3763779",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1952-05-13",
+     "to": "1956-07-24",
+     "note": "resigned"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1952-05-13",
+     "to": "1956-08-30",
+     "note": "also Iron and Steel from 1955"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1956-08-30",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "Kailash Nath Katju",
+     "wd": "Q6347919",
+     "party": "inc",
+     "ports": [
+      "Home Affairs",
+      "States"
+     ],
+     "from": "1952-05-13",
+     "to": "1955-01-10"
+    },
+    {
+     "name": "Kailash Nath Katju",
+     "wd": "Q6347919",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1955-01-10",
+     "to": "1957-01-30",
+     "note": "left to become Chief Minister of Madhya Pradesh"
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "wd": "Q2724411",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1955-01-10",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "Rafi Ahmed Kidwai",
+     "wd": "Q7282619",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1952-05-13",
+     "to": "1954-10-24",
+     "note": "died in office"
+    },
+    {
+     "name": "Ajit Prasad Jain",
+     "wd": "Q4699796",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1954-11-25",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Railways and Transport"
+     ],
+     "from": "1952-05-13",
+     "to": "1956-12-07",
+     "note": "resigned after the Ariyalur railway accident of November 1956"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1952-05-13",
+     "to": "1956-12-07"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Railways and Transport"
+     ],
+     "from": "1956-12-07",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "V. V. Giri",
+     "wd": "Q312557",
+     "party": "inc",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1952-05-13",
+     "to": "1954-09-07",
+     "note": "resigned"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Works, Housing and Supply"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Planning",
+      "Irrigation and Power"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17",
+     "note": "Irrigation and Power from 6 June 1952"
+    },
+    {
+     "name": "Amrit Kaur",
+     "wd": "Q431601",
+     "party": "inc",
+     "ports": [
+      "Health"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "K. C. Reddy",
+     "wd": "Q6323235",
+     "party": "inc",
+     "ports": [
+      "Production"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "Charu Chandra Biswas",
+     "wd": "Q17421336",
+     "party": "inc",
+     "ports": [
+      "Law",
+      "Minority Affairs"
+     ],
+     "from": "1952-05-13",
+     "to": "1957-04-17"
+    },
+    {
+     "name": "V. K. Krishna Menon",
+     "wd": "Q3595860",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1956-02",
+     "to": "1957-04-17",
+     "note": "joined in February 1956; exact day not established"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1956-11-14",
+     "to": "1957-04-17",
+     "note": "styled Minister of Heavy Industries / Commerce and Consumer Industries until January 1957"
+    }
+   ],
+   "events": [
+    "Andhra State was formed on 1 October 1953, the first state created on a linguistic basis.",
+    "India and China signed the Panchsheel agreement on 29 April 1954.",
+    "The Hindu Marriage Act, 1955 and the Hindu Succession Act, 1956 were enacted.",
+    "Life insurance was nationalised in 1956 and the Life Insurance Corporation of India was created.",
+    "The Industrial Policy Resolution of April 1956 was adopted and the Second Five-Year Plan (1956–61) began.",
+    "The States Reorganisation Act and the Constitution (Seventh Amendment) Act, 1956 redrew states largely on linguistic lines from 1 November 1956."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Second Nehru ministry",
+     "u": "https://en.wikipedia.org/wiki/Second_Nehru_ministry"
+    },
+    {
+     "t": "Wikipedia: Minister of Defence (India), list of office holders",
+     "u": "https://en.wikipedia.org/wiki/Minister_of_Defence_(India)"
+    },
+    {
+     "t": "Wikipedia: Minister of Agriculture and Farmers' Welfare, list of office holders",
+     "u": "https://en.wikipedia.org/wiki/Minister_of_Agriculture_and_Farmers%27_Welfare"
+    },
+    {
+     "t": "Wikipedia: Minister of Labour and Employment (India), list of office holders",
+     "u": "https://en.wikipedia.org/wiki/Minister_of_Labour_and_Employment_(India)"
+    }
+   ]
+  },
+  {
+   "id": "nehru-3",
+   "name": "Third Nehru ministry",
+   "pm": {
+    "name": "Jawaharlal Nehru",
+    "wd": "Q1047"
+   },
+   "from": "1957-04-17",
+   "to": "1962-04-10",
+   "ls": 2,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress won 371 of 494 elected seats in the 1957 general election, and Nehru's new ministry took office on 17 April 1957.",
+   "ended": "After the Congress won the 1962 general election, Nehru formed a new ministry on 10 April 1962.",
+   "cabinet": [
+    {
+     "name": "Jawaharlal Nehru",
+     "wd": "Q1047",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "External Affairs",
+      "Atomic Energy"
+     ],
+     "from": "1957-04-17",
+     "to": "1962-04-10",
+     "note": "also held Finance from 13 February to 13 March 1958"
+    },
+    {
+     "name": "Abul Kalam Azad",
+     "wd": "Q196617",
+     "party": "inc",
+     "ports": [
+      "Education and Scientific Research"
+     ],
+     "from": "1957-04-17",
+     "to": "1958-02-22",
+     "note": "died in office"
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "wd": "Q2724411",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1957-04-17",
+     "to": "1961-03-07",
+     "note": "died in office"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1957-04-17",
+     "to": "1958-03-13"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1958-03-13",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1957-04-17",
+     "to": "1958-02-13",
+     "note": "resigned after an inquiry into LIC investments in Mundhra companies"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1957-04-17",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment",
+      "Planning"
+     ],
+     "from": "1957-04-17",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Transport and Communications"
+     ],
+     "from": "1957-04-17",
+     "to": "1958-03-28"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1958-03-28",
+     "to": "1961-04-04"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1961-04-04",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Steel, Mines and Fuel"
+     ],
+     "from": "1957-04-17",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "K. C. Reddy",
+     "wd": "Q6323235",
+     "party": "inc",
+     "ports": [
+      "Works, Housing and Supply"
+     ],
+     "from": "1957-04-17",
+     "to": "1961-04-05"
+    },
+    {
+     "name": "K. C. Reddy",
+     "wd": "Q6323235",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1961-04-05",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "Ajit Prasad Jain",
+     "wd": "Q4699796",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1957-04-17",
+     "to": "1959-08-24",
+     "note": "resigned"
+    },
+    {
+     "name": "V. K. Krishna Menon",
+     "wd": "Q3595860",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1957-04-17",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Irrigation and Power"
+     ],
+     "from": "1957-04-17",
+     "to": "1958-03-29"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Transport and Communications"
+     ],
+     "from": "1958-03-29",
+     "to": "1959-08-24"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1959-08-24",
+     "to": "1962-04-10"
+    },
+    {
+     "name": "Hafiz Mohammad Ibrahim",
+     "wd": "Q17421384",
+     "party": "inc",
+     "ports": [
+      "Irrigation and Power"
+     ],
+     "from": "1958-04-02",
+     "to": "1962-04-10",
+     "note": "took over the ministry from S. K. Patil on the forenoon of 2 April 1958 (Cabinet Secretariat note of 7 April 1958)"
+    }
+   ],
+   "events": [
+    "Finance Minister T. T. Krishnamachari resigned in February 1958 after an inquiry into LIC investments in companies linked to Haridas Mundhra.",
+    "The Union government dismissed the communist ministry in Kerala and imposed President's Rule on 31 July 1959.",
+    "The State of Bombay was divided into Maharashtra and Gujarat on 1 May 1960.",
+    "The Indus Waters Treaty with Pakistan was signed on 19 September 1960.",
+    "The Dowry Prohibition Act, 1961 was passed at the first joint sitting of the two Houses of Parliament.",
+    "Indian forces took control of Goa, Daman and Diu from Portugal in December 1961."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Third Nehru ministry",
+     "u": "https://en.wikipedia.org/wiki/Third_Nehru_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: Initial composition of the Council of Ministers, 18/04/1957 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1957-Apr-18.1"
+    },
+    {
+     "t": "Cabinet Secretariat: Change in portfolios, 07/04/1958 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.cip.1958-Apr-07.1"
+    },
+    {
+     "t": "Wikipedia: Minister of Home Affairs (India), list of office holders",
+     "u": "https://en.wikipedia.org/wiki/Minister_of_Home_Affairs_(India)"
+    }
+   ]
+  },
+  {
+   "id": "nehru-4",
+   "name": "Fourth Nehru ministry",
+   "pm": {
+    "name": "Jawaharlal Nehru",
+    "wd": "Q1047"
+   },
+   "from": "1962-04-10",
+   "to": "1964-05-27",
+   "ls": 3,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress won 361 of 494 elected seats in the 1962 general election. The new Council of Ministers assumed office on the forenoon of 10 April 1962.",
+   "ended": "Nehru died in office on 27 May 1964 and the Council of Ministers stood dissolved. Gulzarilal Nanda was sworn in as acting Prime Minister the same afternoon.",
+   "cabinet": [
+    {
+     "name": "Jawaharlal Nehru",
+     "wd": "Q1047",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "External Affairs",
+      "Atomic Energy"
+     ],
+     "from": "1962-04-10",
+     "to": "1964-05-27",
+     "note": "died in office; also held Defence from 31 October to 14 November 1962"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31",
+     "note": "gave up office under the Kamaraj Plan"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Transport and Communications"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31",
+     "note": "gave up office under the Kamaraj Plan"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Planning",
+      "Labour and Employment"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1963-08-31",
+     "to": "1964-05-27",
+     "note": "kept Labour and Employment until 24 January 1964"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31",
+     "note": "gave up office under the Kamaraj Plan"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1964-01-24",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1963-08-31",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "K. C. Reddy",
+     "wd": "Q6323235",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-07-19"
+    },
+    {
+     "name": "V. K. Krishna Menon",
+     "wd": "Q3595860",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1962-04-10",
+     "to": "1962-10-31"
+    },
+    {
+     "name": "V. K. Krishna Menon",
+     "wd": "Q3595860",
+     "party": "inc",
+     "ports": [
+      "Defence Production"
+     ],
+     "from": "1962-10-31",
+     "to": "1962-11-07",
+     "note": "resigned"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31",
+     "note": "gave up office under the Kamaraj Plan"
+    },
+    {
+     "name": "Hafiz Mohammad Ibrahim",
+     "wd": "Q17421384",
+     "party": "inc",
+     "ports": [
+      "Irrigation and Power"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-06-26",
+     "note": "end date from Wikipedia's list of power ministers; not confirmed in Cabinet Secretariat papers"
+    },
+    {
+     "name": "Ashoke Kumar Sen",
+     "wd": "Q4805815",
+     "party": "inc",
+     "ports": [
+      "Law"
+     ],
+     "from": "1962-04-10",
+     "to": "1964-05-27",
+     "note": "also Posts and Telegraphs (Communications) from 31 August 1963"
+    },
+    {
+     "name": "K. D. Malaviya",
+     "wd": "Q17285530",
+     "party": "inc",
+     "ports": [
+      "Mines and Fuel"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-06-26",
+     "note": "resigned"
+    },
+    {
+     "name": "B. Gopala Reddi",
+     "wd": "Q4900304",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31",
+     "note": "gave up office under the Kamaraj Plan"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "inc",
+     "ports": [
+      "Steel and Heavy Industries"
+     ],
+     "from": "1962-04-10",
+     "to": "1964-05-27",
+     "note": "renamed Steel, Mines and Heavy Engineering from 21 November 1963"
+    },
+    {
+     "name": "K. L. Shrimali",
+     "wd": "Q6323540",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-08-31",
+     "note": "gave up office under the Kamaraj Plan"
+    },
+    {
+     "name": "Humayun Kabir",
+     "wd": "Q5939753",
+     "party": "inc",
+     "ports": [
+      "Scientific Research and Cultural Affairs"
+     ],
+     "from": "1962-04-10",
+     "to": "1963-11-21",
+     "note": "also held Education temporarily from 31 August 1963"
+    },
+    {
+     "name": "Humayun Kabir",
+     "wd": "Q5939753",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1963-11-21",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1962-04-10",
+     "to": "1964-05-27",
+     "note": "also Information and Broadcasting from 1 September 1963"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1962-06-08",
+     "to": "1962-11-14"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Economic and Defence Co-ordination"
+     ],
+     "from": "1962-11-14",
+     "to": "1963-08-31"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1963-08-31",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1962-11-14",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "H. C. Dasappa",
+     "wd": "Q21608071",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1963-09-01",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1963-11-21",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "D. Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "1964-01-24",
+     "to": "1964-05-27"
+    },
+    {
+     "name": "Mahavir Tyagi",
+     "wd": "Q6733578",
+     "party": "inc",
+     "ports": [
+      "Rehabilitation"
+     ],
+     "from": "1964-04-16",
+     "to": "1964-05-27"
+    }
+   ],
+   "events": [
+    "China attacked along the northern frontier in October 1962; a National Emergency was proclaimed on 26 October 1962, and China declared a ceasefire on 21 November 1962.",
+    "V. K. Krishna Menon was moved from Defence and then left the government in November 1962; Y. B. Chavan became Defence Minister.",
+    "Under the Kamaraj Plan, six Cabinet ministers, including Morarji Desai, Lal Bahadur Shastri and Jagjivan Ram, gave up office on 31 August 1963 to work for the party.",
+    "The Official Languages Act, 1963 provided for English to continue in use alongside Hindi.",
+    "The Constitution (Sixteenth Amendment) Act, 1963 allowed reasonable restrictions on certain freedoms in the interest of the sovereignty and integrity of India.",
+    "Nagaland was inaugurated as a state on 1 December 1963."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Fourth Nehru ministry",
+     "u": "https://en.wikipedia.org/wiki/Fourth_Nehru_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 10/04/1962 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1962-Apr-10.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 02/11/1962 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1962-Nov-02.1"
+    },
+    {
+     "t": "Cabinet Secretariat: Change in portfolios, 01/09/1963 (Kamaraj Plan changes of 31/08/1963) (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.cip.1963-Sep-01.1"
+    }
+   ]
+  },
+  {
+   "id": "nanda-1",
+   "name": "First Nanda ministry (acting)",
+   "pm": {
+    "name": "Gulzarilal Nanda",
+    "wd": "Q317769",
+    "acting": true
+   },
+   "acting": true,
+   "from": "1964-05-27",
+   "to": "1964-06-09",
+   "ls": 3,
+   "party": "inc",
+   "partners": [],
+   "kind": "interim",
+   "formed": "When Nehru died on 27 May 1964 the Council of Ministers stood dissolved. Gulzarilal Nanda, the senior-most minister, was sworn in that afternoon as acting Prime Minister along with the outgoing ministers.",
+   "ended": "The Congress Parliamentary Party elected Lal Bahadur Shastri as its leader on 2 June 1964, and he was sworn in as Prime Minister on 9 June 1964.",
+   "cabinet": [
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "External Affairs",
+      "Home Affairs",
+      "Atomic Energy"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09",
+     "note": "acting Prime Minister"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Ashoke Kumar Sen",
+     "wd": "Q4805815",
+     "party": "inc",
+     "ports": [
+      "Law",
+      "Communications"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "inc",
+     "ports": [
+      "Steel, Mines and Heavy Engineering"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Information and Broadcasting"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "H. C. Dasappa",
+     "wd": "Q21608071",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "D. Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Mahavir Tyagi",
+     "wd": "Q6733578",
+     "party": "inc",
+     "ports": [
+      "Rehabilitation"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    },
+    {
+     "name": "Humayun Kabir",
+     "wd": "Q5939753",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1964-05-27",
+     "to": "1964-06-09"
+    }
+   ],
+   "events": [
+    "A 13-day caretaker arrangement while the Congress Parliamentary Party chose Nehru's successor; no major policy decisions are associated with it."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: First Nanda ministry",
+     "u": "https://en.wikipedia.org/wiki/First_Nanda_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 27/05/1964 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1964-May-27.2"
+    },
+    {
+     "t": "Cabinet Secretariat: Initial composition of the Council of Ministers, 27/05/1964 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1964-May-27.1"
+    }
+   ]
+  },
+  {
+   "id": "shastri",
+   "name": "Shastri ministry",
+   "pm": {
+    "name": "Lal Bahadur Shastri",
+    "wd": "Q244689"
+   },
+   "from": "1964-06-09",
+   "to": "1966-01-11",
+   "ls": 3,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "Chosen unopposed as leader of the Congress Parliamentary Party on 2 June 1964, after a consensus process led by party president K. Kamaraj, and sworn in on 9 June 1964.",
+   "ended": "Shastri died in Tashkent on 11 January 1966, the day after signing the Tashkent Declaration. Gulzarilal Nanda again became acting Prime Minister.",
+   "cabinet": [
+    {
+     "name": "Lal Bahadur Shastri",
+     "wd": "Q244689",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "External Affairs",
+      "Atomic Energy"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11",
+     "note": "died in office; held External Affairs until 18 July 1964"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "T. T. Krishnamachari",
+     "wd": "Q3532094",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1964-06-09",
+     "to": "1965-12-31",
+     "note": "resigned"
+    },
+    {
+     "name": "Sachindra Chaudhuri",
+     "wd": "Q7396754",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1966-01-01",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Industry and Supply"
+     ],
+     "from": "1964-06-09",
+     "to": "1964-07-18"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1964-07-18",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Ashoke Kumar Sen",
+     "wd": "Q4805815",
+     "party": "inc",
+     "ports": [
+      "Law",
+      "Social Security"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11",
+     "note": "some lists date her charge of Information and Broadcasting from 2 July 1964"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "N. Sanjiva Reddy",
+     "wd": "Q336913",
+     "party": "inc",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Communications",
+      "Parliamentary Affairs"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "H. C. Dasappa",
+     "wd": "Q21608071",
+     "party": "inc",
+     "ports": [
+      "Irrigation and Power"
+     ],
+     "from": "1964-06-09",
+     "to": "1964-07-19",
+     "note": "died in office"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "D. Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Mahavir Tyagi",
+     "wd": "Q6733578",
+     "party": "inc",
+     "ports": [
+      "Rehabilitation"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    },
+    {
+     "name": "Humayun Kabir",
+     "wd": "Q5939753",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1964-06-09",
+     "to": "1966-01-11"
+    }
+   ],
+   "events": [
+    "Protests in Madras State against Hindi becoming the sole official language peaked around 26 January 1965.",
+    "Armed clashes with Pakistan in the Rann of Kutch (April 1965) were followed by the India–Pakistan war of August–September 1965, which ended with a UN-called ceasefire on 23 September 1965.",
+    "The Food Corporation of India and the Agricultural Prices Commission were set up in 1965.",
+    "Shastri and Pakistan's President Ayub Khan signed the Tashkent Declaration on 10 January 1966."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Shastri ministry",
+     "u": "https://en.wikipedia.org/wiki/Shastri_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 02/07/1964 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1964-Jul-02.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 19/06/1964 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1964-Jun-19.1"
+    }
+   ]
+  },
+  {
+   "id": "nanda-2",
+   "name": "Second Nanda ministry (acting)",
+   "pm": {
+    "name": "Gulzarilal Nanda",
+    "wd": "Q317769",
+    "acting": true
+   },
+   "acting": true,
+   "from": "1966-01-11",
+   "to": "1966-01-24",
+   "ls": 3,
+   "party": "inc",
+   "partners": [],
+   "kind": "interim",
+   "formed": "After Shastri's death in Tashkent, Gulzarilal Nanda was sworn in as acting Prime Minister on 11 January 1966 along with the outgoing ministers.",
+   "ended": "Indira Gandhi defeated Morarji Desai in the Congress Parliamentary Party leadership vote on 19 January 1966 and was sworn in on 24 January 1966.",
+   "cabinet": [
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Home Affairs",
+      "Atomic Energy"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24",
+     "note": "acting Prime Minister"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "Sachindra Chaudhuri",
+     "wd": "Q7396754",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "Ashoke Kumar Sen",
+     "wd": "Q4805815",
+     "party": "inc",
+     "ports": [
+      "Law",
+      "Social Security"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "N. Sanjiva Reddy",
+     "wd": "Q336913",
+     "party": "inc",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Communications",
+      "Parliamentary Affairs"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "D. Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    },
+    {
+     "name": "Mahavir Tyagi",
+     "wd": "Q6733578",
+     "party": "inc",
+     "ports": [
+      "Rehabilitation"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-15",
+     "note": "resigned, according to Wikipedia in protest against the Tashkent Declaration"
+    },
+    {
+     "name": "Humayun Kabir",
+     "wd": "Q5939753",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1966-01-11",
+     "to": "1966-01-24"
+    }
+   ],
+   "events": [
+    "A 13-day caretaker arrangement until the Congress Parliamentary Party chose Indira Gandhi as leader on 19 January 1966."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Second Nanda ministry",
+     "u": "https://en.wikipedia.org/wiki/Second_Nanda_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 11/01/1966 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1966-Jan-11.1"
+    },
+    {
+     "t": "Cabinet Secretariat: Initial composition of the Council of Ministers, 11/01/1966 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1966-Jan-11.2"
+    }
+   ]
+  },
+  {
+   "id": "indira-1",
+   "name": "First Indira Gandhi ministry",
+   "pm": {
+    "name": "Indira Gandhi",
+    "wd": "Q1149"
+   },
+   "from": "1966-01-24",
+   "to": "1967-03-13",
+   "ls": 3,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "Elected leader of the Congress Parliamentary Party on 19 January 1966, defeating Morarji Desai by 355 votes to 169, and sworn in on 24 January 1966.",
+   "ended": "After the February 1967 general election, in which the Congress kept a reduced majority, a new ministry was sworn in on 13 March 1967.",
+   "cabinet": [
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Atomic Energy"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13",
+     "note": "also held Home Affairs from 9 to 13 November 1966"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1966-01-24",
+     "to": "1966-11-09",
+     "note": "resigned after the violent anti-cow-slaughter demonstration in Delhi on 7 November 1966"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1966-01-24",
+     "to": "1966-11-13"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1966-11-13",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1966-01-24",
+     "to": "1966-11-13"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1966-11-13",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1966-01-24",
+     "to": "1966-11-13"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1966-11-13",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "wd": "Q317778",
+     "party": "inc",
+     "ports": [
+      "Irrigation and Power"
+     ],
+     "from": "1966-01-29",
+     "to": "1966-11-13"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "wd": "Q317778",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1966-11-13",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Labour, Employment and Rehabilitation"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "S. K. Patil",
+     "wd": "Q7387584",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "N. Sanjiva Reddy",
+     "wd": "Q336913",
+     "party": "inc",
+     "ports": [
+      "Transport, Aviation, Shipping and Tourism"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "inc",
+     "ports": [
+      "Food, Agriculture, Community Development and Cooperation"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "Sachindra Chaudhuri",
+     "wd": "Q7396754",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Communications"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "D. Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    },
+    {
+     "name": "Asoka Mehta",
+     "wd": "Q4807564",
+     "party": "inc",
+     "ports": [
+      "Planning"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13",
+     "note": "also Social Welfare from 25 March 1966"
+    },
+    {
+     "name": "Manubhai Shah",
+     "wd": "Q6752338",
+     "party": "inc",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13",
+     "note": "previously held Commerce as a Minister of State"
+    },
+    {
+     "name": "G. S. Pathak",
+     "wd": "Q1537793",
+     "party": "inc",
+     "ports": [
+      "Law"
+     ],
+     "from": "1966-01-24",
+     "to": "1967-03-13"
+    }
+   ],
+   "events": [
+    "The rupee was devalued by about 36.5 per cent on 6 June 1966.",
+    "The Mizo National Front began an armed uprising in March 1966; government forces regained control of Aizawl with air support.",
+    "Under the Punjab Reorganisation Act, 1966, Haryana was created and Chandigarh became a Union Territory on 1 November 1966.",
+    "A violent anti-cow-slaughter demonstration outside Parliament on 7 November 1966 was followed by Home Minister Gulzarilal Nanda's resignation."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: First Indira Gandhi ministry",
+     "u": "https://en.wikipedia.org/wiki/First_Indira_Gandhi_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: Initial composition of the Council of Ministers, 24/01/1966 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1966-Jan-24.1"
+    },
+    {
+     "t": "Cabinet Secretariat: Change in portfolios, 13/11/1966 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.cip.1966-Nov-13.1"
+    }
+   ]
+  },
+  {
+   "id": "indira-2",
+   "name": "Second Indira Gandhi ministry",
+   "pm": {
+    "name": "Indira Gandhi",
+    "wd": "Q1149"
+   },
+   "from": "1967-03-13",
+   "to": "1971-03-18",
+   "ls": 4,
+   "party": "inc",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress won 283 of 520 elected seats in the 1967 general election. Indira Gandhi was re-elected leader unopposed after Morarji Desai agreed to become Deputy Prime Minister, and the ministry was sworn in on 13 March 1967.",
+   "ended": "After the Congress split in November 1969, the government continued without a majority of its own, with outside support from parties including the CPI and the DMK. The Lok Sabha was dissolved on 27 December 1970, and a new ministry was sworn in on 18 March 1971 after the mid-term election.",
+   "cabinet": [
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Atomic Energy",
+      "Planning (from 5 September 1967)",
+      "External Affairs (6 September 1967 – 14 February 1969)",
+      "Finance (16 July 1969 – 27 June 1970)",
+      "Home Affairs (from 27 June 1970)"
+     ],
+     "from": "1967-03-13",
+     "to": "1971-03-18",
+     "note": "her faction became the Indian National Congress (R) after the split of November 1969"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "inc",
+     "ports": [
+      "Deputy Prime Minister",
+      "Finance"
+     ],
+     "from": "1967-03-13",
+     "to": "1969-07-16",
+     "note": "Finance was taken from him on 16 July 1969, after which he left the government; later led the Congress (O)"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1967-03-13",
+     "to": "1970-06-27"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Food, Agriculture, Community Development and Cooperation"
+     ],
+     "from": "1967-03-13",
+     "to": "1970-06-27",
+     "note": "also Labour, Employment and Rehabilitation from 15 November 1969 to 18 February 1970"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1967-03-13",
+     "to": "1970-06-27",
+     "note": "also Steel and Heavy Engineering from 15 November 1969"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "M. C. Chagla",
+     "wd": "Q3634250",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1967-03-13",
+     "to": "1967-09-05",
+     "note": "resigned"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "wd": "Q317778",
+     "party": "inc",
+     "ports": [
+      "Industrial Development and Company Affairs"
+     ],
+     "from": "1967-03-13",
+     "to": "1970-06-27",
+     "note": "Internal Trade added on 14 February 1969"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "wd": "Q317778",
+     "party": "inc",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "Asoka Mehta",
+     "wd": "Q4807564",
+     "party": "inc",
+     "ports": [
+      "Planning",
+      "Petroleum and Chemicals",
+      "Social Welfare"
+     ],
+     "from": "1967-03-13",
+     "to": "1967-09-05"
+    },
+    {
+     "name": "Asoka Mehta",
+     "wd": "Q4807564",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Chemicals",
+      "Social Welfare"
+     ],
+     "from": "1967-09-05",
+     "to": "1968-08-22",
+     "note": "resigned"
+    },
+    {
+     "name": "Ram Subhag Singh",
+     "wd": "Q7288604",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Communications"
+     ],
+     "from": "1967-03-13",
+     "to": "1969-02-14"
+    },
+    {
+     "name": "Ram Subhag Singh",
+     "wd": "Q7288604",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1969-02-14",
+     "to": "1969-11-04",
+     "note": "left the government at the Congress split and joined the Congress (O)"
+    },
+    {
+     "name": "C. M. Poonacha",
+     "wd": "Q3667173",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1967-03-13",
+     "to": "1969-02-14"
+    },
+    {
+     "name": "C. M. Poonacha",
+     "wd": "Q3667173",
+     "party": "inc",
+     "ports": [
+      "Steel and Heavy Engineering"
+     ],
+     "from": "1969-02-14",
+     "to": "1969-11-15",
+     "note": "left the government at the Congress split"
+    },
+    {
+     "name": "P. Govinda Menon",
+     "wd": "Q7130023",
+     "party": "inc",
+     "ports": [
+      "Law"
+     ],
+     "from": "1967-03-13",
+     "to": "1969-02-14",
+     "note": "also Social Welfare from 22 August 1968"
+    },
+    {
+     "name": "P. Govinda Menon",
+     "wd": "Q7130023",
+     "party": "inc",
+     "ports": [
+      "Law and Social Welfare"
+     ],
+     "from": "1969-02-14",
+     "to": "1969-11-04"
+    },
+    {
+     "name": "P. Govinda Menon",
+     "wd": "Q7130023",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1969-11-04",
+     "to": "1970-02-18"
+    },
+    {
+     "name": "P. Govinda Menon",
+     "wd": "Q7130023",
+     "party": "inc",
+     "ports": [
+      "Law and Social Welfare"
+     ],
+     "from": "1970-02-18",
+     "to": "1970-05-23",
+     "note": "died in office"
+    },
+    {
+     "name": "Triguna Sen",
+     "wd": "Q7841910",
+     "party": "inc",
+     "ports": [
+      "Education"
+     ],
+     "from": "1967-03-16",
+     "to": "1969-02-14"
+    },
+    {
+     "name": "Triguna Sen",
+     "wd": "Q7841910",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Chemicals",
+      "Mines and Metals"
+     ],
+     "from": "1969-02-14",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "party": "inc",
+     "ports": [
+      "Tourism and Civil Aviation"
+     ],
+     "from": "1967-03-16",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "V. K. R. V. Rao",
+     "wd": "Q7906086",
+     "party": "inc",
+     "ports": [
+      "Transport and Shipping"
+     ],
+     "from": "1967-03-13",
+     "to": "1969-02-14"
+    },
+    {
+     "name": "V. K. R. V. Rao",
+     "wd": "Q7906086",
+     "party": "inc",
+     "ports": [
+      "Education and Youth Services"
+     ],
+     "from": "1969-02-14",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "M. Chenna Reddy",
+     "wd": "Q3764358",
+     "party": "inc",
+     "ports": [
+      "Steel, Mines and Metals"
+     ],
+     "from": "1967-03-16",
+     "to": "1968-04",
+     "note": "resigned; sources give 24 or 27 April 1968, so only the month is given"
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inc",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1967-03-13",
+     "to": "1969-02-14"
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1969-02-14",
+     "to": "1970-06-27"
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inc",
+     "ports": [
+      "Industrial Development and Internal Trade"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Health, Family Planning and Urban Development"
+     ],
+     "from": "1967-11-14",
+     "to": "1969-02-14"
+    },
+    {
+     "name": "Satya Narayan Sinha",
+     "wd": "Q17388761",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting",
+      "Communications"
+     ],
+     "from": "1969-02-14",
+     "to": "1971-03-08"
+    },
+    {
+     "name": "K. K. Shah",
+     "wd": "Q6425223",
+     "party": "inc",
+     "ports": [
+      "Health and Family Planning",
+      "Works, Housing and Urban Development"
+     ],
+     "from": "1969-02-14",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "B. R. Bhagat",
+     "wd": "Q2604943",
+     "party": "inc",
+     "ports": [
+      "Foreign Trade"
+     ],
+     "from": "1969-11-04",
+     "to": "1970-06-27",
+     "note": "listed as a Cabinet member on 15 November 1969; he had held Foreign Trade and Supply since 14 February 1969, but his rank before November 1969 is not confirmed"
+    },
+    {
+     "name": "B. R. Bhagat",
+     "wd": "Q2604943",
+     "party": "inc",
+     "ports": [
+      "Steel and Heavy Engineering"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "wd": "Q317769",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1970-02-18",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "D. Sanjivayya",
+     "wd": "Q13633433",
+     "party": "inc",
+     "ports": [
+      "Labour, Employment and Rehabilitation"
+     ],
+     "from": "1970-02-18",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "K. Hanumanthaiya",
+     "wd": "Q6389169",
+     "party": "inc",
+     "ports": [
+      "Law and Social Welfare"
+     ],
+     "from": "1970-06-26",
+     "to": "1971-03-18"
+    },
+    {
+     "name": "K. Raghu Ramaiah",
+     "wd": "Q6433963",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Shipping and Transport"
+     ],
+     "from": "1970-06-27",
+     "to": "1971-03-18",
+     "note": "held the same portfolios as a Minister of State from 14 February 1969"
+    }
+   ],
+   "events": [
+    "The Official Languages (Amendment) Act, 1967 provided for English to continue in use indefinitely.",
+    "Fourteen major commercial banks were nationalised by ordinance on 19 July 1969.",
+    "V. V. Giri, backed by Indira Gandhi, defeated the official Congress candidate N. Sanjiva Reddy in the presidential election of August 1969.",
+    "The Congress split in November 1969 into the Congress (R), led by Indira Gandhi, and the Congress (O); the government continued with outside support.",
+    "The Constitution (Twenty-fourth Amendment) Bill to abolish privy purses was defeated in the Rajya Sabha in September 1970, and the Supreme Court struck down the presidential order derecognising the former rulers in December 1970.",
+    "The Lok Sabha was dissolved on 27 December 1970, about a year before its term ended."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Second Indira Gandhi ministry",
+     "u": "https://en.wikipedia.org/wiki/Second_Indira_Gandhi_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: Initial composition of the Council of Ministers, 13/03/1967 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1967-Mar-13.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 15/11/1969 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1969-Nov-15.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 03/07/1970 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1970-Jul-03.1"
+    }
+   ]
+  },
+  {
+   "id": "indira-3",
+   "name": "Third Indira Gandhi ministry",
+   "pm": {
+    "name": "Indira Gandhi",
+    "wd": "Q1149"
+   },
+   "from": "1971-03-18",
+   "to": "1977-03-24",
+   "ls": 5,
+   "party": "incr",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress (R) won 352 of 518 elected seats in the March 1971 mid-term election. The new Council of Ministers assumed office at noon on 18 March 1971.",
+   "ended": "Indira Gandhi called a general election in January 1977. The Congress lost to the Janata Party and its allies, and Morarji Desai was sworn in as Prime Minister on 24 March 1977.",
+   "cabinet": [
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "incr",
+     "ports": [
+      "Prime Minister",
+      "Atomic Energy",
+      "Home Affairs (to 5 February 1973)",
+      "Information and Broadcasting (to 8 November 1973)",
+      "Planning (to 24 April 1971 and from 2 January 1975)",
+      "Electronics",
+      "Space",
+      "Science and Technology (from 2 January 1975)"
+     ],
+     "from": "1971-03-18",
+     "to": "1977-03-24",
+     "note": "also held Defence from 1 to 21 December 1975 and Agriculture and Irrigation from 3 February 1977"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "incr",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1971-03-18",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "incr",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1974-10-10",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "incr",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1971-03-18",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "incr",
+     "ports": [
+      "Agriculture and Irrigation"
+     ],
+     "from": "1974-10-10",
+     "to": "1977-02-02",
+     "note": "resigned and formed the Congress for Democracy"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "incr",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1971-03-18",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "Swaran Singh",
+     "wd": "Q1034290",
+     "party": "incr",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1974-10-10",
+     "to": "1975-12-01"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "wd": "Q317778",
+     "party": "incr",
+     "ports": [
+      "Food and Agriculture"
+     ],
+     "from": "1971-03-18",
+     "to": "1971-05-02"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "wd": "Q317778",
+     "party": "incr",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1971-05-02",
+     "to": "1974-07-03",
+     "note": "resigned before his election as President"
+    },
+    {
+     "name": "Moinul Haque Choudhury",
+     "wd": "Q16007995",
+     "party": "incr",
+     "ports": [
+      "Industrial Development"
+     ],
+     "from": "1971-03-18",
+     "to": "1972-07-22"
+    },
+    {
+     "name": "S. Mohan Kumaramangalam",
+     "wd": "Q6893549",
+     "party": "incr",
+     "ports": [
+      "Steel and Heavy Engineering"
+     ],
+     "from": "1971-03-18",
+     "to": "1971-05-02"
+    },
+    {
+     "name": "S. Mohan Kumaramangalam",
+     "wd": "Q6893549",
+     "party": "incr",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1971-05-02",
+     "to": "1973-05-31",
+     "note": "died in office in an air crash"
+    },
+    {
+     "name": "H. R. Gokhale",
+     "wd": "Q18811160",
+     "party": "incr",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "1971-03-18",
+     "to": "1972-01-29"
+    },
+    {
+     "name": "H. R. Gokhale",
+     "wd": "Q18811160",
+     "party": "incr",
+     "ports": [
+      "Law and Justice",
+      "Petroleum and Chemicals"
+     ],
+     "from": "1972-01-29",
+     "to": "1973-02-05"
+    },
+    {
+     "name": "H. R. Gokhale",
+     "wd": "Q18811160",
+     "party": "incr",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1973-02-05",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "K. Hanumanthaiya",
+     "wd": "Q6389169",
+     "party": "incr",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1971-03-18",
+     "to": "1972-07-22"
+    },
+    {
+     "name": "Raj Bahadur",
+     "wd": "Q7285239",
+     "party": "incr",
+     "ports": [
+      "Parliamentary Affairs",
+      "Shipping and Transport"
+     ],
+     "from": "1971-03-18",
+     "to": "1973-02-05"
+    },
+    {
+     "name": "Raj Bahadur",
+     "wd": "Q7285239",
+     "party": "incr",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1973-02-05",
+     "to": "1973-11-08"
+    },
+    {
+     "name": "Raj Bahadur",
+     "wd": "Q7285239",
+     "party": "incr",
+     "ports": [
+      "Tourism and Civil Aviation"
+     ],
+     "from": "1973-11-09",
+     "to": "1976-12-22",
+     "note": "also Communications from 8 November 1973 to 11 January 1974"
+    },
+    {
+     "name": "Siddhartha Shankar Ray",
+     "wd": "Q983457",
+     "party": "incr",
+     "ports": [
+      "Education and Social Welfare",
+      "Culture"
+     ],
+     "from": "1971-03-18",
+     "to": "1972-03-20",
+     "note": "left to become Chief Minister of West Bengal"
+    },
+    {
+     "name": "K. K. Shah",
+     "wd": "Q6425223",
+     "party": "incr",
+     "ports": [
+      "Health and Family Planning"
+     ],
+     "from": "1971-03-18",
+     "to": "1971-05-19"
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "party": "incr",
+     "ports": [
+      "Tourism and Civil Aviation"
+     ],
+     "from": "1971-03-18",
+     "to": "1973-11-09"
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "party": "incr",
+     "ports": [
+      "Health and Family Planning"
+     ],
+     "from": "1973-11-09",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "incr",
+     "ports": [
+      "Planning"
+     ],
+     "from": "1971-04-24",
+     "to": "1972-07-22",
+     "note": "also Science and Technology from 2 May 1971"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "incr",
+     "ports": [
+      "Industrial Development",
+      "Science and Technology"
+     ],
+     "from": "1972-07-22",
+     "to": "1974-10-10",
+     "note": "also Agriculture from 3 July to 10 October 1974"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "incr",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1974-10-10",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "party": "incr",
+     "ports": [
+      "Works and Housing"
+     ],
+     "from": "1971-05-02",
+     "to": "1971-05-19"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "party": "incr",
+     "ports": [
+      "Health and Family Planning",
+      "Works and Housing"
+     ],
+     "from": "1971-05-19",
+     "to": "1973-02-05"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "party": "incr",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1973-02-05",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "party": "incr",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1974-10-10",
+     "to": "1975-02-10"
+    },
+    {
+     "name": "Uma Shankar Dikshit",
+     "wd": "Q7881031",
+     "party": "incr",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1975-02-10",
+     "to": "1975-12-01"
+    },
+    {
+     "name": "D. P. Dhar",
+     "wd": "Q5316387",
+     "party": "incr",
+     "ports": [
+      "Planning"
+     ],
+     "from": "1972-07-23",
+     "to": "1974-12-31"
+    },
+    {
+     "name": "T. A. Pai",
+     "wd": "Q7668113",
+     "party": "incr",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1972-07-22",
+     "to": "1973-02-05"
+    },
+    {
+     "name": "T. A. Pai",
+     "wd": "Q7668113",
+     "party": "incr",
+     "ports": [
+      "Heavy Industry"
+     ],
+     "from": "1973-02-05",
+     "to": "1974-10-10",
+     "note": "also Steel and Mines from 23 July 1973 to 11 January 1974"
+    },
+    {
+     "name": "T. A. Pai",
+     "wd": "Q7668113",
+     "party": "incr",
+     "ports": [
+      "Industry and Civil Supplies"
+     ],
+     "from": "1974-10-10",
+     "to": "1976-08-09"
+    },
+    {
+     "name": "T. A. Pai",
+     "wd": "Q7668113",
+     "party": "incr",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1976-08-09",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "L. N. Mishra",
+     "wd": "Q3630093",
+     "party": "incr",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1973-02-05",
+     "to": "1975-01-03",
+     "note": "died of injuries from a bomb attack at Samastipur on 2 January 1975"
+    },
+    {
+     "name": "D. K. Barooah",
+     "wd": "Q1206622",
+     "party": "incr",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1973-02-05",
+     "to": "1974-10-10",
+     "note": "left on becoming Congress president"
+    },
+    {
+     "name": "Bhola Paswan Shastri",
+     "wd": "Q4901928",
+     "party": "incr",
+     "ports": [
+      "Works and Housing"
+     ],
+     "from": "1973-02-05",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "K. Raghu Ramaiah",
+     "wd": "Q6433963",
+     "party": "incr",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1973-02-05",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "K. Raghu Ramaiah",
+     "wd": "Q6433963",
+     "party": "incr",
+     "ports": [
+      "Works and Housing",
+      "Parliamentary Affairs"
+     ],
+     "from": "1974-10-10",
+     "to": "1976-12-23"
+    },
+    {
+     "name": "K. Raghu Ramaiah",
+     "wd": "Q6433963",
+     "party": "incr",
+     "ports": [
+      "Tourism and Civil Aviation",
+      "Parliamentary Affairs"
+     ],
+     "from": "1976-12-23",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "Kamalapati Tripathi",
+     "wd": "Q6355661",
+     "party": "incr",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1973-11-08",
+     "to": "1975-02-10"
+    },
+    {
+     "name": "Kamalapati Tripathi",
+     "wd": "Q6355661",
+     "party": "incr",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1975-02-10",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "K. Brahmananda Reddy",
+     "wd": "Q3764086",
+     "party": "incr",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1974-01-11",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "K. Brahmananda Reddy",
+     "wd": "Q3764086",
+     "party": "incr",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1974-10-10",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "K. D. Malaviya",
+     "wd": "Q17285530",
+     "party": "incr",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1974-01-11",
+     "to": "1974-10-10"
+    },
+    {
+     "name": "K. D. Malaviya",
+     "wd": "Q17285530",
+     "party": "incr",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1974-10-10",
+     "to": "1975-12-21"
+    },
+    {
+     "name": "K. D. Malaviya",
+     "wd": "Q17285530",
+     "party": "incr",
+     "ports": [
+      "Petroleum"
+     ],
+     "from": "1975-12-21",
+     "to": "1977-03-24",
+     "note": "also held Chemicals and Fertilizers temporarily from 23 December 1976"
+    },
+    {
+     "name": "Shankar Dayal Sharma",
+     "wd": "Q332157",
+     "party": "incr",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1974-10-10",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "incr",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1975-12-01",
+     "to": "1975-12-21"
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "incr",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1975-12-21",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "G. S. Dhillon",
+     "wd": "Q5619936",
+     "party": "incr",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1975-12-01",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "P. C. Sethi",
+     "wd": "Q7238171",
+     "party": "incr",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1975-12-21",
+     "to": "1976-12-23"
+    },
+    {
+     "name": "P. C. Sethi",
+     "wd": "Q7238171",
+     "party": "incr",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1976-12-23",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "Syed Mir Qasim",
+     "wd": "Q7660381",
+     "party": "incr",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "1976-06-07",
+     "to": "1976-08-09"
+    },
+    {
+     "name": "Syed Mir Qasim",
+     "wd": "Q7660381",
+     "party": "incr",
+     "ports": [
+      "Civil Supplies and Cooperation"
+     ],
+     "from": "1976-08-09",
+     "to": "1977-03-24"
+    },
+    {
+     "name": "D. P. Chattopadhyaya",
+     "wd": "Q5203758",
+     "party": "incr",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1976-12-23",
+     "to": "1977-03-24",
+     "note": "held Commerce as a Minister of State from 5 February 1973; Cabinet rank from 23 December 1976"
+    },
+    {
+     "name": "Hitendra Desai",
+     "wd": "Q5871914",
+     "party": "incr",
+     "ports": [
+      "Works and Housing"
+     ],
+     "from": "1976-12-23",
+     "to": "1977-03-24"
+    }
+   ],
+   "events": [
+    "The Constitution (Twenty-fourth, Twenty-fifth and Twenty-sixth Amendment) Acts, 1971 affirmed Parliament's power to amend fundamental rights, limited the right to property and abolished privy purses.",
+    "India signed a treaty of friendship with the Soviet Union in August 1971 and fought a war with Pakistan from 3 to 16 December 1971, which ended with the creation of Bangladesh.",
+    "The Simla Agreement with Pakistan was signed on 2 July 1972.",
+    "India conducted its first nuclear test at Pokhran on 18 May 1974; Sikkim became a state through the Constitution (Thirty-sixth Amendment) Act, 1975.",
+    "After the Allahabad High Court set aside Indira Gandhi's 1971 election on 12 June 1975, an internal Emergency was proclaimed on 25 June 1975; it lasted until 21 March 1977.",
+    "The Constitution (Forty-second Amendment) Act, 1976 made wide changes, including adding \"socialist\" and \"secular\" to the Preamble."
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: Third Indira Gandhi ministry",
+     "u": "https://en.wikipedia.org/wiki/Third_Indira_Gandhi_ministry"
+    },
+    {
+     "t": "Cabinet Secretariat: Initial composition of the Council of Ministers, 18/03/1971 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.icm.1971-Mar-18.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 09/11/1973 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1973-Nov-09.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers, 03/01/1976 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1976-Jan-03.1"
+    },
+    {
+     "t": "Cabinet Secretariat: List of Council of Ministers as on 01/01/1977 (archive.org copy of cabsec.gov.in record)",
+     "u": "https://archive.org/details/in.gov.cabsec.council.com.1977-Jan-01.1"
+    }
+   ]
+  }
+ ],
+ "elections": [
+  {
+   "n": 1,
+   "name": "1951–52 general election",
+   "from": "1951-10-25",
+   "to": "1952-02-21",
+   "seats": 489,
+   "turnout": 44.87,
+   "results": [
+    {
+     "party": "inc",
+     "seats": 364
+    },
+    {
+     "party": "cpi",
+     "seats": 16
+    },
+    {
+     "party": "socialist",
+     "seats": 12
+    },
+    {
+     "party": "kmpp",
+     "seats": 9
+    },
+    {
+     "party": "pdf",
+     "seats": 7
+    },
+    {
+     "party": "aigp",
+     "seats": 6
+    },
+    {
+     "party": "ind",
+     "seats": 37
+    }
+   ],
+   "note": "The Congress won a large majority in the first election held under universal adult franchise, and Nehru remained Prime Minister.",
+   "sources": [
+    {
+     "t": "Wikipedia: 1951%E2%80%9352 Indian general election",
+     "u": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Indian_general_election"
+    },
+    {
+     "t": "Election Commission of India, statistical reports on general elections",
+     "u": "https://www.eci.gov.in/"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "1957 general election",
+   "from": "1957-02-24",
+   "to": "1957-03-14",
+   "seats": 494,
+   "turnout": 45.44,
+   "results": [
+    {
+     "party": "inc",
+     "seats": 371
+    },
+    {
+     "party": "cpi",
+     "seats": 27
+    },
+    {
+     "party": "psp",
+     "seats": 19
+    },
+    {
+     "party": "aigp",
+     "seats": 7
+    },
+    {
+     "party": "scf",
+     "seats": 6
+    },
+    {
+     "party": "jkp",
+     "seats": 6
+    },
+    {
+     "party": "ind",
+     "seats": 42
+    }
+   ],
+   "note": "The Congress increased its majority, and the CPI became the largest opposition party.",
+   "sources": [
+    {
+     "t": "Wikipedia: 1957 Indian general election",
+     "u": "https://en.wikipedia.org/wiki/1957_Indian_general_election"
+    },
+    {
+     "t": "Election Commission of India, statistical reports on general elections",
+     "u": "https://www.eci.gov.in/"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "1962 general election",
+   "from": "1962-02-19",
+   "to": "1962-02-25",
+   "seats": 494,
+   "turnout": 55.42,
+   "results": [
+    {
+     "party": "inc",
+     "seats": 361
+    },
+    {
+     "party": "cpi",
+     "seats": 29
+    },
+    {
+     "party": "swa",
+     "seats": 18
+    },
+    {
+     "party": "bjs",
+     "seats": 14
+    },
+    {
+     "party": "psp",
+     "seats": 12
+    },
+    {
+     "party": "dmk",
+     "seats": 7
+    },
+    {
+     "party": "ind",
+     "seats": 20
+    }
+   ],
+   "note": "The Congress won its third consecutive majority under Nehru.",
+   "sources": [
+    {
+     "t": "Wikipedia: 1962 Indian general election",
+     "u": "https://en.wikipedia.org/wiki/1962_Indian_general_election"
+    },
+    {
+     "t": "Election Commission of India, statistical reports on general elections",
+     "u": "https://www.eci.gov.in/"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "1967 general election",
+   "from": "1967-02-17",
+   "to": "1967-02-21",
+   "seats": 520,
+   "turnout": 61.04,
+   "results": [
+    {
+     "party": "inc",
+     "seats": 283
+    },
+    {
+     "party": "swa",
+     "seats": 44
+    },
+    {
+     "party": "bjs",
+     "seats": 35
+    },
+    {
+     "party": "dmk",
+     "seats": 25
+    },
+    {
+     "party": "ssp",
+     "seats": 23
+    },
+    {
+     "party": "cpi",
+     "seats": 23
+    },
+    {
+     "party": "ind",
+     "seats": 35
+    }
+   ],
+   "note": "The Congress kept a reduced majority and lost power in several states that voted at the same time.",
+   "sources": [
+    {
+     "t": "Wikipedia: 1967 Indian general election",
+     "u": "https://en.wikipedia.org/wiki/1967_Indian_general_election"
+    },
+    {
+     "t": "Election Commission of India, statistical reports on general elections",
+     "u": "https://www.eci.gov.in/"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "1971 general election",
+   "from": "1971-03-01",
+   "to": "1971-03-10",
+   "seats": 518,
+   "turnout": 55.27,
+   "results": [
+    {
+     "party": "incr",
+     "seats": 352
+    },
+    {
+     "party": "cpim",
+     "seats": 25
+    },
+    {
+     "party": "cpi",
+     "seats": 23
+    },
+    {
+     "party": "dmk",
+     "seats": 23
+    },
+    {
+     "party": "bjs",
+     "seats": 22
+    },
+    {
+     "party": "inco",
+     "seats": 16
+    },
+    {
+     "party": "ind",
+     "seats": 14
+    }
+   ],
+   "note": "Indira Gandhi's Congress (R) won a two-thirds majority in this election, held a year ahead of schedule.",
+   "sources": [
+    {
+     "t": "Wikipedia: 1971 Indian general election",
+     "u": "https://en.wikipedia.org/wiki/1971_Indian_general_election"
+    },
+    {
+     "t": "Election Commission of India, statistical reports on general elections",
+     "u": "https://www.eci.gov.in/"
+    },
+    {
+     "t": "Inter-Parliamentary Union, India: 1971 parliamentary elections",
+     "u": "http://www.ipu.org/parline-e/reports/arc/INDIA_1971_E.PDF"
+    }
+   ]
+  }
+ ],
+ "newParties": {
+  "panthic": "Panthic Party (Akali)",
+  "scf": "Scheduled Castes Federation",
+  "hms": "Akhil Bharatiya Hindu Mahasabha",
+  "socialist": "Socialist Party (1948)",
+  "kmpp": "Kisan Mazdoor Praja Party",
+  "pdf": "People's Democratic Front (Hyderabad)",
+  "aigp": "All India Ganatantra Parishad",
+  "jkp": "Jharkhand Party"
+ },
+ "unverified": [
+  "Most dates for changes in the first Nehru ministry come from Wikipedia portfolio lists, because the Cabinet Secretariat notices for 1950–52 have no readable text. These include: C. H. Bhabha leaving and K. C. Neogy taking Commerce on 6 April 1948; Neogy resigning on 19 April 1950; Sri Prakasa holding Commerce from 29 May to 26 December 1950 and then Natural Resources and Scientific Research until May 1952; John Matthai holding Finance from 22 September 1948 to 1 June 1950; Rajendra Prasad leaving on 14 January 1948; C. Rajagopalachari leaving Home Affairs on 5 November 1951 (Wikidata gives 25 October); Kailash Nath Katju taking Home Affairs and Law on 5 November 1951.",
+  "B. R. Ambedkar's exit: the effective date is given as 6 or 11 October 1951 (recorded as '1951-10').",
+  "C. Rajagopalachari served as Minister without Portfolio for some months in 1950 before taking Home Affairs. The start date could not be established, so this entry is not listed.",
+  "N. Gopalaswami Ayyangar may also have held the States portfolio after Patel's death in December 1950. Not confirmed, so not listed.",
+  "Gulzarilal Nanda was Minister of Planning from September 1951. Not confirmed that he had Cabinet rank before May 1952, so he is not listed in nehru-1.",
+  "Left out because Cabinet rank is not confirmed: Khandubhai Desai (Labour, 1954–57); P. Subbarayan (Transport and Communications, 1959–62); A. K. Sen (Law, 1957–62, described as a Minister of State at least until May 1958); Humayun Kabir (Scientific Research and Cultural Affairs, 1958–62); Mehr Chand Khanna, Raj Bahadur, S. K. Dey, Sushila Nayar and Nityanand Kanungo (independent-charge ministers listed outside the Cabinet, 1962–67); K. K. Shah (Information and Broadcasting, 1967–69); Satya Narayan Sinha (without portfolio, March–November 1967); B. R. Bhagat (Foreign Trade and Supply, February–November 1969).",
+  "Listed as Cabinet ministers, although their Cabinet rank at the start of these terms is not directly confirmed (it is supported by Cabinet Secretariat lists from later dates and by secondary sources): Ajit Prasad Jain (Food and Agriculture from 25 November 1954), Charu Chandra Biswas (Law, 1952–57), K. C. Reddy (Production, 1952–57), Hafiz Mohammad Ibrahim (from 1958), Satya Narayan Sinha (from April 1962), Dinesh Singh (Commerce from March 1967), T. A. Pai (Railways from July 1972), K. Brahmananda Reddy and K. D. Malaviya (from January 1974).",
+  "Hafiz Mohammad Ibrahim's departure from Irrigation and Power on 26 June 1963 (per Wikipedia) is not confirmed. He does not appear in the Cabinet list of 27 May 1964.",
+  "Not confirmed in primary sources: V. K. Krishna Menon's resignation date (7 November 1962) and the day in February 1956 when he joined the Cabinet.",
+  "Indira Gandhi's charge of Information and Broadcasting in the Shastri ministry began on 9 June or 2 July 1964, depending on the source.",
+  "Sources differ by a day or more on these dates: Swaran Singh leaving Defence (30 November or 1 December 1975); the November 1966 changes for Y. B. Chavan, M. C. Chagla and F. A. Ahmed (13 or 14 November); Shastri becoming Home Minister (4 April 1961, though one list gives 8 March 1961); K. C. Reddy moving to Commerce and Industry (5 April 1961); V. V. Giri's resignation (7 September 1954); Karan Singh, Triguna Sen and M. Chenna Reddy joining (13 or 16 March 1967); P. C. Sethi joining (21 December 1975).",
+  "Election turnout and seat figures are taken from Wikipedia's summaries of the Election Commission statistical reports; the ECI reports themselves were not opened. For 1957, SCF and the Jharkhand Party tie on 6 seats each for sixth place.",
+  "Party labels for the non-Congress members of the first Nehru ministry follow common secondary descriptions: Chetty, Matthai, Bhabha and Deshmukh as independents, and Baldev Singh as Panthic Party."
+ ]
+}

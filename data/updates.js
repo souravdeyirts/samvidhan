@@ -17,8 +17,15 @@ window.COI_UPDATES = (function () {
     text: "The pending Constitution (132nd Amendment) Bill, passed by both Houses of Parliament in December 2026, would start women's reservation after the first delimitation following its commencement, redrawn on the 2011 Census, instead of waiting for delimitation after the new census (whose population count is due in February–March 2027). It still needs ratification by half the States and the President's assent.",
     sources: ["https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"]
   };
+  // Kerala renamed Keralam (First Schedule)
+  const keralam = {
+    date: "25 August 2026",
+    text: "The Kerala (Alteration of Name) Act, 2026, made under Article 3, changed the State's name in this Schedule from \"Kerala\" to \"Keralam\" with effect from 25 August 2026. The text shown here still reads \"Kerala\".",
+    sources: ["https://www.onmanorama.com/news/kerala/2026/08/26/its-official-kerala-is-now-keralam-as-centre-notifies-name-change.html", "https://www.thenewsminute.com/kerala/kerala-is-now-officially-keralam-as-union-govt-notifies-name-change"]
+  };
   return {
     "81": [dl], "82": [dl], "170": [dl], "330": [dl], "332": [dl],
+    "Sch-First": [keralam],
     "239AA": [wr], "330A": [wr, wrDl], "332A": [wr, wrDl], "334A": [wr, wrDl]
   };
 })();

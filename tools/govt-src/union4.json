@@ -1,0 +1,2273 @@
+{
+ "governorsGeneral": [
+  {
+   "name": "Louis Mountbatten, 1st Earl Mountbatten of Burma",
+   "wd": "Q157068",
+   "from": "1947-08-15",
+   "to": "1948-06-21",
+   "acting": false
+  },
+  {
+   "name": "C. Rajagopalachari",
+   "wd": "Q378404",
+   "from": "1948-06-21",
+   "to": "1950-01-26",
+   "acting": false
+  }
+ ],
+ "presidents": [
+  {
+   "name": "Rajendra Prasad",
+   "wd": "Q197736",
+   "from": "1950-01-26",
+   "to": "1962-05-13",
+   "acting": false,
+   "note": "Elected by the Constituent Assembly on 24 January 1950; re-elected 1952 and 1957."
+  },
+  {
+   "name": "Sarvepalli Radhakrishnan",
+   "wd": "Q156349",
+   "from": "1962-05-13",
+   "to": "1967-05-13",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "Zakir Husain",
+   "wd": "Q144732",
+   "from": "1967-05-13",
+   "to": "1969-05-03",
+   "acting": false,
+   "note": "Died in office."
+  },
+  {
+   "name": "V. V. Giri",
+   "wd": "Q312557",
+   "from": "1969-05-03",
+   "to": "1969-07-20",
+   "acting": true,
+   "note": "Acting President as Vice President; resigned to contest the presidential election."
+  },
+  {
+   "name": "Mohammad Hidayatullah",
+   "wd": "Q557749",
+   "from": "1969-07-20",
+   "to": "1969-08-24",
+   "acting": true,
+   "note": "Acting President as Chief Justice of India, both offices of President and Vice President being vacant."
+  },
+  {
+   "name": "V. V. Giri",
+   "wd": "Q312557",
+   "from": "1969-08-24",
+   "to": "1974-08-24",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "Fakhruddin Ali Ahmed",
+   "wd": "Q317778",
+   "from": "1974-08-24",
+   "to": "1977-02-11",
+   "acting": false,
+   "note": "Died in office."
+  },
+  {
+   "name": "B. D. Jatti",
+   "wd": "Q555247",
+   "from": "1977-02-11",
+   "to": "1977-07-25",
+   "acting": true,
+   "note": "Acting President as Vice President."
+  },
+  {
+   "name": "Neelam Sanjiva Reddy",
+   "wd": "Q336913",
+   "from": "1977-07-25",
+   "to": "1982-07-25",
+   "acting": false,
+   "note": "Elected unopposed."
+  },
+  {
+   "name": "Zail Singh",
+   "wd": "Q334851",
+   "from": "1982-07-25",
+   "to": "1987-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "R. Venkataraman",
+   "wd": "Q297950",
+   "from": "1987-07-25",
+   "to": "1992-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "Shankar Dayal Sharma",
+   "wd": "Q332157",
+   "from": "1992-07-25",
+   "to": "1997-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "K. R. Narayanan",
+   "wd": "Q235454",
+   "from": "1997-07-25",
+   "to": "2002-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "A. P. J. Abdul Kalam",
+   "wd": "Q9513",
+   "from": "2002-07-25",
+   "to": "2007-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "Pratibha Patil",
+   "wd": "Q47854",
+   "from": "2007-07-25",
+   "to": "2012-07-25",
+   "acting": false,
+   "note": "First woman President."
+  },
+  {
+   "name": "Pranab Mukherjee",
+   "wd": "Q57446",
+   "from": "2012-07-25",
+   "to": "2017-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "Ram Nath Kovind",
+   "wd": "Q16845347",
+   "from": "2017-07-25",
+   "to": "2022-07-25",
+   "acting": false,
+   "note": ""
+  },
+  {
+   "name": "Droupadi Murmu",
+   "wd": "Q19901232",
+   "from": "2022-07-25",
+   "to": null,
+   "acting": false,
+   "note": ""
+  }
+ ],
+ "vicePresidents": [
+  {
+   "name": "Sarvepalli Radhakrishnan",
+   "wd": "Q156349",
+   "from": "1952-05-13",
+   "to": "1962-05-12",
+   "acting": false
+  },
+  {
+   "name": "Zakir Husain",
+   "wd": "Q144732",
+   "from": "1962-05-13",
+   "to": "1967-05-12",
+   "acting": false
+  },
+  {
+   "name": "V. V. Giri",
+   "wd": "Q312557",
+   "from": "1967-05-13",
+   "to": "1969-07-20",
+   "acting": false,
+   "note": "Acting President from 3 May 1969 until his resignation on 20 July 1969."
+  },
+  {
+   "name": "Gopal Swarup Pathak",
+   "wd": "Q1537793",
+   "from": "1969-08-31",
+   "to": "1974-08-30",
+   "acting": false
+  },
+  {
+   "name": "B. D. Jatti",
+   "wd": "Q555247",
+   "from": "1974-08-31",
+   "to": "1979-08-30",
+   "acting": false,
+   "note": "Acting President 11 February to 25 July 1977."
+  },
+  {
+   "name": "Mohammad Hidayatullah",
+   "wd": "Q557749",
+   "from": "1979-08-31",
+   "to": "1984-08-30",
+   "acting": false
+  },
+  {
+   "name": "R. Venkataraman",
+   "wd": "Q297950",
+   "from": "1984-08-31",
+   "to": "1987-07-24",
+   "acting": false,
+   "note": "Resigned on election as President."
+  },
+  {
+   "name": "Shankar Dayal Sharma",
+   "wd": "Q332157",
+   "from": "1987-09-03",
+   "to": "1992-07-24",
+   "acting": false,
+   "note": "Resigned on election as President."
+  },
+  {
+   "name": "K. R. Narayanan",
+   "wd": "Q235454",
+   "from": "1992-08-21",
+   "to": "1997-07-24",
+   "acting": false,
+   "note": "Resigned on election as President."
+  },
+  {
+   "name": "Krishan Kant",
+   "wd": "Q983744",
+   "from": "1997-08-21",
+   "to": "2002-07-27",
+   "acting": false,
+   "note": "Died in office."
+  },
+  {
+   "name": "Bhairon Singh Shekhawat",
+   "wd": "Q469919",
+   "from": "2002-08-19",
+   "to": "2007-07-21",
+   "acting": false,
+   "note": "Resigned."
+  },
+  {
+   "name": "Mohammad Hamid Ansari",
+   "wd": "Q370773",
+   "from": "2007-08-11",
+   "to": "2017-08-10",
+   "acting": false
+  },
+  {
+   "name": "M. Venkaiah Naidu",
+   "wd": "Q3764667",
+   "from": "2017-08-11",
+   "to": "2022-08-10",
+   "acting": false
+  },
+  {
+   "name": "Jagdeep Dhankhar",
+   "wd": "Q50410280",
+   "from": "2022-08-11",
+   "to": "2025-07-21",
+   "acting": false,
+   "note": "Resigned."
+  },
+  {
+   "name": "C. P. Radhakrishnan",
+   "wd": "Q15472832",
+   "from": "2025-09-12",
+   "to": null,
+   "acting": false
+  }
+ ],
+ "deputyPMs": [
+  {
+   "name": "Vallabhbhai Patel",
+   "wd": "Q9455",
+   "from": "1947-08-15",
+   "to": "1950-12-15",
+   "pm": "Jawaharlal Nehru"
+  },
+  {
+   "name": "Morarji Desai",
+   "wd": "Q218661",
+   "from": "1967-03-13",
+   "to": "1969-07-16",
+   "pm": "Indira Gandhi"
+  },
+  {
+   "name": "Charan Singh",
+   "wd": "Q319824",
+   "from": "1979-01-24",
+   "to": "1979-07-16",
+   "pm": "Morarji Desai"
+  },
+  {
+   "name": "Jagjivan Ram",
+   "wd": "Q1471625",
+   "from": "1979-01-24",
+   "to": "1979-07-28",
+   "pm": "Morarji Desai"
+  },
+  {
+   "name": "Yashwantrao Chavan",
+   "wd": "Q1764541",
+   "from": "1979-07-28",
+   "to": "1980-01-14",
+   "pm": "Charan Singh"
+  },
+  {
+   "name": "Devi Lal",
+   "wd": "Q1764533",
+   "from": "1989-12-02",
+   "to": "1990-08-01",
+   "pm": "V. P. Singh"
+  },
+  {
+   "name": "Devi Lal",
+   "wd": "Q1764533",
+   "from": "1990-11-10",
+   "to": "1991-06-21",
+   "pm": "Chandra Shekhar"
+  },
+  {
+   "name": "L. K. Advani",
+   "wd": "Q468324",
+   "from": "2002-06-29",
+   "to": "2004-05-22",
+   "pm": "Atal Bihari Vajpayee"
+  }
+ ],
+ "lokSabhas": [
+  {
+   "n": 1,
+   "from": "1952-05-13",
+   "to": "1957-04-04",
+   "constituted": "1952-04-17",
+   "speakers": [
+    {
+     "name": "G. V. Mavalankar",
+     "wd": "Q3633176",
+     "from": "1952-05-15",
+     "to": "1956-02-27"
+    },
+    {
+     "name": "M. A. Ayyangar",
+     "wd": "Q3595135",
+     "from": "1956-03-08",
+     "to": "1957-05-10"
+    }
+   ],
+   "note": "Before the 1st Lok Sabha, G. V. Mavalankar was Speaker of the Constituent Assembly (Legislative) from 17 November 1947 and of the Provisional Parliament from 26 January 1950 to 17 April 1952. Mavalankar died in office; Deputy Speaker M. A. Ayyangar acted until his own election."
+  },
+  {
+   "n": 2,
+   "from": "1957-05-10",
+   "to": "1962-03-31",
+   "constituted": "1957-04-05",
+   "speakers": [
+    {
+     "name": "M. A. Ayyangar",
+     "wd": "Q3595135",
+     "from": "1957-05-11",
+     "to": "1962-04-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "from": "1962-04-16",
+   "to": "1967-03-03",
+   "constituted": "1962-04-02",
+   "speakers": [
+    {
+     "name": "Hukam Singh",
+     "wd": "Q5935381",
+     "from": "1962-04-17",
+     "to": "1967-03-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "from": "1967-03-16",
+   "to": "1970-12-27",
+   "constituted": "1967-03-04",
+   "speakers": [
+    {
+     "name": "Neelam Sanjiva Reddy",
+     "wd": "Q336913",
+     "from": "1967-03-17",
+     "to": "1969-07-19"
+    },
+    {
+     "name": "Gurdial Singh Dhillon",
+     "wd": "Q5619936",
+     "from": "1969-08-08",
+     "to": "1971-03-19"
+    }
+   ],
+   "note": "Dissolved about a year early."
+  },
+  {
+   "n": 5,
+   "from": "1971-03-19",
+   "to": "1977-01-18",
+   "constituted": "1971-03-15",
+   "speakers": [
+    {
+     "name": "Gurdial Singh Dhillon",
+     "wd": "Q5619936",
+     "from": "1971-03-22",
+     "to": "1975-12-01"
+    },
+    {
+     "name": "Bali Ram Bhagat",
+     "wd": "Q2604943",
+     "from": "1976-01-15",
+     "to": "1977-03-25"
+    }
+   ],
+   "note": "Term extended by a year under the Emergency (House of the People (Extension of Duration) Act, 1976)."
+  },
+  {
+   "n": 6,
+   "from": "1977-03-25",
+   "to": "1979-08-22",
+   "constituted": "1977-03-23",
+   "speakers": [
+    {
+     "name": "Neelam Sanjiva Reddy",
+     "wd": "Q336913",
+     "from": "1977-03-26",
+     "to": "1977-07-13"
+    },
+    {
+     "name": "K. S. Hegde",
+     "wd": "Q5796923",
+     "from": "1977-07-21",
+     "to": "1980-01-21"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "from": "1980-01-21",
+   "to": "1984-12-31",
+   "constituted": "1980-01-10",
+   "speakers": [
+    {
+     "name": "Balram Jakhar",
+     "wd": "Q3497331",
+     "from": "1980-01-22",
+     "to": "1985-01-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "from": "1985-01-15",
+   "to": "1989-11-27",
+   "constituted": "1984-12-31",
+   "speakers": [
+    {
+     "name": "Balram Jakhar",
+     "wd": "Q3497331",
+     "from": "1985-01-16",
+     "to": "1989-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "from": "1989-12-18",
+   "to": "1991-03-13",
+   "constituted": "1989-12-02",
+   "speakers": [
+    {
+     "name": "Rabi Ray",
+     "wd": "Q6064863",
+     "from": "1989-12-19",
+     "to": "1991-07-09"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "from": "1991-07-09",
+   "to": "1996-05-10",
+   "constituted": "1991-06-20",
+   "speakers": [
+    {
+     "name": "Shivraj Patil",
+     "wd": "Q1897174",
+     "from": "1991-07-10",
+     "to": "1996-05-22"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "from": "1996-05-22",
+   "to": "1997-12-04",
+   "constituted": "1996-05-15",
+   "speakers": [
+    {
+     "name": "P. A. Sangma",
+     "wd": "Q2741772",
+     "from": "1996-05-23",
+     "to": "1998-03-23"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "from": "1998-03-23",
+   "to": "1999-04-26",
+   "constituted": "1998-03-10",
+   "speakers": [
+    {
+     "name": "G. M. C. Balayogi",
+     "wd": "Q376255",
+     "from": "1998-03-24",
+     "to": "1999-10-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "from": "1999-10-20",
+   "to": "2004-02-06",
+   "constituted": "1999-10-10",
+   "speakers": [
+    {
+     "name": "G. M. C. Balayogi",
+     "wd": "Q376255",
+     "from": "1999-10-22",
+     "to": "2002-03-03"
+    },
+    {
+     "name": "Manohar Joshi",
+     "wd": "Q3629885",
+     "from": "2002-05-10",
+     "to": "2004-06-02"
+    }
+   ],
+   "note": "Balayogi died in office on 3 March 2002; Deputy Speaker P. M. Sayeed presided until Manohar Joshi's election."
+  },
+  {
+   "n": 14,
+   "from": "2004-06-02",
+   "to": "2009-05-18",
+   "constituted": "2004-05-17",
+   "speakers": [
+    {
+     "name": "Somnath Chatterjee",
+     "wd": "Q3344892",
+     "from": "2004-06-04",
+     "to": "2009-06-01"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "from": "2009-06-01",
+   "to": "2014-05-18",
+   "constituted": "2009-05-18",
+   "speakers": [
+    {
+     "name": "Meira Kumar",
+     "wd": "Q467201",
+     "from": "2009-06-04",
+     "to": "2014-06-04"
+    }
+   ],
+   "note": "First woman Speaker."
+  },
+  {
+   "n": 16,
+   "from": "2014-06-04",
+   "to": "2019-05-25",
+   "constituted": "2014-05-18",
+   "speakers": [
+    {
+     "name": "Sumitra Mahajan",
+     "wd": "Q7637158",
+     "from": "2014-06-06",
+     "to": "2019-06-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "from": "2019-06-17",
+   "to": "2024-06-05",
+   "constituted": "2019-05-25",
+   "speakers": [
+    {
+     "name": "Om Birla",
+     "wd": "Q7089335",
+     "from": "2019-06-19",
+     "to": "2024-06-24"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "from": "2024-06-24",
+   "to": null,
+   "constituted": "2024-06-06",
+   "speakers": [
+    {
+     "name": "Om Birla",
+     "wd": "Q7089335",
+     "from": "2024-06-26",
+     "to": null
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "presidentsRule": [
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1951-06-20",
+   "to": "1952-04-17",
+   "kind": "art356",
+   "reason": "Government resigned over differences within the ruling party"
+  },
+  {
+   "state": "punjab",
+   "unit": "PEPSU",
+   "from": "1953-03-05",
+   "to": "1954-03-07",
+   "kind": "art356",
+   "reason": "Government dismissed amid political instability; Assembly dissolved"
+  },
+  {
+   "state": "andhra-pradesh",
+   "unit": "Andhra State",
+   "from": "1954-11-15",
+   "to": "1955-03-28",
+   "kind": "art356",
+   "reason": "Government defeated in the Assembly; Assembly dissolved for fresh elections"
+  },
+  {
+   "state": "kerala",
+   "unit": "Travancore-Cochin",
+   "from": "1956-03-23",
+   "to": "1957-04-05",
+   "kind": "art356",
+   "reason": "Government lost majority after a split in the ruling party (continued in the new State of Kerala from 1 November 1956)"
+  },
+  {
+   "state": "kerala",
+   "unit": null,
+   "from": "1959-07-31",
+   "to": "1960-02-22",
+   "kind": "art356",
+   "reason": "Government dismissed amid a State-wide agitation against it"
+  },
+  {
+   "state": "odisha",
+   "unit": "Orissa",
+   "from": "1961-02-25",
+   "to": "1961-06-23",
+   "kind": "art356",
+   "reason": "Coalition government resigned after differences within the ruling party"
+  },
+  {
+   "state": "kerala",
+   "unit": null,
+   "from": "1964-09-10",
+   "to": "1967-03-06",
+   "kind": "art356",
+   "reason": "Government lost majority; 1965 elections inconclusive"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1966-07-05",
+   "to": "1966-11-01",
+   "kind": "art356",
+   "reason": "Imposed ahead of the reorganisation of Punjab into Punjab and Haryana"
+  },
+  {
+   "state": "goa",
+   "unit": "Goa, Daman and Diu",
+   "from": "1966-12-03",
+   "to": "1967-04-05",
+   "kind": "art356",
+   "reason": "Assembly dissolved ahead of the opinion poll on merger with Maharashtra",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1967-01-12",
+   "to": "1967-03-19",
+   "kind": "art356",
+   "reason": "Central rule pending the first Assembly elections after the Territorial Council stage",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "rajasthan",
+   "unit": null,
+   "from": "1967-03-13",
+   "to": "1967-04-26",
+   "kind": "art356",
+   "reason": "Assembly elections inconclusive; no party able to form a government"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1967-10-25",
+   "to": "1968-02-19",
+   "kind": "art356",
+   "reason": "Government fell after the Speaker resigned, leaving no clear majority",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "haryana",
+   "unit": null,
+   "from": "1967-11-21",
+   "to": "1968-05-21",
+   "kind": "art356",
+   "reason": "Government dismissed amid repeated defections; Assembly dissolved"
+  },
+  {
+   "state": "west-bengal",
+   "unit": null,
+   "from": "1968-02-20",
+   "to": "1969-02-25",
+   "kind": "art356",
+   "reason": "Two successive coalition governments fell; Assembly dissolved"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1968-02-25",
+   "to": "1969-02-26",
+   "kind": "art356",
+   "reason": "Government lost majority after defections and withdrawal of support"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1968-06-29",
+   "to": "1969-02-26",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1968-08-23",
+   "to": "1969-02-17",
+   "kind": "art356",
+   "reason": "Coalition broke up; Assembly dissolved"
+  },
+  {
+   "state": "puducherry",
+   "unit": "Pondicherry",
+   "from": "1968-09-18",
+   "to": "1969-03-17",
+   "kind": "art356",
+   "reason": "Government fell; Assembly dissolved",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1969-07-04",
+   "to": "1970-02-16",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1969-10-16",
+   "to": "1972-03-20",
+   "kind": "art356",
+   "reason": "Breakdown of law and order amid insurgency and statehood demands",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "west-bengal",
+   "unit": null,
+   "from": "1970-03-19",
+   "to": "1971-04-02",
+   "kind": "art356",
+   "reason": "Coalition government resigned after a split"
+  },
+  {
+   "state": "kerala",
+   "unit": null,
+   "from": "1970-08-04",
+   "to": "1970-10-03",
+   "kind": "art356",
+   "reason": "Assembly dissolved on the Chief Minister's advice ahead of fresh elections"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1970-10-01",
+   "to": "1970-10-18",
+   "kind": "art356",
+   "reason": "Coalition government fell after the Congress split"
+  },
+  {
+   "state": "odisha",
+   "unit": "Orissa",
+   "from": "1971-01-11",
+   "to": "1971-04-03",
+   "kind": "art356",
+   "reason": "Coalition broke up; Assembly dissolved"
+  },
+  {
+   "state": "karnataka",
+   "unit": "Mysore",
+   "from": "1971-03-27",
+   "to": "1972-03-20",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "gujarat",
+   "unit": null,
+   "from": "1971-05-13",
+   "to": "1972-03-17",
+   "kind": "art356",
+   "reason": "Government lost majority after the Congress split"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1971-06-15",
+   "to": "1972-03-17",
+   "kind": "art356",
+   "reason": "Assembly dissolved on the Chief Minister's advice for fresh elections"
+  },
+  {
+   "state": "west-bengal",
+   "unit": null,
+   "from": "1971-06-28",
+   "to": "1972-03-19",
+   "kind": "art356",
+   "reason": "Coalition government fell; Assembly dissolved"
+  },
+  {
+   "state": "tripura",
+   "unit": null,
+   "from": "1971-11-01",
+   "to": "1972-03-20",
+   "kind": "art356",
+   "reason": "Imposed amid political instability shortly before statehood",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1972-01-09",
+   "to": "1972-03-19",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "andhra-pradesh",
+   "unit": null,
+   "from": "1973-01-18",
+   "to": "1973-12-10",
+   "kind": "art356",
+   "reason": "Chief Minister resigned amid the Jai Andhra agitation and breakdown of law and order"
+  },
+  {
+   "state": "odisha",
+   "unit": "Orissa",
+   "from": "1973-03-03",
+   "to": "1974-03-06",
+   "kind": "art356",
+   "reason": "Assembly dissolved on the Chief Minister's advice as the government faced defeat"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1973-03-28",
+   "to": "1974-03-04",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1973-06-13",
+   "to": "1973-11-08",
+   "kind": "art356",
+   "reason": "Chief Minister resigned after the Provincial Armed Constabulary revolt"
+  },
+  {
+   "state": "puducherry",
+   "unit": "Pondicherry",
+   "from": "1974-01-03",
+   "to": "1974-03-06",
+   "kind": "art356",
+   "reason": "Government lost majority after defections; Assembly dissolved",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "gujarat",
+   "unit": null,
+   "from": "1974-02-09",
+   "to": "1975-06-18",
+   "kind": "art356",
+   "reason": "Government resigned during the Navnirman agitation; Assembly dissolved"
+  },
+  {
+   "state": "puducherry",
+   "unit": "Pondicherry",
+   "from": "1974-03-28",
+   "to": "1977-07-02",
+   "kind": "art356",
+   "reason": "Coalition government lost a confidence vote; Assembly dissolved",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "nagaland",
+   "unit": null,
+   "from": "1975-03-22",
+   "to": "1977-11-25",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1975-11-30",
+   "to": "1976-01-21",
+   "kind": "art356",
+   "reason": "Chief Minister resigned amid divisions within the ruling party"
+  },
+  {
+   "state": "tamil-nadu",
+   "unit": null,
+   "from": "1976-01-31",
+   "to": "1977-06-30",
+   "kind": "art356",
+   "reason": "Government dismissed by the Union government during the Emergency"
+  },
+  {
+   "state": "gujarat",
+   "unit": null,
+   "from": "1976-03-12",
+   "to": "1976-12-24",
+   "kind": "art356",
+   "reason": "Government fell after defeat on the budget"
+  },
+  {
+   "state": "odisha",
+   "unit": "Orissa",
+   "from": "1976-12-16",
+   "to": "1976-12-29",
+   "kind": "art356",
+   "reason": "Chief Minister resigned; Assembly kept in suspended animation until a new government was formed"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "1977-03-26",
+   "to": "1977-07-09",
+   "kind": "jk-governor",
+   "reason": "Government lost majority after a supporting party withdrew support",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-24",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "haryana",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-21",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "himachal-pradesh",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-22",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "madhya-pradesh",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-23",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "odisha",
+   "unit": "Orissa",
+   "from": "1977-04-30",
+   "to": "1977-06-26",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-20",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "rajasthan",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-22",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-23",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "west-bengal",
+   "unit": null,
+   "from": "1977-04-30",
+   "to": "1977-06-21",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1977 Lok Sabha election"
+  },
+  {
+   "state": "mizoram",
+   "unit": null,
+   "from": "1977-05-11",
+   "to": "1978-06-02",
+   "kind": "art356",
+   "reason": "Government resigned; Assembly dissolved",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1977-05-16",
+   "to": "1977-06-26",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "tripura",
+   "unit": null,
+   "from": "1977-11-05",
+   "to": "1978-01-05",
+   "kind": "art356",
+   "reason": "Short-lived government fell; Assembly dissolved"
+  },
+  {
+   "state": "karnataka",
+   "unit": null,
+   "from": "1977-12-31",
+   "to": "1978-02-28",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the Union government"
+  },
+  {
+   "state": "mizoram",
+   "unit": null,
+   "from": "1978-11-11",
+   "to": "1979-05-08",
+   "kind": "art356",
+   "reason": "Government lost majority after defections",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "puducherry",
+   "unit": "Pondicherry",
+   "from": "1978-11-12",
+   "to": "1980-01-16",
+   "kind": "art356",
+   "reason": "Government fell amid political instability",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "goa",
+   "unit": "Goa, Daman and Diu",
+   "from": "1979-04-27",
+   "to": "1980-01-16",
+   "kind": "art356",
+   "reason": "Government lost majority after a split in the ruling party",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "sikkim",
+   "unit": null,
+   "from": "1979-08-18",
+   "to": "1979-10-17",
+   "kind": "art356",
+   "reason": "Government fell after resignations of ministers; Assembly dissolved ahead of elections"
+  },
+  {
+   "state": "arunachal-pradesh",
+   "unit": null,
+   "from": "1979-11-03",
+   "to": "1980-01-18",
+   "kind": "art356",
+   "reason": "Government lost majority after defections",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1979-11-14",
+   "to": "1980-01-13",
+   "kind": "art356",
+   "reason": "Government dismissed amid dissension in the ruling party; Assembly dissolved"
+  },
+  {
+   "state": "kerala",
+   "unit": null,
+   "from": "1979-12-05",
+   "to": "1980-01-25",
+   "kind": "art356",
+   "reason": "Government lost majority"
+  },
+  {
+   "state": "assam",
+   "unit": null,
+   "from": "1979-12-12",
+   "to": "1980-12-06",
+   "kind": "art356",
+   "reason": "Government fell amid the Assam agitation; no alternative government formed"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-08",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "gujarat",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-07",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "madhya-pradesh",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-09",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "maharashtra",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-09",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "odisha",
+   "unit": "Orissa",
+   "from": "1980-02-17",
+   "to": "1980-06-09",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-07",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "rajasthan",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-06",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "tamil-nadu",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-09",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1980-02-17",
+   "to": "1980-06-09",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the new Union government after the 1980 Lok Sabha election"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1981-02-28",
+   "to": "1981-06-19",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "assam",
+   "unit": null,
+   "from": "1981-06-30",
+   "to": "1982-01-13",
+   "kind": "art356",
+   "reason": "Government resigned amid the Assam agitation"
+  },
+  {
+   "state": "kerala",
+   "unit": null,
+   "from": "1981-10-21",
+   "to": "1981-12-28",
+   "kind": "art356",
+   "reason": "Government lost majority after coalition partners withdrew support"
+  },
+  {
+   "state": "kerala",
+   "unit": null,
+   "from": "1982-03-17",
+   "to": "1982-05-24",
+   "kind": "art356",
+   "reason": "Government lost majority after a defection; Assembly dissolved"
+  },
+  {
+   "state": "assam",
+   "unit": null,
+   "from": "1982-03-19",
+   "to": "1983-02-27",
+   "kind": "art356",
+   "reason": "Government lost majority amid continuing agitation"
+  },
+  {
+   "state": "puducherry",
+   "unit": "Pondicherry",
+   "from": "1983-06-24",
+   "to": "1985-03-16",
+   "kind": "art356",
+   "reason": "Government dismissed after a coalition partner withdrew support",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1983-10-06",
+   "to": "1985-09-29",
+   "kind": "art356",
+   "reason": "Government dismissed citing breakdown of law and order amid militancy"
+  },
+  {
+   "state": "sikkim",
+   "unit": null,
+   "from": "1984-05-25",
+   "to": "1985-03-08",
+   "kind": "art356",
+   "reason": "Newly formed government dismissed as lacking majority; Assembly dissolved"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "1986-03-07",
+   "to": "1986-09-06",
+   "kind": "jk-governor",
+   "reason": "Government lost majority after a supporting party withdrew support",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "1986-09-07",
+   "to": "1986-11-07",
+   "kind": "art356",
+   "reason": "Continuation of central rule after six months of Governor's rule"
+  },
+  {
+   "state": "punjab",
+   "unit": null,
+   "from": "1987-05-11",
+   "to": "1992-02-25",
+   "kind": "art356",
+   "reason": "Government dismissed citing breakdown of law and order amid militancy"
+  },
+  {
+   "state": "tamil-nadu",
+   "unit": null,
+   "from": "1988-01-30",
+   "to": "1989-01-27",
+   "kind": "art356",
+   "reason": "Government dismissed after a disputed confidence vote following the Chief Minister's death"
+  },
+  {
+   "state": "nagaland",
+   "unit": null,
+   "from": "1988-08-07",
+   "to": "1989-01-25",
+   "kind": "art356",
+   "reason": "Government lost majority after defections; Assembly dissolved"
+  },
+  {
+   "state": "mizoram",
+   "unit": null,
+   "from": "1988-09-07",
+   "to": "1989-01-24",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "karnataka",
+   "unit": null,
+   "from": "1989-04-21",
+   "to": "1989-11-30",
+   "kind": "art356",
+   "reason": "Government dismissed after defections without a floor test; later held improper in S. R. Bommai v. Union of India"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "1990-01-19",
+   "to": "1990-07-18",
+   "kind": "jk-governor",
+   "reason": "Chief Minister resigned amid rising militancy and breakdown of law and order; Assembly dissolved",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "1990-07-19",
+   "to": "1996-10-09",
+   "kind": "art356",
+   "reason": "Continuation of central rule after six months of Governor's rule, amid militancy"
+  },
+  {
+   "state": "karnataka",
+   "unit": null,
+   "from": "1990-10-10",
+   "to": "1990-10-17",
+   "kind": "art356",
+   "reason": "Government dismissed amid a leadership change in the ruling party; Assembly kept in suspended animation"
+  },
+  {
+   "state": "assam",
+   "unit": null,
+   "from": "1990-11-28",
+   "to": "1991-06-30",
+   "kind": "art356",
+   "reason": "Government dismissed citing the internal security situation (ULFA insurgency)"
+  },
+  {
+   "state": "goa",
+   "unit": null,
+   "from": "1990-12-14",
+   "to": "1991-01-25",
+   "kind": "art356",
+   "reason": "Chief Minister resigned after disqualification by the High Court; no alternative government found viable"
+  },
+  {
+   "state": "puducherry",
+   "unit": "Pondicherry",
+   "from": "1991-01-12",
+   "to": "1991-07-04",
+   "kind": "art356",
+   "reason": "Government dismissed and Assembly dissolved by the Union government",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "tamil-nadu",
+   "unit": null,
+   "from": "1991-01-30",
+   "to": "1991-06-24",
+   "kind": "art356",
+   "reason": "Government dismissed by the Union government citing law and order and security concerns"
+  },
+  {
+   "state": "haryana",
+   "unit": null,
+   "from": "1991-04-06",
+   "to": "1991-06-23",
+   "kind": "art356",
+   "reason": "Assembly dissolved after a split in the ruling party"
+  },
+  {
+   "state": "meghalaya",
+   "unit": null,
+   "from": "1991-10-11",
+   "to": "1992-02-05",
+   "kind": "art356",
+   "reason": "Political crisis after the Speaker suspended several MLAs"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1992-01-07",
+   "to": "1992-04-08",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "nagaland",
+   "unit": null,
+   "from": "1992-04-02",
+   "to": "1993-02-22",
+   "kind": "art356",
+   "reason": "Unstable party position and deteriorating law and order"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1992-12-06",
+   "to": "1993-12-04",
+   "kind": "art356",
+   "reason": "Government dismissed after the demolition of the Babri Masjid in Ayodhya"
+  },
+  {
+   "state": "himachal-pradesh",
+   "unit": null,
+   "from": "1992-12-15",
+   "to": "1993-12-03",
+   "kind": "art356",
+   "reason": "Government dismissed after the demolition of the Babri Masjid in Ayodhya"
+  },
+  {
+   "state": "madhya-pradesh",
+   "unit": null,
+   "from": "1992-12-15",
+   "to": "1993-12-07",
+   "kind": "art356",
+   "reason": "Government dismissed after the demolition of the Babri Masjid in Ayodhya"
+  },
+  {
+   "state": "rajasthan",
+   "unit": null,
+   "from": "1992-12-15",
+   "to": "1993-12-04",
+   "kind": "art356",
+   "reason": "Government dismissed after the demolition of the Babri Masjid in Ayodhya"
+  },
+  {
+   "state": "tripura",
+   "unit": null,
+   "from": "1993-03-11",
+   "to": "1993-04-10",
+   "kind": "art356",
+   "reason": "Elections postponed over law and order; caretaker Chief Minister resigned"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "1993-12-31",
+   "to": "1994-12-13",
+   "kind": "art356",
+   "reason": "Breakdown of law and order amid ethnic clashes"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1995-03-28",
+   "to": "1995-04-04",
+   "kind": "art356",
+   "reason": "Brief spell to let Parliament pass a vote on account while Assembly election results were awaited"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "1995-10-18",
+   "to": "1997-03-21",
+   "kind": "art356",
+   "reason": "Coalition collapsed; 1996 Assembly elections inconclusive"
+  },
+  {
+   "state": "gujarat",
+   "unit": null,
+   "from": "1996-09-19",
+   "to": "1996-10-23",
+   "kind": "art356",
+   "reason": "Imposed after a disputed confidence vote; Assembly kept in suspended animation"
+  },
+  {
+   "state": "goa",
+   "unit": null,
+   "from": "1999-02-10",
+   "to": "1999-06-09",
+   "kind": "art356",
+   "reason": "Government lost majority; no alternative claimant"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "1999-02-12",
+   "to": "1999-03-08",
+   "kind": "art356",
+   "reason": "Imposed citing breakdown of law and order after caste killings; revoked before Rajya Sabha approval"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "2001-06-02",
+   "to": "2002-03-05",
+   "kind": "art356",
+   "reason": "Government lost majority after defections"
+  },
+  {
+   "state": "uttar-pradesh",
+   "unit": null,
+   "from": "2002-03-08",
+   "to": "2002-05-03",
+   "kind": "art356",
+   "reason": "Assembly elections inconclusive; no party able to form a government"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "2002-10-18",
+   "to": "2002-11-02",
+   "kind": "jk-governor",
+   "reason": "Assembly elections inconclusive; no party able to form a government",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "goa",
+   "unit": null,
+   "from": "2005-03-04",
+   "to": "2005-06-07",
+   "kind": "art356",
+   "reason": "Government dismissed after a disputed confidence vote"
+  },
+  {
+   "state": "bihar",
+   "unit": null,
+   "from": "2005-03-07",
+   "to": "2005-11-24",
+   "kind": "art356",
+   "reason": "Assembly elections inconclusive; no party able to form a government; the later dissolution of the Assembly was held unconstitutional by the Supreme Court"
+  },
+  {
+   "state": "karnataka",
+   "unit": null,
+   "from": "2007-10-09",
+   "to": "2007-11-12",
+   "kind": "art356",
+   "reason": "Government lost majority after a coalition partner withdrew support"
+  },
+  {
+   "state": "karnataka",
+   "unit": null,
+   "from": "2007-11-20",
+   "to": "2008-05-30",
+   "kind": "art356",
+   "reason": "Government lost majority after a coalition partner withdrew support; Assembly dissolved"
+  },
+  {
+   "state": "nagaland",
+   "unit": null,
+   "from": "2008-01-03",
+   "to": "2008-03-12",
+   "kind": "art356",
+   "reason": "Government dismissed after a disputed confidence vote"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "2008-07-11",
+   "to": "2009-01-05",
+   "kind": "jk-governor",
+   "reason": "Government lost majority after a coalition partner withdrew support",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "jharkhand",
+   "unit": null,
+   "from": "2009-01-19",
+   "to": "2009-12-30",
+   "kind": "art356",
+   "reason": "Chief Minister resigned after losing a by-election; no alternative government formed"
+  },
+  {
+   "state": "meghalaya",
+   "unit": null,
+   "from": "2009-03-19",
+   "to": "2009-05-13",
+   "kind": "art356",
+   "reason": "Government dismissed after a disputed confidence vote"
+  },
+  {
+   "state": "jharkhand",
+   "unit": null,
+   "from": "2010-06-01",
+   "to": "2010-09-11",
+   "kind": "art356",
+   "reason": "Government lost majority after a partner withdrew support"
+  },
+  {
+   "state": "jharkhand",
+   "unit": null,
+   "from": "2013-01-18",
+   "to": "2013-07-13",
+   "kind": "art356",
+   "reason": "Government lost majority after a partner withdrew support; Chief Minister resigned"
+  },
+  {
+   "state": "delhi",
+   "unit": null,
+   "from": "2014-02-16",
+   "to": "2015-02-14",
+   "kind": "art356",
+   "reason": "Chief Minister resigned; Assembly kept in suspended animation and later dissolved",
+   "basis": "Article 239AB"
+  },
+  {
+   "state": "andhra-pradesh",
+   "unit": null,
+   "from": "2014-03-01",
+   "to": "2014-06-08",
+   "kind": "art356",
+   "reason": "Chief Minister and ministers resigned over the State's bifurcation; no alternative government formed (in Telangana it ended when the new State's government took office on 2 June 2014)"
+  },
+  {
+   "state": "maharashtra",
+   "unit": null,
+   "from": "2014-09-28",
+   "to": "2014-10-31",
+   "kind": "art356",
+   "reason": "Ruling coalition broke up shortly before Assembly elections; Chief Minister resigned"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "2015-01-09",
+   "to": "2015-03-01",
+   "kind": "jk-governor",
+   "reason": "Assembly elections inconclusive; no party able to form a government",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "2016-01-08",
+   "to": "2016-04-04",
+   "kind": "jk-governor",
+   "reason": "Death of the Chief Minister; successor government not yet formed",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "arunachal-pradesh",
+   "unit": null,
+   "from": "2016-01-26",
+   "to": "2016-02-19",
+   "kind": "art356",
+   "reason": "Imposed after a split in the ruling party left the government's majority in doubt; later held unconstitutional by the Supreme Court"
+  },
+  {
+   "state": "uttarakhand",
+   "unit": null,
+   "from": "2016-03-27",
+   "to": "2016-04-21",
+   "kind": "art356",
+   "reason": "Imposed after a rebellion in the ruling party before a scheduled floor test; quashed by the High Court"
+  },
+  {
+   "state": "uttarakhand",
+   "unit": null,
+   "from": "2016-04-22",
+   "to": "2016-05-11",
+   "kind": "art356",
+   "reason": "Restored after the Supreme Court stayed the High Court ruling; revoked after a Supreme Court-supervised floor test"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "2018-06-20",
+   "to": "2018-12-19",
+   "kind": "jk-governor",
+   "reason": "Chief Minister resigned after a coalition partner withdrew support; Assembly later dissolved",
+   "basis": "Section 92, Constitution of Jammu and Kashmir"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": "Jammu and Kashmir (State)",
+   "from": "2018-12-20",
+   "to": "2019-10-30",
+   "kind": "art356",
+   "reason": "Continuation of central rule after six months of Governor's rule"
+  },
+  {
+   "state": "jammu-and-kashmir",
+   "unit": null,
+   "from": "2019-10-31",
+   "to": "2024-10-13",
+   "kind": "art356",
+   "reason": "New Union territory formed without a sitting Assembly; central rule continued until the 2024 elections",
+   "basis": "Section 73, Jammu and Kashmir Reorganisation Act, 2019"
+  },
+  {
+   "state": "maharashtra",
+   "unit": null,
+   "from": "2019-11-12",
+   "to": "2019-11-23",
+   "kind": "art356",
+   "reason": "Assembly elections inconclusive; no party able to form a government"
+  },
+  {
+   "state": "puducherry",
+   "unit": null,
+   "from": "2021-02-25",
+   "to": "2021-05-07",
+   "kind": "art356",
+   "reason": "Government resigned after losing majority; no alternative claimant",
+   "basis": "Government of Union Territories Act, 1963"
+  },
+  {
+   "state": "manipur",
+   "unit": null,
+   "from": "2025-02-13",
+   "to": "2026-02-04",
+   "kind": "art356",
+   "reason": "Chief Minister resigned amid ethnic violence; Assembly kept in suspended animation"
+  }
+ ],
+ "events": [
+  {
+   "date": "1947-08-15",
+   "title": "Independence",
+   "text": "India becomes an independent dominion under the Indian Independence Act, 1947; Jawaharlal Nehru is sworn in as Prime Minister and Lord Mountbatten continues as Governor-General.",
+   "tags": [
+    "independence"
+   ]
+  },
+  {
+   "date": "1947-10-26",
+   "title": "Jammu and Kashmir accedes to India",
+   "text": "Maharaja Hari Singh signs the Instrument of Accession amid an armed incursion from Pakistan; fighting continues until a ceasefire on 1 January 1949.",
+   "tags": [
+    "jammu-kashmir",
+    "war",
+    "integration"
+   ]
+  },
+  {
+   "date": "1948-01-30",
+   "title": "Assassination of Mahatma Gandhi",
+   "text": "Mohandas Karamchand Gandhi is shot dead in New Delhi.",
+   "tags": [
+    "assassination"
+   ]
+  },
+  {
+   "date": "1948-09-17",
+   "title": "Hyderabad integrated",
+   "text": "Hyderabad State surrenders after Indian military action (Operation Polo) and is integrated into India.",
+   "tags": [
+    "integration"
+   ]
+  },
+  {
+   "date": "1949-11-26",
+   "title": "Constitution adopted",
+   "text": "The Constituent Assembly adopts the Constitution of India; some provisions take effect at once, the rest on 26 January 1950.",
+   "tags": [
+    "constitution"
+   ]
+  },
+  {
+   "date": "1950-01-26",
+   "title": "India becomes a Republic",
+   "text": "The Constitution comes into force; Rajendra Prasad takes office as the first President and the Provisional Parliament replaces the Constituent Assembly.",
+   "tags": [
+    "constitution",
+    "republic"
+   ]
+  },
+  {
+   "date": "1951-06-18",
+   "title": "First Amendment",
+   "text": "The Constitution (First Amendment) Act adds the Ninth Schedule and permits reasonable restrictions on free speech in specified areas.",
+   "tags": [
+    "constitution",
+    "amendment"
+   ]
+  },
+  {
+   "date": "1951-10-25",
+   "title": "First general election begins",
+   "text": "Polling for the first Lok Sabha and State Assemblies runs in phases until 21 February 1952 under universal adult franchise.",
+   "tags": [
+    "election"
+   ]
+  },
+  {
+   "date": "1953-10-01",
+   "title": "Andhra State formed",
+   "text": "Andhra State is carved out of Madras State as the first State formed on a linguistic basis.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "1956-11-01",
+   "title": "States Reorganisation",
+   "text": "The States Reorganisation Act, 1956 redraws State boundaries largely on linguistic lines and abolishes the Part A/B/C classification.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "1959-07-31",
+   "title": "Kerala government dismissed",
+   "text": "The Union government dismisses the elected Communist ministry in Kerala under Article 356.",
+   "tags": [
+    "presidents-rule"
+   ]
+  },
+  {
+   "date": "1960-05-01",
+   "title": "Bombay State bifurcated",
+   "text": "Bombay State is divided into Maharashtra and Gujarat.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "1961-12-19",
+   "title": "Goa incorporated",
+   "text": "Portuguese rule in Goa, Daman and Diu ends after Indian military action; the territory becomes a Union territory.",
+   "tags": [
+    "integration"
+   ]
+  },
+  {
+   "date": "1962-10-20",
+   "title": "War with China",
+   "text": "Fighting breaks out on the India–China border; China declares a ceasefire on 21 November 1962. A national emergency is proclaimed on 26 October 1962.",
+   "tags": [
+    "war",
+    "emergency"
+   ]
+  },
+  {
+   "date": "1964-05-27",
+   "title": "Death of Jawaharlal Nehru",
+   "text": "Prime Minister Nehru dies in office; Gulzarilal Nanda serves as interim Prime Minister.",
+   "tags": [
+    "government"
+   ]
+  },
+  {
+   "date": "1965-08-05",
+   "title": "War with Pakistan",
+   "text": "Armed conflict with Pakistan over Kashmir; a ceasefire takes effect on 23 September 1965 and the Tashkent Declaration follows in January 1966.",
+   "tags": [
+    "war"
+   ]
+  },
+  {
+   "date": "1966-11-01",
+   "title": "Punjab reorganised",
+   "text": "Haryana is formed from Punjab; hill areas are transferred to Himachal Pradesh and Chandigarh becomes a Union territory.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "1967-02-21",
+   "title": "1967 elections",
+   "text": "The Congress retains power at the Centre with a reduced majority, while non-Congress governments are formed in several States.",
+   "tags": [
+    "election"
+   ]
+  },
+  {
+   "date": "1969-11-12",
+   "title": "Congress split",
+   "text": "The Indian National Congress splits into Congress (R) led by Indira Gandhi and Congress (O).",
+   "tags": [
+    "parties"
+   ]
+  },
+  {
+   "date": "1971-12-03",
+   "title": "War with Pakistan and Bangladesh",
+   "text": "War with Pakistan ends on 16 December 1971 with the surrender of Pakistani forces in Dhaka and the emergence of Bangladesh.",
+   "tags": [
+    "war",
+    "emergency"
+   ]
+  },
+  {
+   "date": "1973-04-24",
+   "title": "Kesavananda Bharati judgment",
+   "text": "The Supreme Court holds that Parliament's power to amend the Constitution does not extend to altering its basic structure.",
+   "tags": [
+    "judiciary",
+    "constitution"
+   ]
+  },
+  {
+   "date": "1975-05-16",
+   "title": "Sikkim becomes a State",
+   "text": "Sikkim becomes the 22nd State of India under the Constitution (Thirty-sixth Amendment) Act.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "1975-06-25",
+   "title": "Emergency declared",
+   "text": "A national emergency on grounds of internal disturbance is proclaimed under Article 352, following the Allahabad High Court's 12 June ruling setting aside Indira Gandhi's election.",
+   "tags": [
+    "emergency"
+   ]
+  },
+  {
+   "date": "1976-12-18",
+   "title": "42nd Amendment",
+   "text": "The Constitution (Forty-second Amendment) Act makes wide-ranging changes, including adding 'socialist', 'secular' and 'integrity' to the Preamble.",
+   "tags": [
+    "constitution",
+    "amendment",
+    "emergency"
+   ]
+  },
+  {
+   "date": "1977-03-21",
+   "title": "Emergency ends",
+   "text": "The internal emergency is revoked after the Congress loses the March 1977 Lok Sabha election.",
+   "tags": [
+    "emergency",
+    "election"
+   ]
+  },
+  {
+   "date": "1977-03-24",
+   "title": "First non-Congress Union government",
+   "text": "Morarji Desai of the Janata Party is sworn in as Prime Minister.",
+   "tags": [
+    "government",
+    "coalition"
+   ]
+  },
+  {
+   "date": "1978-12-30",
+   "title": "44th Amendment passed",
+   "text": "Parliament passes the Constitution (Forty-fourth Amendment) Bill, adding safeguards to emergency powers and removing property from the Fundamental Rights; it receives assent in April 1979.",
+   "tags": [
+    "constitution",
+    "amendment"
+   ]
+  },
+  {
+   "date": "1984-06-06",
+   "title": "Operation Blue Star",
+   "text": "The Army conducts an operation against armed militants inside the Golden Temple complex in Amritsar (1–10 June 1984).",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "date": "1984-10-31",
+   "title": "Assassination of Indira Gandhi",
+   "text": "Prime Minister Indira Gandhi is assassinated; Rajiv Gandhi is sworn in the same day. Anti-Sikh violence follows in Delhi and elsewhere.",
+   "tags": [
+    "assassination",
+    "government"
+   ]
+  },
+  {
+   "date": "1985-03-01",
+   "title": "Anti-defection law",
+   "text": "The Constitution (Fifty-second Amendment) Act adds the Tenth Schedule on disqualification for defection.",
+   "tags": [
+    "constitution",
+    "amendment"
+   ]
+  },
+  {
+   "date": "1987-02-20",
+   "title": "Mizoram and Arunachal Pradesh become States",
+   "text": "Mizoram and Arunachal Pradesh attain statehood; Goa follows on 30 May 1987.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "1990-08-07",
+   "title": "Mandal Commission recommendations accepted",
+   "text": "The V. P. Singh government announces 27% reservation for Other Backward Classes in central government jobs; the Supreme Court upholds it in Indra Sawhney (1992).",
+   "tags": [
+    "reservation"
+   ]
+  },
+  {
+   "date": "1991-05-21",
+   "title": "Assassination of Rajiv Gandhi",
+   "text": "Former Prime Minister Rajiv Gandhi is killed in a suicide bombing at Sriperumbudur during the election campaign.",
+   "tags": [
+    "assassination"
+   ]
+  },
+  {
+   "date": "1991-07-24",
+   "title": "Economic reforms",
+   "text": "The Union Budget presented by Finance Minister Manmohan Singh, following the new industrial policy of the same day, marks a programme of liberalisation.",
+   "tags": [
+    "economy"
+   ]
+  },
+  {
+   "date": "1992-12-06",
+   "title": "Babri Masjid demolished",
+   "text": "The mosque at Ayodhya is demolished; President's rule is imposed in Uttar Pradesh that day and in three more States on 15 December.",
+   "tags": [
+    "presidents-rule",
+    "communal"
+   ]
+  },
+  {
+   "date": "1993-04-24",
+   "title": "Panchayati raj amendment in force",
+   "text": "The Constitution (Seventy-third Amendment) Act takes effect, giving constitutional status to rural local bodies; the 74th Amendment for urban bodies follows on 1 June 1993.",
+   "tags": [
+    "constitution",
+    "amendment",
+    "local-government"
+   ]
+  },
+  {
+   "date": "1994-03-11",
+   "title": "S. R. Bommai judgment",
+   "text": "The Supreme Court lays down limits on the use of Article 356, including the floor test and judicial review of proclamations.",
+   "tags": [
+    "judiciary",
+    "presidents-rule"
+   ]
+  },
+  {
+   "date": "1996-06-01",
+   "title": "Coalition era",
+   "text": "H. D. Deve Gowda heads a United Front coalition government; no single party wins a Lok Sabha majority from 1989 until 2014.",
+   "tags": [
+    "coalition",
+    "government"
+   ]
+  },
+  {
+   "date": "1998-05-11",
+   "title": "Nuclear tests",
+   "text": "India conducts nuclear tests at Pokhran on 11 and 13 May 1998.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "date": "1999-05-03",
+   "title": "Kargil conflict",
+   "text": "Armed conflict with Pakistan in the Kargil sector of Jammu and Kashmir, ending in July 1999.",
+   "tags": [
+    "war"
+   ]
+  },
+  {
+   "date": "2000-11-01",
+   "title": "Three new States",
+   "text": "Chhattisgarh (1 November), Uttarakhand (9 November) and Jharkhand (15 November) are created.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "2004-05-22",
+   "title": "UPA government",
+   "text": "Manmohan Singh is sworn in as Prime Minister of the United Progressive Alliance coalition.",
+   "tags": [
+    "coalition",
+    "government"
+   ]
+  },
+  {
+   "date": "2005-10-12",
+   "title": "Right to Information Act in force",
+   "text": "The Right to Information Act, 2005 comes fully into force.",
+   "tags": [
+    "rights"
+   ]
+  },
+  {
+   "date": "2008-11-26",
+   "title": "Mumbai attacks",
+   "text": "Coordinated terrorist attacks in Mumbai kill about 166 people over three days.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "date": "2014-05-26",
+   "title": "Single-party majority",
+   "text": "Narendra Modi is sworn in as Prime Minister after the BJP wins a Lok Sabha majority on its own, the first single-party majority since 1984.",
+   "tags": [
+    "government",
+    "election"
+   ]
+  },
+  {
+   "date": "2014-06-02",
+   "title": "Telangana formed",
+   "text": "Telangana is created from Andhra Pradesh as the 29th State.",
+   "tags": [
+    "states"
+   ]
+  },
+  {
+   "date": "2017-07-01",
+   "title": "Goods and Services Tax",
+   "text": "GST, enabled by the Constitution (One Hundred and First Amendment) Act, 2016, replaces most indirect taxes.",
+   "tags": [
+    "economy",
+    "amendment"
+   ]
+  },
+  {
+   "date": "2019-08-05",
+   "title": "Article 370 changes",
+   "text": "A presidential order applies the whole Constitution to Jammu and Kashmir, and Parliament passes a law to reorganise the State; the Supreme Court upholds the move in December 2023.",
+   "tags": [
+    "jammu-kashmir",
+    "constitution"
+   ]
+  },
+  {
+   "date": "2019-10-31",
+   "title": "Jammu and Kashmir reorganised",
+   "text": "The State becomes two Union territories, Jammu and Kashmir (with a legislature) and Ladakh.",
+   "tags": [
+    "jammu-kashmir",
+    "states"
+   ]
+  },
+  {
+   "date": "2023-09-28",
+   "title": "Women's reservation",
+   "text": "The Constitution (One Hundred and Sixth Amendment) Act reserves one-third of Lok Sabha and Assembly seats for women, to take effect after the next delimitation.",
+   "tags": [
+    "constitution",
+    "amendment",
+    "reservation"
+   ]
+  },
+  {
+   "date": "2026-04-17",
+   "title": "Delimitation amendment defeated",
+   "text": "The Constitution (131st Amendment) Bill on delimitation and women's reservation fails to get the required special majority in the Lok Sabha (298 for, 230 against).",
+   "tags": [
+    "constitution",
+    "delimitation"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Delimitation amendment passed by Parliament",
+   "text": "The Constitution (132nd Amendment) Bill, raising every State's seats by 50% at the next delimitation, is passed by the Rajya Sabha after the Lok Sabha; it requires ratification by half the State legislatures.",
+   "tags": [
+    "constitution",
+    "delimitation"
+   ]
+  }
+ ],
+ "newParties": {},
+ "sources": [
+  {
+   "t": "Rashtrapati Bhavan - Former Presidents",
+   "u": "https://presidentofindia.nic.in/former-presidents"
+  },
+  {
+   "t": "Vice President of India - Former Vice Presidents",
+   "u": "https://vicepresidentofindia.nic.in/former-vice-presidents"
+  },
+  {
+   "t": "Lok Sabha - Speakers of Lok Sabha",
+   "u": "https://loksabha.nic.in/Members/SpeakerList.aspx"
+  },
+  {
+   "t": "Lok Sabha Secretariat (Digital Library) - Lok Sabha terms and sessions",
+   "u": "https://eparlib.nic.in/"
+  },
+  {
+   "t": "Election Commission of India - Statistical reports",
+   "u": "https://eci.gov.in/statistical-reports/"
+  },
+  {
+   "t": "Inter-State Council - Sarkaria Commission Report, ch. VI (Emergency provisions)",
+   "u": "http://interstatecouncil.gov.in/report-of-sarkaria-commision/"
+  },
+  {
+   "t": "Inter-State Council - Punchhi Commission Report",
+   "u": "http://interstatecouncil.gov.in/report-of-the-commission-on-centre-state-relations/"
+  },
+  {
+   "t": "Wikipedia - President's rule (list of instances), cross-check only",
+   "u": "https://en.wikipedia.org/wiki/President%27s_rule"
+  },
+  {
+   "t": "Compilation of President's rule instances (secondary cross-check)",
+   "u": "https://ksradhakrish.blogspot.com/2016/05/article-356-implemented-in-india.html"
+  },
+  {
+   "t": "All India Radio News - President's rule revoked in Manipur (4 Feb 2026)",
+   "u": "https://www.newsonair.gov.in/presidents-rule-revoked-in-manipur/"
+  },
+  {
+   "t": "Wikidata (office-holder Q-ids)",
+   "u": "https://www.wikidata.org/"
+  },
+  {
+   "t": "PRS Legislative Research - The Delimitation Bill, 2026",
+   "u": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+  }
+ ],
+ "unverified": [
+  "West Bengal, 7-9 May 2026: one Wikipedia row lists a President's rule spell; news reports found describe instead the Assembly being dissolved and Suvendu Adhikari sworn in on 9 May 2026, so it is left out.",
+  "West Bengal, 1-8 July 1962: listed in one secondary compilation only; not included.",
+  "Manipur, 12 Jan-19 Mar 1967: in one secondary compilation (and recalled as on the MHA list) but not on Wikipedia; included, please verify.",
+  "Many President's-rule end dates differ by one day between compilations (date of revocation vs date the new government was sworn in). Notable conflicts kept as chosen: Delhi start 2014-02-16 (vs 14/17 Feb); Arunachal 2016 start 2016-01-26 (lists say 25 Jan); Karnataka 1971 start 1971-03-27 (vs 19 Mar); Kerala 1970 start 08-04 (vs 08-01) and 1979 start 12-05 (vs 12-01); Haryana 1967 start 11-21 (vs 11-02); Punjab 1983 start 10-06 (vs 10-10) and 1987 start 05-11 (vs 06-11), end 1992-02-25 (vs 02-23); Manipur 1977 end 06-26 (vs 06-28); Sikkim 1979 (two compilations give 18 Aug 1978, but the CM's term and other sources point to 18 Aug 1979); West Bengal 1977 start 04-30 (vs 05-01) and 1971 start 06-28 (vs 06-26); Tripura 1978 end 01-05 (vs 01-04); Jharkhand 2009 end 12-30 (vs 12-29).",
+  "Jammu and Kashmir: split dates between Governor's rule (Sec. 92) and President's rule for 1986, 1990 and 2018 are computed as six months after imposition; 2008 start taken as 11 July (one list says 10 July).",
+  "Kerala 1982 spell (17 Mar-24 May 1982) dates from memory of the MHA list; Wikipedia row has no dates.",
+  "Telangana: no separate row; the 2014 spell is recorded under andhra-pradesh (for the Telangana area it ended on 2 June 2014, when the new State and its government came into being).",
+  "Speakers' 'to' dates use the constitutional rule (office vacated immediately before the first sitting of the next Lok Sabha) where the Speaker was not re-elected; pro tem Speakers are not listed.",
+  "Deputy PM Charan Singh's end date (16 July 1979) not confirmed from a primary source.",
+  "C. Rajagopalachari reportedly acted as Governor-General for a short period in November 1947 while Mountbatten was in London; exact dates not verified, so not listed.",
+  "Lok Sabha 'from' is the first sitting; 'constituted' is the date of the ECI notification constituting the House. 16th Lok Sabha dissolution taken as 25 May 2019."
+ ]
+}

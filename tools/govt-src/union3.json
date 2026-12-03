@@ -1,0 +1,7373 @@
+{
+ "ministries": [
+  {
+   "id": "vajpayee-2",
+   "name": "Second Vajpayee ministry",
+   "pm": {
+    "name": "Atal Bihari Vajpayee",
+    "wd": "Q233289"
+   },
+   "from": "1998-03-19",
+   "to": "1999-10-13",
+   "ls": 12,
+   "party": "bjp",
+   "partners": [
+    "samata",
+    "aiadmk",
+    "sad",
+    "bjd",
+    "ss",
+    "lokshakti",
+    "pmk",
+    "trc",
+    "mdmk",
+    "aitc",
+    "hvp"
+   ],
+   "alliance": "NDA",
+   "kind": "coalition",
+   "formed": "The 1998 election produced a hung Lok Sabha with the BJP as the largest party. Vajpayee was sworn in on 19 March 1998 at the head of a BJP-led coalition and won a confidence vote on 28 March 1998, with the Telugu Desam Party supporting from outside.",
+   "ended": "After the AIADMK withdrew support, the government lost a confidence vote on 17 April 1999 by 269 votes to 270. The Lok Sabha was dissolved on 26 April 1999 and the ministry continued in a caretaker capacity until the new ministry was sworn in on 13 October 1999.",
+   "cabinet": [
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Jammu and Kashmir Affairs",
+      "External Affairs",
+      "Non-Conventional Energy Sources",
+      "Food Processing Industries",
+      "Electronics",
+      "Ocean Development"
+     ],
+     "from": "1998-03-19",
+     "to": "1998-05-23",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "External Affairs",
+      "Non-Conventional Energy Sources",
+      "Food Processing Industries",
+      "Electronics",
+      "Ocean Development"
+     ],
+     "from": "1998-05-23",
+     "to": "1998-10-10",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "External Affairs",
+      "Non-Conventional Energy Sources",
+      "Food Processing Industries",
+      "Electronics",
+      "Ocean Development",
+      "Communications"
+     ],
+     "from": "1998-10-10",
+     "to": "1998-10-11",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "External Affairs",
+      "Non-Conventional Energy Sources",
+      "Food Processing Industries",
+      "Electronics",
+      "Ocean Development",
+      "Communications",
+      "Information and Broadcasting"
+     ],
+     "from": "1998-10-11",
+     "to": "1998-12-05",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Non-Conventional Energy Sources",
+      "Food Processing Industries",
+      "Electronics",
+      "Ocean Development"
+     ],
+     "from": "1998-12-05",
+     "to": "1999-02-03",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "1999-02-03",
+     "to": "1999-06-08",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Communications"
+     ],
+     "from": "1999-06-08",
+     "to": "1999-08-05",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Railways",
+      "Communications"
+     ],
+     "from": "1999-08-05",
+     "to": "1999-08-06",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Communications"
+     ],
+     "from": "1999-08-06",
+     "to": "1999-08-14",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Communications",
+      "Health and Family Welfare"
+     ],
+     "from": "1999-08-14",
+     "to": "1999-08-16",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Agriculture",
+      "Planning and Programme Implementation",
+      "Water Resources",
+      "Atomic Energy",
+      "Space",
+      "Communications"
+     ],
+     "from": "1999-08-16",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-01-30",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Civil Aviation",
+      "Tourism"
+     ],
+     "from": "1999-01-30",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Buta Singh",
+     "wd": "Q7423687",
+     "party": "ind",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1998-03-19",
+     "to": "1998-04-20",
+     "note": "Resigned."
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "samata",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Kashiram Rana",
+     "wd": "Q3595229",
+     "party": "bjp",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1998-03-19",
+     "to": "1998-05-23",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Jammu and Kashmir Affairs",
+      "Home Affairs"
+     ],
+     "from": "1998-05-23",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "M. Thambidurai",
+     "wd": "Q6713205",
+     "party": "aiadmk",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1998-03-19",
+     "to": "1998-04-08",
+     "note": ""
+    },
+    {
+     "name": "M. Thambidurai",
+     "wd": "Q6713205",
+     "party": "aiadmk",
+     "ports": [
+      "Law, Justice and Company Affairs",
+      "Surface Transport"
+     ],
+     "from": "1998-04-08",
+     "to": "1999-04-08",
+     "note": "Resigned after AIADMK withdrew support."
+    },
+    {
+     "name": "Madan Lal Khurana",
+     "wd": "Q3595255",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Tourism"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-01-30",
+     "note": "Resigned."
+    },
+    {
+     "name": "Murli Manohar Joshi",
+     "wd": "Q2604936",
+     "party": "bjp",
+     "ports": [
+      "Human Resource Development",
+      "Science and Technology"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-02-03",
+     "note": ""
+    },
+    {
+     "name": "Murli Manohar Joshi",
+     "wd": "Q2604936",
+     "party": "bjp",
+     "ports": [
+      "Ocean Development",
+      "Human Resource Development",
+      "Science and Technology"
+     ],
+     "from": "1999-02-03",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Naveen Patnaik",
+     "wd": "Q1190856",
+     "party": "bjd",
+     "ports": [
+      "Steel",
+      "Mines"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-04-09",
+     "note": ""
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Railways",
+      "Surface Transport"
+     ],
+     "from": "1999-04-09",
+     "to": "1999-08-05",
+     "note": "Resigned after the Gaisal train collision."
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Power"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-01-30",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Power"
+     ],
+     "from": "1999-01-30",
+     "to": "1999-02-03",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Non-Conventional Energy Sources",
+      "Parliamentary Affairs",
+      "Power"
+     ],
+     "from": "1999-02-03",
+     "to": "1999-04-09",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Non-Conventional Energy Sources",
+      "Parliamentary Affairs",
+      "Power",
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1999-04-09",
+     "to": "1999-06-08",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Non-Conventional Energy Sources",
+      "Parliamentary Affairs",
+      "Power"
+     ],
+     "from": "1999-06-08",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "R. Muthiah",
+     "wd": "Q7445133",
+     "party": "aiadmk",
+     "ports": [
+      "Surface Transport"
+     ],
+     "from": "1998-03-19",
+     "to": "1998-04-08",
+     "note": "Resigned."
+    },
+    {
+     "name": "Ram Jethmalani",
+     "wd": "Q3530303",
+     "party": "ind",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-06-08",
+     "note": ""
+    },
+    {
+     "name": "Ram Jethmalani",
+     "wd": "Q3530303",
+     "party": "ind",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1999-06-08",
+     "to": "1999-10-13",
+     "note": "Independent member of the Rajya Sabha."
+    },
+    {
+     "name": "Ramakrishna Hegde",
+     "wd": "Q982824",
+     "party": "lokshakti",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Satyanarayan Jatiya",
+     "wd": "Q7426931",
+     "party": "bjp",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Sikander Bakht",
+     "wd": "Q3629904",
+     "party": "bjp",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "ss",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "party": "sad",
+     "ports": [
+      "Chemicals and Fertilizers",
+      "Food and Consumer Affairs"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1998-03-19",
+     "to": "1998-04-20",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "Communications",
+      "Information and Broadcasting"
+     ],
+     "from": "1998-04-20",
+     "to": "1998-10-10",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1998-10-10",
+     "to": "1998-10-11",
+     "note": "Left to become Chief Minister of Delhi."
+    },
+    {
+     "name": "Vazhappady K. Ramamurthy",
+     "wd": "Q3530600",
+     "party": "trc",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Yashwant Sinha",
+     "wd": "Q2723759",
+     "party": "bjp",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1998-03-19",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1998-12-05",
+     "to": "1999-06-08",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1999-06-08",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1998-12-05",
+     "to": "1999-02-03",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "External Affairs",
+      "Electronics"
+     ],
+     "from": "1999-02-03",
+     "to": "1999-08-05",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "External Affairs",
+      "Electronics",
+      "Surface Transport"
+     ],
+     "from": "1999-08-05",
+     "to": "1999-10-13",
+     "note": ""
+    },
+    {
+     "name": "Pramod Mahajan",
+     "wd": "Q7238271",
+     "party": "bjp",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1998-12-05",
+     "to": "1999-02-03",
+     "note": ""
+    },
+    {
+     "name": "Pramod Mahajan",
+     "wd": "Q7238271",
+     "party": "bjp",
+     "ports": [
+      "Food Processing Industries",
+      "Information and Broadcasting"
+     ],
+     "from": "1999-02-03",
+     "to": "1999-10-13",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Nuclear tests at Pokhran (Pokhran-II) on 11 and 13 May 1998.",
+    "Vajpayee travelled to Lahore by bus in February 1999; India and Pakistan signed the Lahore Declaration on 21 February 1999.",
+    "AIADMK withdrew support in April 1999; the government lost the confidence motion on 17 April 1999 by one vote.",
+    "The Kargil conflict (May to July 1999) took place while the ministry was in caretaker office."
+   ],
+   "sources": [
+    {
+     "t": "Second Vajpayee ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Second_Vajpayee_ministry"
+    },
+    {
+     "t": "Rediff: Finance for Sinha, defence for Fernandes (19 March 1998)",
+     "u": "https://www.rediff.com/news/1998/mar/19bjp.htm"
+    },
+    {
+     "t": "Rediff: portfolio allocation (20 March 1998)",
+     "u": "https://www.rediff.com/news/1998/mar/20bjp.htm"
+    }
+   ]
+  },
+  {
+   "id": "vajpayee-3",
+   "name": "Third Vajpayee ministry",
+   "pm": {
+    "name": "Atal Bihari Vajpayee",
+    "wd": "Q233289"
+   },
+   "from": "1999-10-13",
+   "to": "2004-05-22",
+   "ls": 13,
+   "party": "bjp",
+   "partners": [
+    "jdu",
+    "samata",
+    "ss",
+    "bjd",
+    "aitc",
+    "dmk",
+    "sad",
+    "ljp",
+    "rld",
+    "pmk",
+    "mdmk"
+   ],
+   "alliance": "NDA",
+   "kind": "coalition",
+   "formed": "The NDA won a majority in the September–October 1999 election, and Vajpayee was sworn in for a third time on 13 October 1999.",
+   "ended": "The Lok Sabha was dissolved early, on 6 February 2004. The NDA lost the 2004 election; Vajpayee resigned on 13 May 2004 and stayed on as caretaker until Manmohan Singh was sworn in on 22 May 2004.",
+   "cabinet": [
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Ocean Development",
+      "Statistics and Programme Implementation",
+      "Agriculture",
+      "Labour",
+      "Information Technology"
+     ],
+     "from": "1999-10-13",
+     "to": "1999-11-22",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "1999-11-22",
+     "to": "2000-03-03",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation",
+      "Agriculture"
+     ],
+     "from": "2000-03-03",
+     "to": "2000-03-04",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation",
+      "Agriculture",
+      "Mines and Minerals"
+     ],
+     "from": "2000-03-04",
+     "to": "2000-03-06",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2000-03-06",
+     "to": "2000-08-23",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation",
+      "Power"
+     ],
+     "from": "2000-08-23",
+     "to": "2000-09-30",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2000-09-30",
+     "to": "2000-10-25",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation",
+      "Surface Transport"
+     ],
+     "from": "2000-10-25",
+     "to": "2000-11-07",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2000-11-07",
+     "to": "2001-03-16",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Defence",
+      "Statistics and Programme Implementation",
+      "Railways"
+     ],
+     "from": "2001-03-16",
+     "to": "2001-03-18",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation",
+      "Railways"
+     ],
+     "from": "2001-03-18",
+     "to": "2001-03-20",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2001-03-20",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions"
+     ],
+     "from": "2001-09-01",
+     "to": "2002-04-29",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Mines",
+      "Coal"
+     ],
+     "from": "2002-04-29",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2002-07-01",
+     "to": "2002-08-24",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation",
+      "Power"
+     ],
+     "from": "2002-08-24",
+     "to": "2002-08-26",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Personnel, Public Grievances and Pensions",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2002-08-26",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2003-01-29",
+     "to": "2003-12-21",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Statistics and Programme Implementation",
+      "Environment and Forests"
+     ],
+     "from": "2003-12-21",
+     "to": "2003-12-30",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Statistics and Programme Implementation",
+      "Non-Conventional Energy Sources",
+      "Environment and Forests"
+     ],
+     "from": "2003-12-30",
+     "to": "2004-01-09",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2004-01-09",
+     "to": "2004-01-15",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Statistics and Programme Implementation",
+      "Food Processing Industries"
+     ],
+     "from": "2004-01-15",
+     "to": "2004-01-17",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2004-01-17",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Culture, Youth Affairs and Sports"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-02-02",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Culture",
+      "Tourism"
+     ],
+     "from": "2000-02-02",
+     "to": "2000-05-27",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Tourism and Culture"
+     ],
+     "from": "2000-05-27",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Urban Development and Poverty Alleviation"
+     ],
+     "from": "2001-09-01",
+     "to": "2003-04-06",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Rural Development",
+      "Urban Development and Poverty Alleviation"
+     ],
+     "from": "2003-04-06",
+     "to": "2003-05-24",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Urban Development and Poverty Alleviation"
+     ],
+     "from": "2003-05-24",
+     "to": "2003-07-12",
+     "note": ""
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "samata",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1999-10-13",
+     "to": "2001-03-16",
+     "note": ""
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "samata",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2001-10-15",
+     "to": "2004-05-22",
+     "note": "Samata Party (merged into JD(U) in 2003). Out of office 16 March to 15 October 2001."
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1999-10-13",
+     "to": "1999-11-22",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Urban Employment and Poverty Alleviation"
+     ],
+     "from": "1999-11-22",
+     "to": "1999-11-26",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1999-11-26",
+     "to": "2000-05-27",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Urban Development and Poverty Alleviation"
+     ],
+     "from": "2000-05-27",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Statistics and Programme Implementation",
+      "Tourism"
+     ],
+     "from": "2001-09-01",
+     "to": "2001-11-18",
+     "note": ""
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "party": "bjp",
+     "ports": [
+      "Tourism and Culture"
+     ],
+     "from": "2001-11-18",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1999-10-13",
+     "to": "2001-03-18",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "External Affairs",
+      "Defence"
+     ],
+     "from": "2001-03-18",
+     "to": "2001-10-15",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2001-10-15",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "Finance and Company Affairs"
+     ],
+     "from": "2002-07-01",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Jual Oram",
+     "wd": "Q6298726",
+     "party": "bjp",
+     "ports": [
+      "Tribal Affairs"
+     ],
+     "from": "1999-10-13",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Kashiram Rana",
+     "wd": "Q3595229",
+     "party": "bjp",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1999-10-13",
+     "to": "2003-05-24",
+     "note": ""
+    },
+    {
+     "name": "Kashiram Rana",
+     "wd": "Q3595229",
+     "party": "bjp",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2003-05-24",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1999-10-13",
+     "to": "2002-06-29",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Deputy Prime Minister",
+      "Home Affairs"
+     ],
+     "from": "2002-06-29",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Deputy Prime Minister",
+      "Home Affairs",
+      "Mines",
+      "Coal"
+     ],
+     "from": "2002-07-01",
+     "to": "2002-08-26",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Deputy Prime Minister",
+      "Home Affairs"
+     ],
+     "from": "2002-08-26",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "bjp",
+     "ports": [
+      "Deputy Prime Minister",
+      "Home Affairs",
+      "Personnel, Public Grievances and Pensions"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Mamata Banerjee",
+     "wd": "Q465041",
+     "party": "aitc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1999-10-13",
+     "to": "2001-03-16",
+     "note": ""
+    },
+    {
+     "name": "Mamata Banerjee",
+     "wd": "Q465041",
+     "party": "aitc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2003-09-08",
+     "to": "2004-01-09",
+     "note": ""
+    },
+    {
+     "name": "Mamata Banerjee",
+     "wd": "Q465041",
+     "party": "aitc",
+     "ports": [
+      "Mines",
+      "Coal"
+     ],
+     "from": "2004-01-09",
+     "to": "2004-05-22",
+     "note": "Resigned March 2001; rejoined September 2003."
+    },
+    {
+     "name": "Manohar Joshi",
+     "wd": "Q3629885",
+     "party": "ss",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "1999-10-13",
+     "to": "2002-05-09",
+     "note": "Left to become Speaker of the Lok Sabha."
+    },
+    {
+     "name": "Murasoli Maran",
+     "wd": "Q3523458",
+     "party": "dmk",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "1999-10-13",
+     "to": "2002-11-09",
+     "note": ""
+    },
+    {
+     "name": "Murasoli Maran",
+     "wd": "Q3523458",
+     "party": "dmk",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2002-11-09",
+     "to": "2003-11-23",
+     "note": "Without portfolio during illness; died 23 November 2003."
+    },
+    {
+     "name": "Murli Manohar Joshi",
+     "wd": "Q2604936",
+     "party": "bjp",
+     "ports": [
+      "Human Resource Development",
+      "Science and Technology"
+     ],
+     "from": "1999-10-13",
+     "to": "1999-11-22",
+     "note": ""
+    },
+    {
+     "name": "Murli Manohar Joshi",
+     "wd": "Q2604936",
+     "party": "bjp",
+     "ports": [
+      "Human Resource Development",
+      "Science and Technology",
+      "Ocean Development"
+     ],
+     "from": "1999-11-22",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Naveen Patnaik",
+     "wd": "Q1190856",
+     "party": "bjd",
+     "ports": [
+      "Mines and Minerals"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-03-04",
+     "note": "Left to become Chief Minister of Odisha."
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Surface Transport"
+     ],
+     "from": "1999-10-13",
+     "to": "1999-11-22",
+     "note": ""
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1999-11-22",
+     "to": "2000-03-03",
+     "note": ""
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "2000-05-27",
+     "to": "2001-03-20",
+     "note": ""
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Agriculture",
+      "Railways"
+     ],
+     "from": "2001-03-20",
+     "to": "2001-07-22",
+     "note": ""
+    },
+    {
+     "name": "Nitish Kumar",
+     "wd": "Q122304",
+     "party": "samata",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2001-07-22",
+     "to": "2004-05-22",
+     "note": "Samata Party (merged into JD(U) in 2003). Briefly Chief Minister of Bihar in March 2000."
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Power"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-03-06",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Mines and Minerals",
+      "Power"
+     ],
+     "from": "2000-03-06",
+     "to": "2000-05-27",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kumaramangalam",
+     "wd": "Q3530556",
+     "party": "bjp",
+     "ports": [
+      "Power"
+     ],
+     "from": "2000-05-27",
+     "to": "2000-08-23",
+     "note": "Died in office."
+    },
+    {
+     "name": "Pramod Mahajan",
+     "wd": "Q7238271",
+     "party": "bjp",
+     "ports": [
+      "Water Resources",
+      "Parliamentary Affairs"
+     ],
+     "from": "1999-10-13",
+     "to": "1999-11-22",
+     "note": ""
+    },
+    {
+     "name": "Pramod Mahajan",
+     "wd": "Q7238271",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Communications",
+      "Information Technology"
+     ],
+     "from": "1999-11-22",
+     "to": "2001-12-22",
+     "note": ""
+    },
+    {
+     "name": "Pramod Mahajan",
+     "wd": "Q7238271",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Communications and Information Technology"
+     ],
+     "from": "2001-12-22",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Ram Jethmalani",
+     "wd": "Q3530303",
+     "party": "ind",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-07-23",
+     "note": "Resigned."
+    },
+    {
+     "name": "Ram Naik",
+     "wd": "Q6002323",
+     "party": "bjp",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "1999-10-13",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "ljp",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1999-10-13",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "ljp",
+     "ports": [
+      "Mines",
+      "Coal"
+     ],
+     "from": "2001-09-01",
+     "to": "2002-04-29",
+     "note": "Resigned."
+    },
+    {
+     "name": "Satyanarayan Jatiya",
+     "wd": "Q7426931",
+     "party": "bjp",
+     "ports": [
+      "Urban Employment and Poverty Alleviation"
+     ],
+     "from": "1999-10-13",
+     "to": "1999-11-22",
+     "note": ""
+    },
+    {
+     "name": "Satyanarayan Jatiya",
+     "wd": "Q7426931",
+     "party": "bjp",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1999-11-22",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Satyanarayan Jatiya",
+     "wd": "Q7426931",
+     "party": "bjp",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2001-09-01",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Shanta Kumar",
+     "wd": "Q2045095",
+     "party": "bjp",
+     "ports": [
+      "Consumer Affairs and Public Distribution"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-07-17",
+     "note": ""
+    },
+    {
+     "name": "Shanta Kumar",
+     "wd": "Q2045095",
+     "party": "bjp",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution"
+     ],
+     "from": "2000-07-17",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Shanta Kumar",
+     "wd": "Q2045095",
+     "party": "bjp",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2002-07-01",
+     "to": "2003-04-06",
+     "note": ""
+    },
+    {
+     "name": "Sharad Yadav",
+     "wd": "Q7489368",
+     "party": "jdu",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "1999-10-13",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Sharad Yadav",
+     "wd": "Q7489368",
+     "party": "jdu",
+     "ports": [
+      "Labour"
+     ],
+     "from": "2001-09-01",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Sharad Yadav",
+     "wd": "Q7489368",
+     "party": "jdu",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution"
+     ],
+     "from": "2002-07-01",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Sundar Lal Patwa",
+     "wd": "Q7321222",
+     "party": "bjp",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-03-06",
+     "note": ""
+    },
+    {
+     "name": "Sundar Lal Patwa",
+     "wd": "Q7321222",
+     "party": "bjp",
+     "ports": [
+      "Agriculture",
+      "Rural Development"
+     ],
+     "from": "2000-03-06",
+     "to": "2000-05-27",
+     "note": ""
+    },
+    {
+     "name": "Sundar Lal Patwa",
+     "wd": "Q7321222",
+     "party": "bjp",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2000-05-27",
+     "to": "2000-09-30",
+     "note": ""
+    },
+    {
+     "name": "Sundar Lal Patwa",
+     "wd": "Q7321222",
+     "party": "bjp",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2000-09-30",
+     "to": "2000-11-07",
+     "note": ""
+    },
+    {
+     "name": "Sundar Lal Patwa",
+     "wd": "Q7321222",
+     "party": "bjp",
+     "ports": [
+      "Mines"
+     ],
+     "from": "2000-11-07",
+     "to": "2001-09-01",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "ss",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1999-10-13",
+     "to": "2000-09-30",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "ss",
+     "ports": [
+      "Power"
+     ],
+     "from": "2000-09-30",
+     "to": "2002-05-09",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "ss",
+     "ports": [
+      "Heavy Industries and Public Enterprises",
+      "Power"
+     ],
+     "from": "2002-05-09",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "ss",
+     "ports": [
+      "Power"
+     ],
+     "from": "2002-07-01",
+     "to": "2002-08-24",
+     "note": ""
+    },
+    {
+     "name": "T. R. Baalu",
+     "wd": "Q3534034",
+     "party": "dmk",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1999-10-13",
+     "to": "2003-12-21",
+     "note": ""
+    },
+    {
+     "name": "Yashwant Sinha",
+     "wd": "Q2723759",
+     "party": "bjp",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1999-10-13",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Yashwant Sinha",
+     "wd": "Q2723759",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2002-07-01",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "C. P. Thakur",
+     "wd": "Q5071487",
+     "party": "bjp",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1999-11-22",
+     "to": "2000-05-27",
+     "note": ""
+    },
+    {
+     "name": "C. P. Thakur",
+     "wd": "Q5071487",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "2000-05-27",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "C. P. Thakur",
+     "wd": "Q5071487",
+     "party": "bjp",
+     "ports": [
+      "Small Scale Industries",
+      "Development of North Eastern Region"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Rajnath Singh",
+     "wd": "Q3506475",
+     "party": "bjp",
+     "ports": [
+      "Surface Transport"
+     ],
+     "from": "1999-11-22",
+     "to": "2000-10-25",
+     "note": ""
+    },
+    {
+     "name": "Rajnath Singh",
+     "wd": "Q3506475",
+     "party": "bjp",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "2003-05-24",
+     "to": "2004-01-17",
+     "note": ""
+    },
+    {
+     "name": "Rajnath Singh",
+     "wd": "Q3506475",
+     "party": "bjp",
+     "ports": [
+      "Agriculture",
+      "Food Processing Industries"
+     ],
+     "from": "2004-01-17",
+     "to": "2004-05-22",
+     "note": "Left October 2000 to become Chief Minister of Uttar Pradesh; rejoined May 2003."
+    },
+    {
+     "name": "Sukhdev Singh Dhindsa",
+     "wd": "Q7635793",
+     "party": "sad",
+     "ports": [
+      "Works and Estates"
+     ],
+     "from": "1999-11-22",
+     "to": "1999-11-26",
+     "note": ""
+    },
+    {
+     "name": "Sukhdev Singh Dhindsa",
+     "wd": "Q7635793",
+     "party": "sad",
+     "ports": [
+      "Urban Employment and Poverty Alleviation"
+     ],
+     "from": "1999-11-26",
+     "to": "2000-02-02",
+     "note": ""
+    },
+    {
+     "name": "Sukhdev Singh Dhindsa",
+     "wd": "Q7635793",
+     "party": "sad",
+     "ports": [
+      "Urban Employment and Poverty Alleviation",
+      "Youth Affairs and Sports"
+     ],
+     "from": "2000-02-02",
+     "to": "2000-05-27",
+     "note": ""
+    },
+    {
+     "name": "Sukhdev Singh Dhindsa",
+     "wd": "Q7635793",
+     "party": "sad",
+     "ports": [
+      "Mines",
+      "Youth Affairs and Sports"
+     ],
+     "from": "2000-05-27",
+     "to": "2000-11-07",
+     "note": ""
+    },
+    {
+     "name": "Sukhdev Singh Dhindsa",
+     "wd": "Q7635793",
+     "party": "sad",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2000-11-07",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Arjun Charan Sethi",
+     "wd": "Q4791555",
+     "party": "bjd",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "2000-05-27",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "M. Venkaiah Naidu",
+     "wd": "Q3764667",
+     "party": "bjp",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2000-09-30",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "2000-09-30",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare",
+      "Parliamentary Affairs"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "2000-11-07",
+     "to": "2002-07-01",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Commerce and Industry",
+      "Law and Justice"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-05-22",
+     "note": "Minister of State (independent charge) before elevation to Cabinet rank in November 2000."
+    },
+    {
+     "name": "Uma Bharti",
+     "wd": "Q3109128",
+     "party": "bjp",
+     "ports": [
+      "Youth Affairs and Sports"
+     ],
+     "from": "2000-11-07",
+     "to": "2002-08-26",
+     "note": ""
+    },
+    {
+     "name": "Uma Bharti",
+     "wd": "Q3109128",
+     "party": "bjp",
+     "ports": [
+      "Mines",
+      "Coal"
+     ],
+     "from": "2002-08-26",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Ajit Singh",
+     "wd": "Q4699805",
+     "party": "rld",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "2001-07-22",
+     "to": "2003-05-24",
+     "note": ""
+    },
+    {
+     "name": "Arun Shourie",
+     "wd": "Q3518399",
+     "party": "bjp",
+     "ports": [
+      "Disinvestment",
+      "Development of North Eastern Region"
+     ],
+     "from": "2001-09-01",
+     "to": "2002-07-09",
+     "note": ""
+    },
+    {
+     "name": "Arun Shourie",
+     "wd": "Q3518399",
+     "party": "bjp",
+     "ports": [
+      "Commerce and Industry",
+      "Disinvestment",
+      "Development of North Eastern Region"
+     ],
+     "from": "2002-07-09",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Arun Shourie",
+     "wd": "Q3518399",
+     "party": "bjp",
+     "ports": [
+      "Communications and Information Technology",
+      "Disinvestment"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Kariya Munda",
+     "wd": "Q3595482",
+     "party": "bjp",
+     "ports": [
+      "Agro and Rural Industries"
+     ],
+     "from": "2001-09-01",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Kariya Munda",
+     "wd": "Q3595482",
+     "party": "bjp",
+     "ports": [
+      "Coal"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-01-09",
+     "note": ""
+    },
+    {
+     "name": "Kariya Munda",
+     "wd": "Q3595482",
+     "party": "bjp",
+     "ports": [
+      "Non-Conventional Energy Sources"
+     ],
+     "from": "2004-01-09",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Syed Shahnawaz Hussain",
+     "wd": "Q7660441",
+     "party": "bjp",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "2001-09-01",
+     "to": "2003-05-24",
+     "note": ""
+    },
+    {
+     "name": "Syed Shahnawaz Hussain",
+     "wd": "Q7660441",
+     "party": "bjp",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2003-05-24",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Ved Prakash Goyal",
+     "wd": "Q7917878",
+     "party": "bjp",
+     "ports": [
+      "Shipping"
+     ],
+     "from": "2001-09-01",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Balasaheb Vikhe Patil",
+     "wd": "Q4850102",
+     "party": "ss",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2002-07-01",
+     "to": "2003-05-24",
+     "note": ""
+    },
+    {
+     "name": "K. Jana Krishnamurthi",
+     "wd": "Q5923131",
+     "party": "bjp",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "2002-07-01",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Sahib Singh Verma",
+     "wd": "Q7399611",
+     "party": "bjp",
+     "ports": [
+      "Labour"
+     ],
+     "from": "2002-07-01",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Shatrughan Sinha",
+     "wd": "Q3595242",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "2002-07-01",
+     "to": "2003-01-29",
+     "note": ""
+    },
+    {
+     "name": "Shatrughan Sinha",
+     "wd": "Q3595242",
+     "party": "bjp",
+     "ports": [
+      "Shipping"
+     ],
+     "from": "2003-01-29",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Anant Geete",
+     "wd": "Q4751428",
+     "party": "ss",
+     "ports": [
+      "Power"
+     ],
+     "from": "2002-08-26",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Vikram Verma",
+     "wd": "Q15135821",
+     "party": "bjp",
+     "ports": [
+      "Youth Affairs and Sports"
+     ],
+     "from": "2002-08-26",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "B. C. Khanduri",
+     "wd": "Q3630187",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2003-05-24",
+     "to": "2003-07-12",
+     "note": ""
+    },
+    {
+     "name": "B. C. Khanduri",
+     "wd": "Q3630187",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways",
+      "Urban Development and Poverty Alleviation"
+     ],
+     "from": "2003-07-12",
+     "to": "2003-09-08",
+     "note": ""
+    },
+    {
+     "name": "B. C. Khanduri",
+     "wd": "Q3630187",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2003-09-08",
+     "to": "2004-05-22",
+     "note": ""
+    },
+    {
+     "name": "Subodh Mohite",
+     "wd": "Q16194209",
+     "party": "ss",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2003-05-24",
+     "to": "2004-05-22",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Indian Airlines flight IC 814 was hijacked in December 1999; three prisoners were released to end the crisis.",
+    "Three new states were created in November 2000: Chhattisgarh, Uttaranchal (now Uttarakhand) and Jharkhand.",
+    "Vajpayee and Pervez Musharraf held the Agra summit in July 2001.",
+    "Parliament House was attacked on 13 December 2001.",
+    "The 86th Amendment (2002) made elementary education a fundamental right (Article 21A), and the Fiscal Responsibility and Budget Management Act was passed in 2003.",
+    "L. K. Advani was made Deputy Prime Minister on 29 June 2002."
+   ],
+   "sources": [
+    {
+     "t": "Third Vajpayee ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Third_Vajpayee_ministry"
+    },
+    {
+     "t": "Deputy Prime Minister of India (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Deputy_Prime_Minister_of_India"
+    }
+   ]
+  },
+  {
+   "id": "manmohan-1",
+   "name": "First Manmohan Singh ministry",
+   "pm": {
+    "name": "Manmohan Singh",
+    "wd": "Q41914"
+   },
+   "from": "2004-05-22",
+   "to": "2009-05-22",
+   "ls": 14,
+   "party": "inc",
+   "partners": [
+    "rjd",
+    "dmk",
+    "ncp",
+    "pmk",
+    "ljp",
+    "jmm",
+    "brs",
+    "iuml"
+   ],
+   "alliance": "UPA",
+   "kind": "coalition",
+   "formed": "The Congress emerged as the largest party in 2004 and formed the United Progressive Alliance. After Sonia Gandhi declined the post, Manmohan Singh was sworn in on 22 May 2004; the Left parties supported the government from outside.",
+   "ended": "The ministry completed its term. After the UPA won more seats in the 2009 election, Manmohan Singh was sworn in again on 22 May 2009.",
+   "cabinet": [
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "2004-05-22",
+     "to": "2004-07-24",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Coal and Mines"
+     ],
+     "from": "2004-07-24",
+     "to": "2004-11-27",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "2004-11-27",
+     "to": "2005-03-02",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Coal"
+     ],
+     "from": "2005-03-02",
+     "to": "2005-05-25",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Youth Affairs and Sports",
+      "Coal"
+     ],
+     "from": "2005-05-25",
+     "to": "2005-08-10",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Youth Affairs and Sports",
+      "Coal",
+      "Overseas Indian Affairs"
+     ],
+     "from": "2005-08-10",
+     "to": "2005-11-01",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Urban Development",
+      "Youth Affairs and Sports",
+      "Coal",
+      "Overseas Indian Affairs"
+     ],
+     "from": "2005-11-01",
+     "to": "2005-11-07",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Urban Development",
+      "External Affairs",
+      "Youth Affairs and Sports",
+      "Coal",
+      "Overseas Indian Affairs"
+     ],
+     "from": "2005-11-07",
+     "to": "2005-11-18",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "External Affairs",
+      "Coal"
+     ],
+     "from": "2005-11-18",
+     "to": "2005-12-18",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "External Affairs",
+      "Power",
+      "Coal"
+     ],
+     "from": "2005-12-18",
+     "to": "2006-01-29",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "External Affairs"
+     ],
+     "from": "2006-01-29",
+     "to": "2006-08-24",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Labour and Employment",
+      "External Affairs"
+     ],
+     "from": "2006-08-24",
+     "to": "2006-10-24",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "2006-10-24",
+     "to": "2006-11-29",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Coal"
+     ],
+     "from": "2006-11-29",
+     "to": "2007-05-15",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Coal",
+      "Environment and Forests"
+     ],
+     "from": "2007-05-15",
+     "to": "2008-11-11",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Information and Broadcasting",
+      "Coal",
+      "Environment and Forests"
+     ],
+     "from": "2008-11-11",
+     "to": "2008-11-30",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Information and Broadcasting",
+      "Finance",
+      "Coal",
+      "Environment and Forests"
+     ],
+     "from": "2008-11-30",
+     "to": "2009-01-24",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Planning",
+      "Atomic Energy",
+      "Space",
+      "Information and Broadcasting",
+      "Coal",
+      "Environment and Forests"
+     ],
+     "from": "2009-01-24",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "A. Raja",
+     "wd": "Q201408",
+     "party": "dmk",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "2004-05-22",
+     "to": "2007-05-15",
+     "note": ""
+    },
+    {
+     "name": "A. Raja",
+     "wd": "Q201408",
+     "party": "dmk",
+     "ports": [
+      "Communications and Information Technology"
+     ],
+     "from": "2007-05-15",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Anbumani Ramadoss",
+     "wd": "Q1428118",
+     "party": "pmk",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-03-29",
+     "note": "Resigned when PMK left the UPA."
+    },
+    {
+     "name": "Arjun Singh",
+     "wd": "Q3309208",
+     "party": "inc",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Dayanidhi Maran",
+     "wd": "Q3523083",
+     "party": "dmk",
+     "ports": [
+      "Communications and Information Technology"
+     ],
+     "from": "2004-05-22",
+     "to": "2007-05-15",
+     "note": ""
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Urban Development"
+     ],
+     "from": "2004-05-22",
+     "to": "2005-11-01",
+     "note": "Left to become Chief Minister of Jammu and Kashmir."
+    },
+    {
+     "name": "H. R. Bhardwaj",
+     "wd": "Q1897974",
+     "party": "inc",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Jagdish Tytler",
+     "wd": "Q3532614",
+     "party": "inc",
+     "ports": [
+      "Non-Resident Indian Affairs"
+     ],
+     "from": "2004-05-22",
+     "to": "2004-09-03",
+     "note": ""
+    },
+    {
+     "name": "Jagdish Tytler",
+     "wd": "Q3532614",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs"
+     ],
+     "from": "2004-09-03",
+     "to": "2005-08-10",
+     "note": ""
+    },
+    {
+     "name": "K. Chandrashekhar Rao",
+     "wd": "Q33168",
+     "party": "brs",
+     "ports": [
+      "Shipping"
+     ],
+     "from": "2004-05-22",
+     "to": "2004-05-25",
+     "note": ""
+    },
+    {
+     "name": "K. Chandrashekhar Rao",
+     "wd": "Q33168",
+     "party": "brs",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2004-05-25",
+     "to": "2004-11-27",
+     "note": ""
+    },
+    {
+     "name": "K. Chandrashekhar Rao",
+     "wd": "Q33168",
+     "party": "brs",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "2004-11-27",
+     "to": "2006-08-24",
+     "note": "Resigned."
+    },
+    {
+     "name": "Kamal Nath",
+     "wd": "Q1287413",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Lalu Prasad",
+     "wd": "Q561812",
+     "party": "rjd",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Mahavir Prasad",
+     "wd": "Q337001",
+     "party": "inc",
+     "ports": [
+      "Small Scale Industries",
+      "Agro and Rural Industries"
+     ],
+     "from": "2004-05-22",
+     "to": "2007-05-09",
+     "note": ""
+    },
+    {
+     "name": "Mahavir Prasad",
+     "wd": "Q337001",
+     "party": "inc",
+     "ports": [
+      "Minister of Micro, Small and Medium Enterprise"
+     ],
+     "from": "2007-05-09",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Mani Shankar Aiyar",
+     "wd": "Q3519803",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Natural Gas",
+      "Panchayati Raj"
+     ],
+     "from": "2004-05-22",
+     "to": "2006-01-29",
+     "note": ""
+    },
+    {
+     "name": "Mani Shankar Aiyar",
+     "wd": "Q3519803",
+     "party": "inc",
+     "ports": [
+      "Panchayati Raj",
+      "Youth Affairs and Sports"
+     ],
+     "from": "2006-01-29",
+     "to": "2006-10-24",
+     "note": ""
+    },
+    {
+     "name": "Mani Shankar Aiyar",
+     "wd": "Q3519803",
+     "party": "inc",
+     "ports": [
+      "Development of North Eastern Region",
+      "Panchayati Raj",
+      "Youth Affairs and Sports"
+     ],
+     "from": "2006-10-24",
+     "to": "2008-04-06",
+     "note": ""
+    },
+    {
+     "name": "Mani Shankar Aiyar",
+     "wd": "Q3519803",
+     "party": "inc",
+     "ports": [
+      "Development of North Eastern Region",
+      "Panchayati Raj"
+     ],
+     "from": "2008-04-06",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Meira Kumar",
+     "wd": "Q467201",
+     "party": "inc",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Natwar Singh",
+     "wd": "Q1285090",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2004-05-22",
+     "to": "2005-11-07",
+     "note": ""
+    },
+    {
+     "name": "Natwar Singh",
+     "wd": "Q1285090",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2005-11-07",
+     "to": "2005-12-07",
+     "note": "Resigned."
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "2004-05-22",
+     "to": "2008-11-30",
+     "note": ""
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "2008-11-30",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "P. M. Sayeed",
+     "wd": "Q4200814",
+     "party": "inc",
+     "ports": [
+      "Power"
+     ],
+     "from": "2004-05-22",
+     "to": "2005-12-18",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kyndiah",
+     "wd": "Q7148799",
+     "party": "inc",
+     "ports": [
+      "Tribal Affairs",
+      "Development of North Eastern Region"
+     ],
+     "from": "2004-05-22",
+     "to": "2006-10-24",
+     "note": ""
+    },
+    {
+     "name": "P. R. Kyndiah",
+     "wd": "Q7148799",
+     "party": "inc",
+     "ports": [
+      "Tribal Affairs"
+     ],
+     "from": "2006-10-24",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2004-05-22",
+     "to": "2006-10-24",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2006-10-24",
+     "to": "2009-01-24",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inc",
+     "ports": [
+      "Finance",
+      "External Affairs"
+     ],
+     "from": "2009-01-24",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Priya Ranjan Dasmunsi",
+     "wd": "Q3347275",
+     "party": "inc",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "2004-05-22",
+     "to": "2005-11-01",
+     "note": ""
+    },
+    {
+     "name": "Priya Ranjan Dasmunsi",
+     "wd": "Q3347275",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Water Resources"
+     ],
+     "from": "2005-11-01",
+     "to": "2005-11-18",
+     "note": ""
+    },
+    {
+     "name": "Priya Ranjan Dasmunsi",
+     "wd": "Q3347275",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Information and Broadcasting"
+     ],
+     "from": "2005-11-18",
+     "to": "2008-04-06",
+     "note": ""
+    },
+    {
+     "name": "Priya Ranjan Dasmunsi",
+     "wd": "Q3347275",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "2008-04-06",
+     "to": "2008-11-11",
+     "note": ""
+    },
+    {
+     "name": "Priya Ranjan Dasmunsi",
+     "wd": "Q3347275",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2008-11-11",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Raghuvansh Prasad Singh",
+     "wd": "Q3634905",
+     "party": "rjd",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "ljp",
+     "ports": [
+      "Chemicals and Fertilizers",
+      "Steel"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting",
+      "Culture"
+     ],
+     "from": "2004-05-22",
+     "to": "2005-11-18",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "inc",
+     "ports": [
+      "Urban Development",
+      "Culture"
+     ],
+     "from": "2005-11-18",
+     "to": "2006-01-29",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "inc",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Shankersinh Vaghela",
+     "wd": "Q6221027",
+     "party": "inc",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "ncp",
+     "ports": [
+      "Agriculture",
+      "Consumer Affairs, Food and Public Distribution"
+     ],
+     "from": "2004-05-22",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Shibu Soren",
+     "wd": "Q3630358",
+     "party": "jmm",
+     "ports": [
+      "Coal and Mines"
+     ],
+     "from": "2004-05-22",
+     "to": "2004-07-24",
+     "note": ""
+    },
+    {
+     "name": "Shibu Soren",
+     "wd": "Q3630358",
+     "party": "jmm",
+     "ports": [
+      "Coal"
+     ],
+     "from": "2004-11-27",
+     "to": "2005-03-02",
+     "note": ""
+    },
+    {
+     "name": "Shibu Soren",
+     "wd": "Q3630358",
+     "party": "jmm",
+     "ports": [
+      "Coal"
+     ],
+     "from": "2006-01-29",
+     "to": "2006-11-29",
+     "note": "Out of office twice (July to November 2004, March 2005 to January 2006)."
+    },
+    {
+     "name": "Shivraj Patil",
+     "wd": "Q1897174",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "2004-05-22",
+     "to": "2008-11-30",
+     "note": "Resigned after the November 2008 Mumbai attacks."
+    },
+    {
+     "name": "Sis Ram Ola",
+     "wd": "Q6024265",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "2004-05-22",
+     "to": "2004-11-27",
+     "note": ""
+    },
+    {
+     "name": "Sis Ram Ola",
+     "wd": "Q6024265",
+     "party": "inc",
+     "ports": [
+      "Mines"
+     ],
+     "from": "2004-11-27",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Sunil Dutt",
+     "wd": "Q377903",
+     "party": "inc",
+     "ports": [
+      "Youth Affairs and Sports"
+     ],
+     "from": "2004-05-22",
+     "to": "2005-05-25",
+     "note": "Died in office."
+    },
+    {
+     "name": "T. R. Baalu",
+     "wd": "Q3534034",
+     "party": "dmk",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2004-05-22",
+     "to": "2004-05-25",
+     "note": ""
+    },
+    {
+     "name": "T. R. Baalu",
+     "wd": "Q3534034",
+     "party": "dmk",
+     "ports": [
+      "Road Transport and Highways",
+      "Shipping"
+     ],
+     "from": "2004-05-25",
+     "to": "2004-09-02",
+     "note": ""
+    },
+    {
+     "name": "T. R. Baalu",
+     "wd": "Q3534034",
+     "party": "dmk",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2004-09-02",
+     "to": "2004-09-03",
+     "note": ""
+    },
+    {
+     "name": "T. R. Baalu",
+     "wd": "Q3534034",
+     "party": "dmk",
+     "ports": [
+      "Shipping, Road Transport and Highways"
+     ],
+     "from": "2004-09-03",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "A. R. Antulay",
+     "wd": "Q3595206",
+     "party": "inc",
+     "ports": [
+      "Minority Affairs"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Ambika Soni",
+     "wd": "Q3347864",
+     "party": "inc",
+     "ports": [
+      "Culture",
+      "Tourism"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Science and Technology",
+      "Ocean Development"
+     ],
+     "from": "2006-01-29",
+     "to": "2006-07-12",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2006-07-12",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Murli Deora",
+     "wd": "Q6938775",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Prem Chand Gupta",
+     "wd": "Q7240123",
+     "party": "rjd",
+     "ports": [
+      "Company Affairs"
+     ],
+     "from": "2006-01-29",
+     "to": "2007-05-09",
+     "note": ""
+    },
+    {
+     "name": "Prem Chand Gupta",
+     "wd": "Q7240123",
+     "party": "rjd",
+     "ports": [
+      "Corporate Affairs"
+     ],
+     "from": "2007-05-09",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Saifuddin Soz",
+     "wd": "Q7400033",
+     "party": "inc",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Santosh Mohan Dev",
+     "wd": "Q7420662",
+     "party": "inc",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Sushilkumar Shinde",
+     "wd": "Q3504490",
+     "party": "inc",
+     "ports": [
+      "Power"
+     ],
+     "from": "2006-01-29",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs"
+     ],
+     "from": "2006-01-29",
+     "to": "2008-04-06",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Overseas Indian Affairs"
+     ],
+     "from": "2008-04-06",
+     "to": "2009-05-22",
+     "note": ""
+    },
+    {
+     "name": "A. K. Antony",
+     "wd": "Q278849",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2006-10-24",
+     "to": "2009-05-22",
+     "note": ""
+    }
+   ],
+   "events": [
+    "The National Rural Employment Guarantee Act and the Right to Information Act were passed in 2005.",
+    "The 93rd Amendment (2006) enabled reservation in admissions to educational institutions, including private ones.",
+    "The Left parties withdrew support over the India–US civil nuclear agreement; the government won a confidence vote on 22 July 2008 by 275 votes to 256.",
+    "After the November 2008 Mumbai attacks, Shivraj Patil resigned and the National Investigation Agency Act was passed."
+   ],
+   "sources": [
+    {
+     "t": "First Manmohan Singh ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/First_Manmohan_Singh_ministry"
+    },
+    {
+     "t": "Rediff: Manmohan sworn in (22 May 2004)",
+     "u": "https://www.rediff.com/election/2004/may/22man.htm"
+    }
+   ]
+  },
+  {
+   "id": "manmohan-2",
+   "name": "Second Manmohan Singh ministry",
+   "pm": {
+    "name": "Manmohan Singh",
+    "wd": "Q41914"
+   },
+   "from": "2009-05-22",
+   "to": "2014-05-26",
+   "ls": 15,
+   "party": "inc",
+   "partners": [
+    "aitc",
+    "dmk",
+    "ncp",
+    "jknc",
+    "rld",
+    "jmm",
+    "iuml"
+   ],
+   "alliance": "UPA",
+   "kind": "coalition",
+   "formed": "The UPA won 262 seats in 2009, with the Congress at 206, its highest since 1991. Manmohan Singh and 19 ministers were sworn in on 22 May 2009 and more were sworn in on 28 May 2009.",
+   "ended": "The UPA lost the 2014 election. Manmohan Singh resigned on 17 May 2014 and stayed on as caretaker until Narendra Modi was sworn in on 26 May 2014.",
+   "cabinet": [
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning"
+     ],
+     "from": "2009-05-22",
+     "to": "2009-05-28",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning",
+      "Culture"
+     ],
+     "from": "2009-05-28",
+     "to": "2009-05-31",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning",
+      "Culture",
+      "Water Resources"
+     ],
+     "from": "2009-05-31",
+     "to": "2009-06-14",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning",
+      "Culture"
+     ],
+     "from": "2009-06-14",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-05-19",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning",
+      "Railways"
+     ],
+     "from": "2011-05-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning"
+     ],
+     "from": "2011-07-12",
+     "to": "2012-06-26",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning",
+      "Finance"
+     ],
+     "from": "2012-06-26",
+     "to": "2012-07-31",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inc",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space",
+      "Planning"
+     ],
+     "from": "2012-07-31",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "A. K. Antony",
+     "wd": "Q278849",
+     "party": "inc",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2009-05-22",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Mamata Banerjee",
+     "wd": "Q465041",
+     "party": "aitc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2009-05-22",
+     "to": "2011-05-19",
+     "note": "Left to become Chief Minister of West Bengal."
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "2009-05-22",
+     "to": "2012-07-31",
+     "note": ""
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "2012-07-31",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "2009-05-22",
+     "to": "2012-06-26",
+     "note": "Resigned to contest the presidential election."
+    },
+    {
+     "name": "S. M. Krishna",
+     "wd": "Q58292",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2009-05-22",
+     "to": "2012-10-27",
+     "note": ""
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "ncp",
+     "ports": [
+      "Agriculture",
+      "Consumer Affairs, Food and Public Distribution"
+     ],
+     "from": "2009-05-22",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "ncp",
+     "ports": [
+      "Agriculture",
+      "Food Processing Industries"
+     ],
+     "from": "2011-01-19",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "A. Raja",
+     "wd": "Q201408",
+     "party": "dmk",
+     "ports": [
+      "Communications and Information Technology"
+     ],
+     "from": "2009-05-28",
+     "to": "2010-11-15",
+     "note": "Resigned."
+    },
+    {
+     "name": "Ambika Soni",
+     "wd": "Q3347864",
+     "party": "inc",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "2009-05-28",
+     "to": "2012-10-27",
+     "note": ""
+    },
+    {
+     "name": "Anand Sharma",
+     "wd": "Q755831",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Anand Sharma",
+     "wd": "Q755831",
+     "party": "inc",
+     "ports": [
+      "Textiles",
+      "Commerce and Industry"
+     ],
+     "from": "2011-07-12",
+     "to": "2013-06-17",
+     "note": ""
+    },
+    {
+     "name": "Anand Sharma",
+     "wd": "Q755831",
+     "party": "inc",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "2013-06-17",
+     "to": "2014-04-03",
+     "note": ""
+    },
+    {
+     "name": "Anand Sharma",
+     "wd": "Q755831",
+     "party": "inc",
+     "ports": [
+      "Textiles",
+      "Commerce and Industry"
+     ],
+     "from": "2014-04-03",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Bijoy Krishna Handique",
+     "wd": "Q3595930",
+     "party": "inc",
+     "ports": [
+      "Mines",
+      "Development of North Eastern Region"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Bijoy Krishna Handique",
+     "wd": "Q3595930",
+     "party": "inc",
+     "ports": [
+      "Development of North Eastern Region"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "C. P. Joshi",
+     "wd": "Q5006743",
+     "party": "inc",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "C. P. Joshi",
+     "wd": "Q5006743",
+     "party": "inc",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-09-22",
+     "note": ""
+    },
+    {
+     "name": "C. P. Joshi",
+     "wd": "Q5006743",
+     "party": "inc",
+     "ports": [
+      "Railways",
+      "Road Transport and Highways"
+     ],
+     "from": "2012-09-22",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "C. P. Joshi",
+     "wd": "Q5006743",
+     "party": "inc",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2012-10-28",
+     "to": "2013-05-11",
+     "note": ""
+    },
+    {
+     "name": "C. P. Joshi",
+     "wd": "Q5006743",
+     "party": "inc",
+     "ports": [
+      "Railways",
+      "Road Transport and Highways"
+     ],
+     "from": "2013-05-11",
+     "to": "2013-06-15",
+     "note": ""
+    },
+    {
+     "name": "Dayanidhi Maran",
+     "wd": "Q3523083",
+     "party": "dmk",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-07-12",
+     "note": "Resigned."
+    },
+    {
+     "name": "Farooq Abdullah",
+     "wd": "Q3517911",
+     "party": "jknc",
+     "ports": [
+      "New and Renewable Energy"
+     ],
+     "from": "2009-05-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "G. K. Vasan",
+     "wd": "Q3532853",
+     "party": "inc",
+     "ports": [
+      "Shipping"
+     ],
+     "from": "2009-05-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inc",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "2009-05-28",
+     "to": "2014-02-01",
+     "note": ""
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inc",
+     "ports": [
+      "Health and Family Welfare",
+      "Water Resources"
+     ],
+     "from": "2014-02-01",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Kamal Nath",
+     "wd": "Q1287413",
+     "party": "inc",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Kamal Nath",
+     "wd": "Q1287413",
+     "party": "inc",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Kamal Nath",
+     "wd": "Q1287413",
+     "party": "inc",
+     "ports": [
+      "Urban Development",
+      "Parliamentary Affairs"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Kantilal Bhuria",
+     "wd": "Q3595490",
+     "party": "inc",
+     "ports": [
+      "Tribal Affairs"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "2009-05-28",
+     "to": "2010-11-10",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Human Resource Development",
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2010-11-10",
+     "to": "2010-11-15",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Communications and Information Technology",
+      "Human Resource Development",
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2010-11-15",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Communications and Information Technology",
+      "Human Resource Development"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Communications and Information Technology"
+     ],
+     "from": "2012-10-28",
+     "to": "2013-05-11",
+     "note": ""
+    },
+    {
+     "name": "Kapil Sibal",
+     "wd": "Q1206954",
+     "party": "inc",
+     "ports": [
+      "Law and Justice",
+      "Communications and Information Technology"
+     ],
+     "from": "2013-05-11",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Kumari Selja",
+     "wd": "Q3595500",
+     "party": "inc",
+     "ports": [
+      "Housing and Urban Poverty Alleviation",
+      "Tourism"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Kumari Selja",
+     "wd": "Q3595500",
+     "party": "inc",
+     "ports": [
+      "Culture",
+      "Housing and Urban Poverty Alleviation"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Kumari Selja",
+     "wd": "Q3595500",
+     "party": "inc",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-01-28",
+     "note": ""
+    },
+    {
+     "name": "M. K. Alagiri",
+     "wd": "Q540605",
+     "party": "dmk",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2009-05-28",
+     "to": "2013-03-20",
+     "note": "Resigned when DMK left the UPA."
+    },
+    {
+     "name": "M. S. Gill",
+     "wd": "Q6713086",
+     "party": "inc",
+     "ports": [
+      "Youth Affairs and Sports"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "M. S. Gill",
+     "wd": "Q6713086",
+     "party": "inc",
+     "ports": [
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "M. Veerappa Moily",
+     "wd": "Q3519659",
+     "party": "inc",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "M. Veerappa Moily",
+     "wd": "Q3519659",
+     "party": "inc",
+     "ports": [
+      "Corporate Affairs"
+     ],
+     "from": "2011-07-12",
+     "to": "2012-07-31",
+     "note": ""
+    },
+    {
+     "name": "M. Veerappa Moily",
+     "wd": "Q3519659",
+     "party": "inc",
+     "ports": [
+      "Power",
+      "Corporate Affairs"
+     ],
+     "from": "2012-07-31",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "M. Veerappa Moily",
+     "wd": "Q3519659",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "2012-10-28",
+     "to": "2013-12-21",
+     "note": ""
+    },
+    {
+     "name": "M. Veerappa Moily",
+     "wd": "Q3519659",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Natural Gas",
+      "Environment and Forests"
+     ],
+     "from": "2013-12-21",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Mallikarjun Kharge",
+     "wd": "Q6744197",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "2009-05-28",
+     "to": "2013-06-17",
+     "note": ""
+    },
+    {
+     "name": "Mallikarjun Kharge",
+     "wd": "Q6744197",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2013-06-17",
+     "to": "2014-01-28",
+     "note": ""
+    },
+    {
+     "name": "Mallikarjun Kharge",
+     "wd": "Q6744197",
+     "party": "inc",
+     "ports": [
+      "Railways",
+      "Social Justice and Empowerment"
+     ],
+     "from": "2014-01-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Meira Kumar",
+     "wd": "Q467201",
+     "party": "inc",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "2009-05-28",
+     "to": "2009-05-31",
+     "note": ""
+    },
+    {
+     "name": "Mukul Wasnik",
+     "wd": "Q6933652",
+     "party": "inc",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2009-05-28",
+     "to": "2012-10-27",
+     "note": ""
+    },
+    {
+     "name": "Murli Deora",
+     "wd": "Q6938775",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Murli Deora",
+     "wd": "Q6938775",
+     "party": "inc",
+     "ports": [
+      "Corporate Affairs"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Pawan Kumar Bansal",
+     "wd": "Q13099372",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "2009-05-28",
+     "to": "2009-06-14",
+     "note": ""
+    },
+    {
+     "name": "Pawan Kumar Bansal",
+     "wd": "Q13099372",
+     "party": "inc",
+     "ports": [
+      "Water Resources",
+      "Parliamentary Affairs"
+     ],
+     "from": "2009-06-14",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Pawan Kumar Bansal",
+     "wd": "Q13099372",
+     "party": "inc",
+     "ports": [
+      "Parliamentary Affairs",
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Pawan Kumar Bansal",
+     "wd": "Q13099372",
+     "party": "inc",
+     "ports": [
+      "Water Resources",
+      "Parliamentary Affairs"
+     ],
+     "from": "2011-07-12",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Pawan Kumar Bansal",
+     "wd": "Q13099372",
+     "party": "inc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2012-10-28",
+     "to": "2013-05-11",
+     "note": "Resigned."
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "inc",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "inc",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "inc",
+     "ports": [
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Subodh Kant Sahay",
+     "wd": "Q7631751",
+     "party": "inc",
+     "ports": [
+      "Food Processing Industries"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Subodh Kant Sahay",
+     "wd": "Q7631751",
+     "party": "inc",
+     "ports": [
+      "Tourism"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-10-27",
+     "note": ""
+    },
+    {
+     "name": "Sushilkumar Shinde",
+     "wd": "Q3504490",
+     "party": "inc",
+     "ports": [
+      "Power"
+     ],
+     "from": "2009-05-28",
+     "to": "2012-07-31",
+     "note": ""
+    },
+    {
+     "name": "Sushilkumar Shinde",
+     "wd": "Q3504490",
+     "party": "inc",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "2012-07-31",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs",
+      "Civil Aviation"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-12-18",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs"
+     ],
+     "from": "2011-12-18",
+     "to": "2012-08-10",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs",
+      "Science and Technology",
+      "Earth Sciences",
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2012-08-10",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Vayalar Ravi",
+     "wd": "Q755828",
+     "party": "inc",
+     "ports": [
+      "Overseas Indian Affairs"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "ports": [
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2011-07-12",
+     "to": "2012-06-26",
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "ports": [
+      "Science and Technology",
+      "Earth Sciences",
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2012-06-26",
+     "to": "2012-08-10",
+     "note": ""
+    },
+    {
+     "name": "Vilasrao Deshmukh",
+     "wd": "Q982817",
+     "party": "inc",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2012-08-10",
+     "to": "2012-08-14",
+     "note": "Died in office."
+    },
+    {
+     "name": "Virbhadra Singh",
+     "wd": "Q777478",
+     "party": "inc",
+     "ports": [
+      "Steel"
+     ],
+     "from": "2009-05-28",
+     "to": "2011-01-19",
+     "note": ""
+    },
+    {
+     "name": "Virbhadra Singh",
+     "wd": "Q777478",
+     "party": "inc",
+     "ports": [
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2011-01-19",
+     "to": "2012-06-26",
+     "note": "Resigned."
+    },
+    {
+     "name": "Praful Patel",
+     "wd": "Q3595186",
+     "party": "ncp",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2011-01-19",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Salman Khurshid",
+     "wd": "Q313515",
+     "party": "inc",
+     "ports": [
+      "Water Resources",
+      "Minority Affairs"
+     ],
+     "from": "2011-01-19",
+     "to": "2011-07-12",
+     "note": ""
+    },
+    {
+     "name": "Salman Khurshid",
+     "wd": "Q313515",
+     "party": "inc",
+     "ports": [
+      "Law and Justice",
+      "Minority Affairs"
+     ],
+     "from": "2011-07-12",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Salman Khurshid",
+     "wd": "Q313515",
+     "party": "inc",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Shriprakash Jaiswal",
+     "wd": "Q7504174",
+     "party": "inc",
+     "ports": [
+      "Coal"
+     ],
+     "from": "2011-01-19",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Beni Prasad Verma",
+     "wd": "Q4887907",
+     "party": "inc",
+     "ports": [
+      "Steel"
+     ],
+     "from": "2011-07-12",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Dinesh Trivedi",
+     "wd": "Q3525366",
+     "party": "aitc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2011-07-12",
+     "to": "2012-03-19",
+     "note": "Resigned."
+    },
+    {
+     "name": "Jairam Ramesh",
+     "wd": "Q907912",
+     "party": "inc",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2011-07-12",
+     "to": "2011-07-13",
+     "note": ""
+    },
+    {
+     "name": "Jairam Ramesh",
+     "wd": "Q907912",
+     "party": "inc",
+     "ports": [
+      "Rural Development",
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2011-07-13",
+     "to": "2012-10-28",
+     "note": ""
+    },
+    {
+     "name": "Jairam Ramesh",
+     "wd": "Q907912",
+     "party": "inc",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Kishore Chandra Deo",
+     "wd": "Q6416636",
+     "party": "inc",
+     "ports": [
+      "Panchayati Raj",
+      "Tribal Affairs"
+     ],
+     "from": "2011-07-12",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Ajit Singh",
+     "wd": "Q4699805",
+     "party": "rld",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "2011-12-18",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Mukul Roy",
+     "wd": "Q3346285",
+     "party": "aitc",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2012-03-20",
+     "to": "2012-09-22",
+     "note": ""
+    },
+    {
+     "name": "Ajay Maken",
+     "wd": "Q3595205",
+     "party": "inc",
+     "ports": [
+      "Housing and Urban Poverty Alleviation"
+     ],
+     "from": "2012-10-28",
+     "to": "2013-06-15",
+     "note": ""
+    },
+    {
+     "name": "Ashwani Kumar",
+     "wd": "Q4806165",
+     "party": "inc",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "2012-10-28",
+     "to": "2013-05-11",
+     "note": "Resigned."
+    },
+    {
+     "name": "Chandresh Kumari Katoch",
+     "wd": "Q5071486",
+     "party": "inc",
+     "ports": [
+      "Culture"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Dinsha Patel",
+     "wd": "Q5278713",
+     "party": "inc",
+     "ports": [
+      "Mines"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Harish Rawat",
+     "wd": "Q5657914",
+     "party": "inc",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-02-01",
+     "note": ""
+    },
+    {
+     "name": "K. Rahman Khan",
+     "wd": "Q13552853",
+     "party": "inc",
+     "ports": [
+      "Minority Affairs"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "M. M. Pallam Raju",
+     "wd": "Q755834",
+     "party": "inc",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "2012-10-28",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Girija Vyas",
+     "wd": "Q5564273",
+     "party": "inc",
+     "ports": [
+      "Housing and Urban Poverty Alleviation"
+     ],
+     "from": "2013-06-17",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Kavuri Samba Siva Rao",
+     "wd": "Q12419450",
+     "party": "inc",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2013-06-17",
+     "to": "2014-04-03",
+     "note": ""
+    },
+    {
+     "name": "Oscar Fernandes",
+     "wd": "Q1453956",
+     "party": "inc",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2013-06-17",
+     "to": "2013-12-15",
+     "note": ""
+    },
+    {
+     "name": "Oscar Fernandes",
+     "wd": "Q1453956",
+     "party": "inc",
+     "ports": [
+      "Road Transport and Highways",
+      "Labour and Employment"
+     ],
+     "from": "2013-12-15",
+     "to": "2014-05-26",
+     "note": ""
+    },
+    {
+     "name": "Sis Ram Ola",
+     "wd": "Q6024265",
+     "party": "inc",
+     "ports": [
+      "Labour and Employment"
+     ],
+     "from": "2013-06-17",
+     "to": "2013-12-15",
+     "note": "Died in office."
+    }
+   ],
+   "events": [
+    "The Right of Children to Free and Compulsory Education Act came into force on 1 April 2010.",
+    "The Trinamool Congress left the government in September 2012, and the DMK left in March 2013.",
+    "The National Food Security Act, the Lokpal and Lokayuktas Act and the Companies Act were passed in 2013, along with the new land acquisition law.",
+    "The Andhra Pradesh Reorganisation Act, 2014 provided for the creation of Telangana."
+   ],
+   "sources": [
+    {
+     "t": "Second Manmohan Singh ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Second_Manmohan_Singh_ministry"
+    }
+   ]
+  },
+  {
+   "id": "modi-1",
+   "name": "First Modi ministry",
+   "pm": {
+    "name": "Narendra Modi",
+    "wd": "Q1058"
+   },
+   "from": "2014-05-26",
+   "to": "2019-05-30",
+   "ls": 16,
+   "party": "bjp",
+   "partners": [
+    "ss",
+    "tdp",
+    "sad",
+    "ljp",
+    "rlsp",
+    "apnadal"
+   ],
+   "alliance": "NDA",
+   "kind": "majority",
+   "formed": "The BJP won 282 seats in 2014, the first single-party majority since 1984, and the NDA won 336. Modi was sworn in with 45 ministers on 26 May 2014.",
+   "ended": "The ministry completed its term. After the NDA won the 2019 election, Modi was sworn in for a second term on 30 May 2019.",
+   "cabinet": [
+    {
+     "name": "Narendra Modi",
+     "wd": "Q1058",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Anant Geete",
+     "wd": "Q4751428",
+     "party": "ss",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2014-05-26",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "Ananth Kumar",
+     "wd": "Q4751468",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2016-07-05",
+     "to": "2018-11-12",
+     "note": "Died in office."
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs",
+      "Defence"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-11-09",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs",
+      "Information and Broadcasting"
+     ],
+     "from": "2014-11-09",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs"
+     ],
+     "from": "2016-07-05",
+     "to": "2017-03-13",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs",
+      "Defence"
+     ],
+     "from": "2017-03-13",
+     "to": "2017-09-03",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs"
+     ],
+     "from": "2017-09-03",
+     "to": "2018-05-14",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2018-05-14",
+     "to": "2018-08-23",
+     "note": "Finance and Corporate Affairs temporarily with Piyush Goyal during medical leave."
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs"
+     ],
+     "from": "2018-08-23",
+     "to": "2019-01-23",
+     "note": ""
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Without portfolio"
+     ],
+     "from": "2019-01-23",
+     "to": "2019-02-15",
+     "note": "Finance and Corporate Affairs temporarily with Piyush Goyal during medical leave."
+    },
+    {
+     "name": "Arun Jaitley",
+     "wd": "Q3629480",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs"
+     ],
+     "from": "2019-02-15",
+     "to": "2019-05-30",
+     "note": "Finance held by Piyush Goyal during his medical leave (May to August 2018, January to February 2019)."
+    },
+    {
+     "name": "Ashok Gajapathi Raju",
+     "wd": "Q16887749",
+     "party": "tdp",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "2014-05-26",
+     "to": "2018-03-09",
+     "note": "Resigned when TDP withdrew its ministers."
+    },
+    {
+     "name": "D. V. Sadananda Gowda",
+     "wd": "Q1151446",
+     "party": "bjp",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-11-09",
+     "note": ""
+    },
+    {
+     "name": "D. V. Sadananda Gowda",
+     "wd": "Q1151446",
+     "party": "bjp",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "2014-11-09",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "D. V. Sadananda Gowda",
+     "wd": "Q1151446",
+     "party": "bjp",
+     "ports": [
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2016-07-05",
+     "to": "2018-11-13",
+     "note": ""
+    },
+    {
+     "name": "D. V. Sadananda Gowda",
+     "wd": "Q1151446",
+     "party": "bjp",
+     "ports": [
+      "Chemicals and Fertilizers",
+      "Statistics and Programme Implementation"
+     ],
+     "from": "2018-11-13",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Gopinath Munde",
+     "wd": "Q3633455",
+     "party": "bjp",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj",
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-06-03",
+     "note": "Died in office."
+    },
+    {
+     "name": "Harsh Vardhan",
+     "wd": "Q14647783",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-11-09",
+     "note": ""
+    },
+    {
+     "name": "Harsh Vardhan",
+     "wd": "Q14647783",
+     "party": "bjp",
+     "ports": [
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2014-11-09",
+     "to": "2017-05-18",
+     "note": ""
+    },
+    {
+     "name": "Harsh Vardhan",
+     "wd": "Q14647783",
+     "party": "bjp",
+     "ports": [
+      "Environment, Forest and Climate Change",
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2017-05-18",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Harsimrat Kaur Badal",
+     "wd": "Q16154549",
+     "party": "sad",
+     "ports": [
+      "Food Processing Industries"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Jual Oram",
+     "wd": "Q6298726",
+     "party": "bjp",
+     "ports": [
+      "Tribal Affairs"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Kalraj Mishra",
+     "wd": "Q6354410",
+     "party": "bjp",
+     "ports": [
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2014-05-26",
+     "to": "2017-09-03",
+     "note": ""
+    },
+    {
+     "name": "M. Venkaiah Naidu",
+     "wd": "Q3764667",
+     "party": "bjp",
+     "ports": [
+      "Urban Development",
+      "Housing and Urban Poverty Alleviation",
+      "Parliamentary Affairs"
+     ],
+     "from": "2014-05-26",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "M. Venkaiah Naidu",
+     "wd": "Q3764667",
+     "party": "bjp",
+     "ports": [
+      "Urban Development",
+      "Housing and Urban Poverty Alleviation",
+      "Information and Broadcasting"
+     ],
+     "from": "2016-07-05",
+     "to": "2017-07-06",
+     "note": ""
+    },
+    {
+     "name": "M. Venkaiah Naidu",
+     "wd": "Q3764667",
+     "party": "bjp",
+     "ports": [
+      "Housing and Urban Affairs",
+      "Information and Broadcasting"
+     ],
+     "from": "2017-07-06",
+     "to": "2017-07-17",
+     "note": "Resigned to contest the vice-presidential election."
+    },
+    {
+     "name": "Maneka Gandhi",
+     "wd": "Q2739159",
+     "party": "bjp",
+     "ports": [
+      "Women and Child Development"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Najma Heptulla",
+     "wd": "Q1963905",
+     "party": "bjp",
+     "ports": [
+      "Minority Affairs"
+     ],
+     "from": "2014-05-26",
+     "to": "2016-07-12",
+     "note": "Resigned."
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Mines",
+      "Steel",
+      "Labour and Employment"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-11-09",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Mines",
+      "Steel"
+     ],
+     "from": "2014-11-09",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj",
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2016-07-05",
+     "to": "2017-07-17",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Housing and Urban Affairs",
+      "Rural Development",
+      "Panchayati Raj",
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2017-07-17",
+     "to": "2017-09-03",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj",
+      "Mines"
+     ],
+     "from": "2017-09-03",
+     "to": "2018-11-13",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Rural Development",
+      "Panchayati Raj",
+      "Mines"
+     ],
+     "from": "2018-11-13",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways",
+      "Shipping"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-06-04",
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways",
+      "Shipping",
+      "Rural Development",
+      "Panchayati Raj",
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2014-06-04",
+     "to": "2014-11-09",
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways",
+      "Shipping"
+     ],
+     "from": "2014-11-09",
+     "to": "2017-09-03",
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways",
+      "Shipping",
+      "Water Resources, River Development and Ganga Rejuvenation"
+     ],
+     "from": "2017-09-03",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Radha Mohan Singh",
+     "wd": "Q7280187",
+     "party": "bjp",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "2014-05-26",
+     "to": "2015-08-27",
+     "note": ""
+    },
+    {
+     "name": "Radha Mohan Singh",
+     "wd": "Q7280187",
+     "party": "bjp",
+     "ports": [
+      "Agriculture and Farmers' Welfare"
+     ],
+     "from": "2015-08-27",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Rajnath Singh",
+     "wd": "Q3506475",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "ljp",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Ravi Shankar Prasad",
+     "wd": "Q3630922",
+     "party": "bjp",
+     "ports": [
+      "Communications and Information Technology",
+      "Law and Justice"
+     ],
+     "from": "2014-05-26",
+     "to": "2014-11-09",
+     "note": ""
+    },
+    {
+     "name": "Ravi Shankar Prasad",
+     "wd": "Q3630922",
+     "party": "bjp",
+     "ports": [
+      "Communications and Information Technology"
+     ],
+     "from": "2014-11-09",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "Ravi Shankar Prasad",
+     "wd": "Q3630922",
+     "party": "bjp",
+     "ports": [
+      "Electronics and Information Technology",
+      "Law and Justice"
+     ],
+     "from": "2016-07-05",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "2014-05-26",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2016-07-05",
+     "to": "2017-07-18",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Textiles",
+      "Information and Broadcasting"
+     ],
+     "from": "2017-07-18",
+     "to": "2018-05-14",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2018-05-14",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "External Affairs",
+      "Overseas Indian Affairs"
+     ],
+     "from": "2014-05-26",
+     "to": "2016-01-07",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2016-01-07",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Thawar Chand Gehlot",
+     "wd": "Q7711496",
+     "party": "bjp",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2014-05-26",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Uma Bharti",
+     "wd": "Q3109128",
+     "party": "bjp",
+     "ports": [
+      "Water Resources, River Development and Ganga Rejuvenation"
+     ],
+     "from": "2014-05-26",
+     "to": "2017-09-03",
+     "note": ""
+    },
+    {
+     "name": "Uma Bharti",
+     "wd": "Q3109128",
+     "party": "bjp",
+     "ports": [
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2017-09-03",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Birender Singh",
+     "wd": "Q5065890",
+     "party": "bjp",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj",
+      "Drinking Water and Sanitation"
+     ],
+     "from": "2014-11-09",
+     "to": "2016-07-05",
+     "note": ""
+    },
+    {
+     "name": "Birender Singh",
+     "wd": "Q5065890",
+     "party": "bjp",
+     "ports": [
+      "Steel"
+     ],
+     "from": "2016-07-05",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "J. P. Nadda",
+     "wd": "Q16193764",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "2014-11-09",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Manohar Parrikar",
+     "wd": "Q1391309",
+     "party": "bjp",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2014-11-09",
+     "to": "2017-03-13",
+     "note": "Left to become Chief Minister of Goa."
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "bjp",
+     "ports": [
+      "Railways"
+     ],
+     "from": "2014-11-09",
+     "to": "2017-09-03",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "bjp",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "2017-09-03",
+     "to": "2018-03-10",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "bjp",
+     "ports": [
+      "Civil Aviation",
+      "Commerce and Industry"
+     ],
+     "from": "2018-03-10",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Prakash Javadekar",
+     "wd": "Q7238178",
+     "party": "bjp",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "2016-07-05",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Dharmendra Pradhan",
+     "wd": "Q5269370",
+     "party": "bjp",
+     "ports": [
+      "Petroleum and Natural Gas",
+      "Skill Development and Entrepreneurship"
+     ],
+     "from": "2017-09-03",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Mukhtar Abbas Naqvi",
+     "wd": "Q6933491",
+     "party": "bjp",
+     "ports": [
+      "Minority Affairs"
+     ],
+     "from": "2017-09-03",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Nirmala Sitharaman",
+     "wd": "Q7040049",
+     "party": "bjp",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2017-09-03",
+     "to": "2019-05-30",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Railways",
+      "Coal"
+     ],
+     "from": "2017-09-03",
+     "to": "2018-05-14",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs",
+      "Railways",
+      "Coal"
+     ],
+     "from": "2018-05-14",
+     "to": "2018-08-23",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Railways",
+      "Coal"
+     ],
+     "from": "2018-08-23",
+     "to": "2019-01-23",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs",
+      "Railways",
+      "Coal"
+     ],
+     "from": "2019-01-23",
+     "to": "2019-02-15",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Railways",
+      "Coal"
+     ],
+     "from": "2019-02-15",
+     "to": "2019-05-30",
+     "note": ""
+    }
+   ],
+   "events": [
+    "The Planning Commission was replaced by NITI Aayog on 1 January 2015.",
+    "Rs 500 and Rs 1,000 banknotes were demonetised on 8 November 2016.",
+    "The 101st Amendment (2016) provided for the Goods and Services Tax, which came into force on 1 July 2017.",
+    "The TDP left the government in March 2018, and a no-confidence motion was defeated on 20 July 2018.",
+    "The 103rd Amendment (January 2019) provided for reservation for economically weaker sections."
+   ],
+   "sources": [
+    {
+     "t": "First Modi ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/First_Modi_ministry"
+    },
+    {
+     "t": "PIB release on the Council of Ministers",
+     "u": "https://pib.gov.in/newsite/printrelease.aspx?relid=170476"
+    },
+    {
+     "t": "National Portal of India: Council of Ministers",
+     "u": "https://www.india.gov.in/my-government/whos-who/council-ministers"
+    }
+   ]
+  },
+  {
+   "id": "modi-2",
+   "name": "Second Modi ministry",
+   "pm": {
+    "name": "Narendra Modi",
+    "wd": "Q1058"
+   },
+   "from": "2019-05-30",
+   "to": "2024-06-09",
+   "ls": 17,
+   "party": "bjp",
+   "partners": [
+    "ss",
+    "sad",
+    "ljp",
+    "rljp",
+    "jdu",
+    "apnadal",
+    "rpia"
+   ],
+   "alliance": "NDA",
+   "kind": "majority",
+   "formed": "The BJP won 303 seats in 2019 and the NDA won 353. Modi was sworn in with 57 ministers on 30 May 2019.",
+   "ended": "The ministry completed its term. After the 2024 election, Modi was sworn in for a third term on 9 June 2024.",
+   "cabinet": [
+    {
+     "name": "Narendra Modi",
+     "wd": "Q1058",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "2019-05-30",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Amit Shah",
+     "wd": "Q4746875",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Amit Shah",
+     "wd": "Q4746875",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs",
+      "Cooperation"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Arjun Munda",
+     "wd": "Q3520052",
+     "party": "bjp",
+     "ports": [
+      "Tribal Affairs"
+     ],
+     "from": "2019-05-30",
+     "to": "2023-12-07",
+     "note": ""
+    },
+    {
+     "name": "Arjun Munda",
+     "wd": "Q3520052",
+     "party": "bjp",
+     "ports": [
+      "Agriculture and Farmers' Welfare",
+      "Tribal Affairs"
+     ],
+     "from": "2023-12-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Arvind Sawant",
+     "wd": "Q16890500",
+     "party": "ss",
+     "ports": [
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2019-05-30",
+     "to": "2019-11-12",
+     "note": "Resigned when Shiv Sena left the NDA."
+    },
+    {
+     "name": "D. V. Sadananda Gowda",
+     "wd": "Q1151446",
+     "party": "bjp",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Dharmendra Pradhan",
+     "wd": "Q5269370",
+     "party": "bjp",
+     "ports": [
+      "Petroleum and Natural Gas",
+      "Steel"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Dharmendra Pradhan",
+     "wd": "Q5269370",
+     "party": "bjp",
+     "ports": [
+      "Education",
+      "Skill Development and Entrepreneurship"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Gajendra Singh Shekhawat",
+     "wd": "Q16914124",
+     "party": "bjp",
+     "ports": [
+      "Jal Shakti"
+     ],
+     "from": "2019-05-30",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Giriraj Singh",
+     "wd": "Q16736894",
+     "party": "bjp",
+     "ports": [
+      "Fisheries, Animal Husbandry and Dairying"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Giriraj Singh",
+     "wd": "Q16736894",
+     "party": "bjp",
+     "ports": [
+      "Rural Development",
+      "Panchayati Raj"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Harsh Vardhan",
+     "wd": "Q14647783",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare",
+      "Science and Technology",
+      "Earth Sciences"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Harsimrat Kaur Badal",
+     "wd": "Q16154549",
+     "party": "sad",
+     "ports": [
+      "Food Processing Industries"
+     ],
+     "from": "2019-05-30",
+     "to": "2020-09-18",
+     "note": "Resigned over the farm bills."
+    },
+    {
+     "name": "Mahendra Nath Pandey",
+     "wd": "Q16902198",
+     "party": "bjp",
+     "ports": [
+      "Skill Development and Entrepreneurship"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Mahendra Nath Pandey",
+     "wd": "Q16902198",
+     "party": "bjp",
+     "ports": [
+      "Heavy Industries"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Mukhtar Abbas Naqvi",
+     "wd": "Q6933491",
+     "party": "bjp",
+     "ports": [
+      "Minority Affairs"
+     ],
+     "from": "2019-05-30",
+     "to": "2022-07-06",
+     "note": "Resigned at the end of his Rajya Sabha term."
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Agriculture and Farmers' Welfare",
+      "Rural Development",
+      "Panchayati Raj"
+     ],
+     "from": "2019-05-30",
+     "to": "2020-09-18",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Agriculture and Farmers' Welfare",
+      "Rural Development",
+      "Panchayati Raj",
+      "Food Processing Industries"
+     ],
+     "from": "2020-09-18",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Narendra Singh Tomar",
+     "wd": "Q6965799",
+     "party": "bjp",
+     "ports": [
+      "Agriculture and Farmers' Welfare"
+     ],
+     "from": "2021-07-07",
+     "to": "2023-12-07",
+     "note": "Resigned after election to the Madhya Pradesh Legislative Assembly."
+    },
+    {
+     "name": "Nirmala Sitharaman",
+     "wd": "Q7040049",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs"
+     ],
+     "from": "2019-05-30",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways",
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Railways",
+      "Commerce and Industry"
+     ],
+     "from": "2019-05-30",
+     "to": "2020-10-09",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution",
+      "Railways",
+      "Commerce and Industry"
+     ],
+     "from": "2020-10-09",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution",
+      "Textiles",
+      "Commerce and Industry"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Prakash Javadekar",
+     "wd": "Q7238178",
+     "party": "bjp",
+     "ports": [
+      "Environment, Forest and Climate Change",
+      "Information and Broadcasting"
+     ],
+     "from": "2019-05-30",
+     "to": "2019-11-12",
+     "note": ""
+    },
+    {
+     "name": "Prakash Javadekar",
+     "wd": "Q7238178",
+     "party": "bjp",
+     "ports": [
+      "Environment, Forest and Climate Change",
+      "Information and Broadcasting",
+      "Heavy Industries and Public Enterprises"
+     ],
+     "from": "2019-11-12",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Pralhad Joshi",
+     "wd": "Q7238224",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Coal",
+      "Mines"
+     ],
+     "from": "2019-05-30",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Rajnath Singh",
+     "wd": "Q3506475",
+     "party": "bjp",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2019-05-30",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "ljp",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution"
+     ],
+     "from": "2019-05-30",
+     "to": "2020-10-08",
+     "note": "Died in office."
+    },
+    {
+     "name": "Ramesh Pokhriyal Nishank",
+     "wd": "Q3522405",
+     "party": "bjp",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "2019-05-30",
+     "to": "2020-07-29",
+     "note": ""
+    },
+    {
+     "name": "Ramesh Pokhriyal Nishank",
+     "wd": "Q3522405",
+     "party": "bjp",
+     "ports": [
+      "Education"
+     ],
+     "from": "2020-07-29",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Ravi Shankar Prasad",
+     "wd": "Q3630922",
+     "party": "bjp",
+     "ports": [
+      "Law and Justice",
+      "Communications",
+      "Electronics and Information Technology"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "S. Jaishankar",
+     "wd": "Q16186720",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2019-05-30",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Women and Child Development",
+      "Textiles"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Women and Child Development"
+     ],
+     "from": "2021-07-07",
+     "to": "2022-07-06",
+     "note": ""
+    },
+    {
+     "name": "Smriti Irani",
+     "wd": "Q7546539",
+     "party": "bjp",
+     "ports": [
+      "Women and Child Development",
+      "Minority Affairs"
+     ],
+     "from": "2022-07-06",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Thawar Chand Gehlot",
+     "wd": "Q7711496",
+     "party": "bjp",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2019-05-30",
+     "to": "2021-07-07",
+     "note": "Left to become Governor of Karnataka."
+    },
+    {
+     "name": "Anurag Thakur",
+     "wd": "Q4777895",
+     "party": "bjp",
+     "ports": [
+      "Information and Broadcasting",
+      "Youth Affairs and Sports"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Ashwini Vaishnaw",
+     "wd": "Q75184694",
+     "party": "bjp",
+     "ports": [
+      "Communications",
+      "Electronics and Information Technology",
+      "Railways"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Bhupender Yadav",
+     "wd": "Q16208337",
+     "party": "bjp",
+     "ports": [
+      "Environment, Forest and Climate Change",
+      "Labour and Employment"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "G. Kishan Reddy",
+     "wd": "Q5512319",
+     "party": "bjp",
+     "ports": [
+      "Development of North Eastern Region",
+      "Culture",
+      "Tourism"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Hardeep Singh Puri",
+     "wd": "Q5655835",
+     "party": "bjp",
+     "ports": [
+      "Petroleum and Natural Gas",
+      "Housing and Urban Affairs"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Jyotiraditya Scindia",
+     "wd": "Q16213761",
+     "party": "bjp",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "2021-07-07",
+     "to": "2022-07-06",
+     "note": ""
+    },
+    {
+     "name": "Jyotiraditya Scindia",
+     "wd": "Q16213761",
+     "party": "bjp",
+     "ports": [
+      "Steel",
+      "Civil Aviation"
+     ],
+     "from": "2022-07-06",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Kiren Rijiju",
+     "wd": "Q6415053",
+     "party": "bjp",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "2021-07-07",
+     "to": "2023-05-18",
+     "note": ""
+    },
+    {
+     "name": "Kiren Rijiju",
+     "wd": "Q6415053",
+     "party": "bjp",
+     "ports": [
+      "Earth Sciences"
+     ],
+     "from": "2023-05-18",
+     "to": "2024-03-20",
+     "note": ""
+    },
+    {
+     "name": "Kiren Rijiju",
+     "wd": "Q6415053",
+     "party": "bjp",
+     "ports": [
+      "Food Processing Industries",
+      "Earth Sciences"
+     ],
+     "from": "2024-03-20",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Mansukh Mandaviya",
+     "wd": "Q21170728",
+     "party": "bjp",
+     "ports": [
+      "Chemicals and Fertilizers",
+      "Health and Family Welfare"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Narayan Rane",
+     "wd": "Q3631470",
+     "party": "bjp",
+     "ports": [
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Parshottam Rupala",
+     "wd": "Q7140070",
+     "party": "bjp",
+     "ports": [
+      "Fisheries, Animal Husbandry and Dairying"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Pashupati Kumar Paras",
+     "wd": "Q28227517",
+     "party": "rljp",
+     "ports": [
+      "Food Processing Industries"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-03-19",
+     "note": "Resigned."
+    },
+    {
+     "name": "R. C. P. Singh",
+     "wd": "Q18720206",
+     "party": "jdu",
+     "ports": [
+      "Steel"
+     ],
+     "from": "2021-07-07",
+     "to": "2022-07-06",
+     "note": "Resigned at the end of his Rajya Sabha term."
+    },
+    {
+     "name": "R. K. Singh",
+     "wd": "Q16185592",
+     "party": "bjp",
+     "ports": [
+      "Power",
+      "New and Renewable Energy"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Sarbananda Sonowal",
+     "wd": "Q7423486",
+     "party": "bjp",
+     "ports": [
+      "AYUSH",
+      "Ports, Shipping and Waterways"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    },
+    {
+     "name": "Virendra Kumar Khatik",
+     "wd": "Q7933694",
+     "party": "bjp",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2021-07-07",
+     "to": "2024-06-09",
+     "note": ""
+    }
+   ],
+   "events": [
+    "The special status of Jammu and Kashmir under Article 370 ended in August 2019, and the state was reorganised into two union territories.",
+    "The Citizenship (Amendment) Act was passed in December 2019.",
+    "A nationwide COVID-19 lockdown began on 25 March 2020.",
+    "Three farm laws were passed in September 2020 and repealed in November 2021.",
+    "In the reshuffle of 7 July 2021, 15 Cabinet ministers and 28 Ministers of State were sworn in and a Ministry of Cooperation was created.",
+    "The 106th Amendment (September 2023) reserved one-third of Lok Sabha and assembly seats for women, and three new criminal codes were enacted in December 2023."
+   ],
+   "sources": [
+    {
+     "t": "Second Modi ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Second_Modi_ministry"
+    },
+    {
+     "t": "Organiser: 15 Cabinet Ministers inducted (7 July 2021)",
+     "u": "https://organiser.org/2021/07/07/138418/bharat/narendra-modi-led-union-council-of-ministers-expands-with-induction-of-15-cabinet-ministers/"
+    }
+   ]
+  },
+  {
+   "id": "modi-3",
+   "name": "Third Modi ministry",
+   "pm": {
+    "name": "Narendra Modi",
+    "wd": "Q1058"
+   },
+   "from": "2024-06-09",
+   "to": null,
+   "ls": 18,
+   "party": "bjp",
+   "partners": [
+    "tdp",
+    "jdu",
+    "ss",
+    "ljprv",
+    "jds",
+    "ham",
+    "rld",
+    "ncp",
+    "apnadal",
+    "rpia"
+   ],
+   "alliance": "NDA",
+   "kind": "coalition",
+   "formed": "The BJP won 240 seats in 2024 and lost its single-party majority, while the NDA won 293. Modi was sworn in with 71 ministers on 9 June 2024, and portfolios were allotted on 10 June.",
+   "ended": "",
+   "cabinet": [
+    {
+     "name": "Narendra Modi",
+     "wd": "Q1058",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister",
+      "Personnel, Public Grievances and Pensions",
+      "Atomic Energy",
+      "Space"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Amit Shah",
+     "wd": "Q4746875",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs",
+      "Cooperation"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Annpurna Devi",
+     "wd": "Q64010478",
+     "party": "bjp",
+     "ports": [
+      "Women and Child Development"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Ashwini Vaishnaw",
+     "wd": "Q75184694",
+     "party": "bjp",
+     "ports": [
+      "Railways",
+      "Information and Broadcasting",
+      "Electronics and Information Technology"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Bhupender Yadav",
+     "wd": "Q16208337",
+     "party": "bjp",
+     "ports": [
+      "Environment, Forest and Climate Change"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "C. R. Patil",
+     "wd": "Q5071367",
+     "party": "bjp",
+     "ports": [
+      "Jal Shakti"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Chirag Paswan",
+     "wd": "Q16728004",
+     "party": "ljprv",
+     "ports": [
+      "Food Processing Industries"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Dharmendra Pradhan",
+     "wd": "Q5269370",
+     "party": "bjp",
+     "ports": [
+      "Education"
+     ],
+     "from": "2024-06-09",
+     "to": "2026-07-25",
+     "note": "Resigned amid protests over the NEET-UG 2026 paper leak; Pralhad Joshi given additional charge of Education."
+    },
+    {
+     "name": "G. Kishan Reddy",
+     "wd": "Q5512319",
+     "party": "bjp",
+     "ports": [
+      "Coal",
+      "Mines"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Gajendra Singh Shekhawat",
+     "wd": "Q16914124",
+     "party": "bjp",
+     "ports": [
+      "Culture",
+      "Tourism"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Giriraj Singh",
+     "wd": "Q16736894",
+     "party": "bjp",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "H. D. Kumaraswamy",
+     "wd": "Q251790",
+     "party": "jds",
+     "ports": [
+      "Heavy Industries",
+      "Steel"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Hardeep Singh Puri",
+     "wd": "Q5655835",
+     "party": "bjp",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "J. P. Nadda",
+     "wd": "Q16193764",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare",
+      "Chemicals and Fertilizers"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Jitan Ram Manjhi",
+     "wd": "Q16910976",
+     "party": "ham",
+     "ports": [
+      "Micro, Small and Medium Enterprises"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Jual Oram",
+     "wd": "Q6298726",
+     "party": "bjp",
+     "ports": [
+      "Tribal Affairs"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Jyotiraditya Scindia",
+     "wd": "Q16213761",
+     "party": "bjp",
+     "ports": [
+      "Communications",
+      "Development of North Eastern Region"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Kinjarapu Rammohan Naidu",
+     "wd": "Q16901223",
+     "party": "tdp",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Kiren Rijiju",
+     "wd": "Q6415053",
+     "party": "bjp",
+     "ports": [
+      "Parliamentary Affairs",
+      "Minority Affairs"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Manohar Lal Khattar",
+     "wd": "Q18336221",
+     "party": "bjp",
+     "ports": [
+      "Power",
+      "Housing and Urban Affairs"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Mansukh Mandaviya",
+     "wd": "Q21170728",
+     "party": "bjp",
+     "ports": [
+      "Labour and Employment",
+      "Youth Affairs and Sports"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Nirmala Sitharaman",
+     "wd": "Q7040049",
+     "party": "bjp",
+     "ports": [
+      "Finance",
+      "Corporate Affairs"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Nitin Gadkari",
+     "wd": "Q3504520",
+     "party": "bjp",
+     "ports": [
+      "Road Transport and Highways"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Piyush Goyal",
+     "wd": "Q7199798",
+     "party": "bjp",
+     "ports": [
+      "Commerce and Industry"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Pralhad Joshi",
+     "wd": "Q7238224",
+     "party": "bjp",
+     "ports": [
+      "Consumer Affairs, Food and Public Distribution",
+      "New and Renewable Energy"
+     ],
+     "from": "2024-06-09",
+     "to": "2026-07-25",
+     "note": ""
+    },
+    {
+     "name": "Pralhad Joshi",
+     "wd": "Q7238224",
+     "party": "bjp",
+     "ports": [
+      "Education",
+      "Consumer Affairs, Food and Public Distribution",
+      "New and Renewable Energy"
+     ],
+     "from": "2026-07-25",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Rajiv Ranjan Singh (Lalan Singh)",
+     "wd": "Q7286245",
+     "party": "jdu",
+     "ports": [
+      "Panchayati Raj",
+      "Fisheries, Animal Husbandry and Dairying"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Rajnath Singh",
+     "wd": "Q3506475",
+     "party": "bjp",
+     "ports": [
+      "Defence"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "S. Jaishankar",
+     "wd": "Q16186720",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Sarbananda Sonowal",
+     "wd": "Q7423486",
+     "party": "bjp",
+     "ports": [
+      "Ports, Shipping and Waterways"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Shivraj Singh Chouhan",
+     "wd": "Q3180602",
+     "party": "bjp",
+     "ports": [
+      "Agriculture and Farmers' Welfare",
+      "Rural Development"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    },
+    {
+     "name": "Virendra Kumar Khatik",
+     "wd": "Q7933694",
+     "party": "bjp",
+     "ports": [
+      "Social Justice and Empowerment"
+     ],
+     "from": "2024-06-09",
+     "to": null,
+     "note": ""
+    }
+   ],
+   "events": [
+    "The Waqf (Amendment) Act, 2025 was passed in April 2025.",
+    "After the Pahalgam attack of 22 April 2025, India carried out strikes on 7 May 2025 under the name Operation Sindoor.",
+    "On 30 April 2025 the Cabinet Committee on Political Affairs decided to include caste enumeration in the next census.",
+    "Revised GST rates took effect on 22 September 2025.",
+    "Dharmendra Pradhan resigned as Education Minister on 25 July 2026 amid protests over the NEET-UG 2026 paper leak, and Pralhad Joshi was given additional charge.",
+    "Three Ministers of State left office in 2026: George Kurian (June), Ravneet Singh Bittu (June) and L. Murugan (13 October). No Cabinet reshuffle had taken place as of early December 2026."
+   ],
+   "sources": [
+    {
+     "t": "The Hindu: full list of portfolios (June 2024)",
+     "u": "https://www.thehindu.com/elections/lok-sabha/full-list-of-portfolio-of-council-of-ministers-modi-government/article68274098.ece"
+    },
+    {
+     "t": "All India Radio News: Education Minister Dharmendra Pradhan resigns (25 July 2026)",
+     "u": "https://newsonair.gov.in/education-minister-dharmendra-pradhan-resigns/"
+    },
+    {
+     "t": "Deccan Herald: Pralhad Joshi appointed Education Minister",
+     "u": "https://deccanherald.com/india/pralhad-joshi-appointed-as-education-minister-after-pradhan-resigns-from-post-4087388"
+    },
+    {
+     "t": "Third Modi ministry (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/Third_Modi_ministry"
+    }
+   ]
+  }
+ ],
+ "elections": [
+  {
+   "n": 12,
+   "name": "1998 general election",
+   "from": "1998-02-16",
+   "to": "1998-02-28",
+   "seats": 543,
+   "turnout": 61.97,
+   "results": [
+    {
+     "party": "bjp",
+     "seats": 182
+    },
+    {
+     "party": "inc",
+     "seats": 141
+    },
+    {
+     "party": "cpim",
+     "seats": 32
+    },
+    {
+     "party": "sp",
+     "seats": 20
+    },
+    {
+     "party": "aiadmk",
+     "seats": 18
+    },
+    {
+     "party": "rjd",
+     "seats": 17
+    },
+    {
+     "party": "ind",
+     "seats": 6
+    }
+   ],
+   "alliances": [],
+   "note": "No party or pre-poll alliance won a majority; the BJP and its allies formed a government with outside support from the TDP.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "1998 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/1998_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "name": "1999 general election",
+   "from": "1999-09-05",
+   "to": "1999-10-03",
+   "seats": 543,
+   "turnout": 59.99,
+   "results": [
+    {
+     "party": "bjp",
+     "seats": 182
+    },
+    {
+     "party": "inc",
+     "seats": 114
+    },
+    {
+     "party": "cpim",
+     "seats": 33
+    },
+    {
+     "party": "tdp",
+     "seats": 29
+    },
+    {
+     "party": "sp",
+     "seats": 26
+    },
+    {
+     "party": "jdu",
+     "seats": 21
+    },
+    {
+     "party": "ind",
+     "seats": 6
+    }
+   ],
+   "alliances": [
+    {
+     "name": "NDA (including the TDP)",
+     "seats": 299
+    }
+   ],
+   "note": "Called after the Vajpayee government lost a confidence vote in April 1999; the NDA won a majority.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "1999 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/1999_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "name": "2004 general election",
+   "from": "2004-04-20",
+   "to": "2004-05-10",
+   "seats": 543,
+   "turnout": 58.07,
+   "results": [
+    {
+     "party": "inc",
+     "seats": 145
+    },
+    {
+     "party": "bjp",
+     "seats": 138
+    },
+    {
+     "party": "cpim",
+     "seats": 43
+    },
+    {
+     "party": "sp",
+     "seats": 36
+    },
+    {
+     "party": "rjd",
+     "seats": 24
+    },
+    {
+     "party": "bsp",
+     "seats": 19
+    },
+    {
+     "party": "ind",
+     "seats": 5
+    }
+   ],
+   "alliances": [
+    {
+     "name": "UPA",
+     "seats": 218
+    },
+    {
+     "name": "NDA",
+     "seats": 181
+    },
+    {
+     "name": "Left Front",
+     "seats": 59
+    }
+   ],
+   "note": "Held after an early dissolution; the Congress-led UPA formed the government with outside support from the Left.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "2004 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/2004_Indian_general_election"
+    },
+    {
+     "t": "ECI: General Election 2004 statistical report",
+     "u": "https://old.eci.gov.in/files/file/4126-general-election-2004-vol-i-ii-iii/"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "name": "2009 general election",
+   "from": "2009-04-16",
+   "to": "2009-05-13",
+   "seats": 543,
+   "turnout": 58.21,
+   "results": [
+    {
+     "party": "inc",
+     "seats": 206
+    },
+    {
+     "party": "bjp",
+     "seats": 116
+    },
+    {
+     "party": "sp",
+     "seats": 23
+    },
+    {
+     "party": "bsp",
+     "seats": 21
+    },
+    {
+     "party": "jdu",
+     "seats": 20
+    },
+    {
+     "party": "aitc",
+     "seats": 19
+    },
+    {
+     "party": "ind",
+     "seats": 9
+    }
+   ],
+   "alliances": [
+    {
+     "name": "UPA",
+     "seats": 262
+    },
+    {
+     "name": "NDA",
+     "seats": 159
+    }
+   ],
+   "note": "The UPA was returned to power, and the Congress won the most seats of any party since 1991.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "2009 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/2009_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "name": "2014 general election",
+   "from": "2014-04-07",
+   "to": "2014-05-12",
+   "seats": 543,
+   "turnout": 66.44,
+   "results": [
+    {
+     "party": "bjp",
+     "seats": 282
+    },
+    {
+     "party": "inc",
+     "seats": 44
+    },
+    {
+     "party": "aiadmk",
+     "seats": 37
+    },
+    {
+     "party": "aitc",
+     "seats": 34
+    },
+    {
+     "party": "bjd",
+     "seats": 20
+    },
+    {
+     "party": "ss",
+     "seats": 18
+    },
+    {
+     "party": "ind",
+     "seats": 3
+    }
+   ],
+   "alliances": [
+    {
+     "name": "NDA",
+     "seats": 336
+    },
+    {
+     "name": "UPA",
+     "seats": 60
+    }
+   ],
+   "note": "The BJP won the first single-party majority since 1984, and the Congress fell to 44 seats.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "2014 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/2014_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "name": "2019 general election",
+   "from": "2019-04-11",
+   "to": "2019-05-19",
+   "seats": 543,
+   "turnout": 67.4,
+   "results": [
+    {
+     "party": "bjp",
+     "seats": 303
+    },
+    {
+     "party": "inc",
+     "seats": 52
+    },
+    {
+     "party": "dmk",
+     "seats": 24
+    },
+    {
+     "party": "aitc",
+     "seats": 22
+    },
+    {
+     "party": "ysrcp",
+     "seats": 22
+    },
+    {
+     "party": "ss",
+     "seats": 18
+    },
+    {
+     "party": "ind",
+     "seats": 4
+    }
+   ],
+   "alliances": [
+    {
+     "name": "NDA",
+     "seats": 353
+    },
+    {
+     "name": "UPA",
+     "seats": 91
+    }
+   ],
+   "note": "The BJP increased its majority. The Vellore poll was postponed to 5 August 2019, and the DMK total includes that seat.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "2019 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/2019_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "name": "2024 general election",
+   "from": "2024-04-19",
+   "to": "2024-06-01",
+   "seats": 543,
+   "turnout": 65.79,
+   "results": [
+    {
+     "party": "bjp",
+     "seats": 240
+    },
+    {
+     "party": "inc",
+     "seats": 99
+    },
+    {
+     "party": "sp",
+     "seats": 37
+    },
+    {
+     "party": "aitc",
+     "seats": 29
+    },
+    {
+     "party": "dmk",
+     "seats": 22
+    },
+    {
+     "party": "tdp",
+     "seats": 16
+    },
+    {
+     "party": "ind",
+     "seats": 7
+    }
+   ],
+   "alliances": [
+    {
+     "name": "NDA",
+     "seats": 293
+    },
+    {
+     "name": "INDIA",
+     "seats": 234
+    }
+   ],
+   "note": "The BJP lost its single-party majority but the NDA won 293 seats; results were declared on 4 June 2024. The BJP had already won Surat unopposed before polling.",
+   "sources": [
+    {
+     "t": "Election Commission of India: statistical reports",
+     "u": "https://www.eci.gov.in/statistical-reports"
+    },
+    {
+     "t": "2024 Indian general election (Wikipedia, cross-check)",
+     "u": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+    }
+   ]
+  }
+ ],
+ "newParties": {
+  "samata": "Samata Party",
+  "lokshakti": "Lok Shakti",
+  "trc": "Tamizhaga Rajiv Congress",
+  "pmk": "Pattali Makkal Katchi",
+  "mdmk": "Marumalarchi Dravida Munnetra Kazhagam",
+  "hvp": "Haryana Vikas Party",
+  "rld": "Rashtriya Lok Dal",
+  "ljp": "Lok Janshakti Party",
+  "iuml": "Indian Union Muslim League",
+  "rlsp": "Rashtriya Lok Samta Party",
+  "apnadal": "Apna Dal (Soneylal)",
+  "rljp": "Rashtriya Lok Janshakti Party",
+  "rpia": "Republican Party of India (Athawale)",
+  "ham": "Hindustani Awam Morcha (Secular)",
+  "ljprv": "Lok Janshakti Party (Ram Vilas)"
+ },
+ "unverified": [
+  "The Cabinet lists were compiled from Wikipedia ministry tables (checked against news and biography pages) and still need checking against the Lok Sabha Secretariat \"Council of Ministers\" volumes and Cabinet Secretariat or PIB notifications. Many one- or two-day additional-charge periods come from these tables.",
+  "For Ministers sworn in at the start of a ministry, the \"from\" date is the swearing-in date; portfolios were usually allotted the next day.",
+  "vajpayee-2: the dates Sushma Swaraj gave up Communications and I&B (10 or 11 October 1998) differ by a day between sources.",
+  "vajpayee-3: the Agriculture dates for Nitish Kumar, the PM and Sundar Lal Patwa were corrected to 2000 (the table said 2001), based on Nitish Kumar's March 2000 spell as Bihar CM. This needs checking.",
+  "vajpayee-3: Arun Jaitley's elevation to Cabinet rank (7 November 2000, Law, Justice and Company Affairs) was added from memory. Whether he also held Shipping at Cabinet rank from November 2000 to September 2001 could not be confirmed, so it is left out.",
+  "vajpayee-3: the parties of George Fernandes and Nitish Kumar (Samata Party versus JD(U), 1999–2003) and Ram Jethmalani (shown as independent; one source says BJP) are uncertain.",
+  "vajpayee-3: the Cabinet rank of Subodh Mohite, Vikram Verma, Kariya Munda, Uma Bharti (2000–03) and Ved Prakash Goyal rests on Wikipedia biography infoboxes only.",
+  "manmohan-1: the Cabinet rank of Santosh Mohan Dev, Prem Chand Gupta and Kapil Sibal from 29 January 2006 (MoS (IC) before that) rests on Wikipedia only.",
+  "modi-1: the Wikipedia table mixed in Ministers of State (independent charge). They were removed by hand: Piyush Goyal, Nirmala Sitharaman and Dharmendra Pradhan before 3 September 2017, Prakash Javadekar before 5 July 2016, Mukhtar Abbas Naqvi before 3 September 2017, plus Puri, Dattatreya, Gangwar, Rao Inderjit Singh, V. K. Singh, Rathore, Anil Madhav Dave, Jitendra Singh, Rudy and Giriraj Singh. Ram Vilas Paswan (Consumer Affairs, missing from the table) was added.",
+  "Alliance totals for the 1998 election (about 252 for the BJP and allies) vary by source and are left out. The 1999 NDA figure of 299 includes the TDP's 29.",
+  "2024 turnout is ECI's final figure of 65.79%; some sources give 66.1%, which includes postal ballots.",
+  "modi-3: news searches found no Cabinet reshuffle between June 2024 and about 19 November 2026 (there was speculation in November 2026). Nothing was checked for 20 November to 4 December 2026.",
+  "The partner lists include parties formally in the alliance at any point during the ministry, not only those with Cabinet posts. Exact join and exit dates are not recorded."
+ ]
+}

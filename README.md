@@ -26,6 +26,7 @@ Then open http://localhost:8765. You need the local server because the data file
 | Landmark judgments (68) | `#/cases`, `#/case/kesavananda-bharati` | `data/judgments.js` |
 | Article graph | `#/graph`, `#/graph?focus=356`, `#/graph?theme=emergency` | `data/xrefs.js` plus themes and cases |
 | Laws: 848 central Acts and 79 key-Act explainers | `#/laws`, `#/laws?art=3`, `#/law/rti-2005` | `data/laws.js` |
+| Governments since 1947: Union governments, Cabinets, elections, every State's Chief Ministers and Governors, President's Rule | `#/govt`, `#/govt/ministry/nehru-1`, `#/govt/state/punjab`, `#/govt/person/Q1149`, `#/govt/date?d=1975-06-25` | `data/govt.js`, `js/govt.js` |
 
 ## Provenance
 
@@ -52,7 +53,7 @@ node tools/build_xref.js .
 
 ## Design
 
-- **Navigation:** always visible, never collapsed into a menu button. It sits under the header in labelled groups: Start (Home), Learn (Your rights, Journeys, Visuals), Read (Parts, Schedules, Themes, Laws), History (Origins, Influences, Amendments, Judgments) and Explore (Graph, Time machine). On phones it is a swipeable strip that keeps the current section in view, and search opens as a full-width row from the search icon.
+- **Navigation:** always visible, never collapsed into a menu button. It sits under the header in labelled groups: Start (Home), Learn (Your rights, Journeys, Visuals), Read (Parts, Schedules, Themes, Laws), History (Origins, Influences, Amendments, Judgments, Governments) and Explore (Graph, Time machine). On phones it is a swipeable strip that keeps the current section in view, and search opens as a full-width row from the search icon.
 - **Themes:** **Tricolour** (the default: saffron, white, India green and Ashoka-chakra navy, with the saffron and green deepened for readable text), **Light** and **Dark**, chosen with the switch in the header. The choice is remembered per browser; first-time visitors whose device is set to dark mode get Dark.
 - **Index pages** (Home, Parts, Themes, Schedules, Your rights) use grouped one-line rows rather than card grids: two columns on wide screens, one on phones.
 - **Styles:** `css/style.css` holds the base styles and `css/redesign.css` holds the layout and phone rules.
@@ -136,6 +137,20 @@ Readers can select text in any "In plain language" card and highlight it (four c
 - **79 key Acts explained** (`#/law/<id>`), in 13 groups from criminal justice to federalism: what the Act does, why it matters for the Constitution, key provisions, major changes up to 2026, court rulings, and links to Articles, judgments and rights scenarios. Article, judgment and rights pages link back to them. Fact-checked in November 2026; these change often (for example MGNREGA's replacement in July 2026 and the 2026 Tribunals Reforms Act).
 - **Not covered:** State Acts, rules, regulations and bylaws (there are many thousands); the page points to India Code and the Gazettes.
 - **Rebuild:** the hand-made inputs (key-Act explainers `key*.json`, per-Act subject and basis `out*.jsonl`, and `groups.json`) are kept in `tools/laws-src/`. Edit those, download the India Code search pages (the DSpace API, 100 Acts per page) into the same folder, then run `python -I tools/build_laws.py tools/laws-src data/laws.js`. The script's docstring describes the inputs.
+
+## Governments since 1947
+
+`#/govt` shows who has governed India and its States since independence.
+
+- **Timeline:** Presidents, Prime Ministers and Lok Sabhas, with elections, major events and the 1975–77 Emergency, plus one row per State showing its Chief Ministers in party colours and President's Rule hatched. Zoom with − / Fit / +; click any point to open that date.
+- **Union governments** (28, from the first Nehru government to the third Modi government): how each came to power and ended, its Cabinet-rank ministers with portfolios and dates, the election behind it, and the amendments, key laws and judgments of its time.
+- **States** (28 States and 8 Union territories): formation, earlier units (e.g. Bombay State, PEPSU, Madras), every Chief Minister and Governor / Lieutenant Governor, and each period of President's Rule with its reason and legal basis.
+- **People:** every office a person held, keyed by Wikidata id.
+- **On a date:** the President, Vice President, Prime Minister, Speaker, the Cabinet that day and every State's government.
+
+Data: compiled in December 2026 from Lok Sabha, Cabinet Secretariat, Election Commission and Rashtrapati Bhavan records where reachable, Wikipedia lists and Wikidata (cross-checked), and news reports for 2025–26 changes. Cabinet lists rest mostly on Wikipedia's ministry tables checked against other sources; the research files list about 100 points that could not be confirmed. Party labels: all Congress periods led by Indira Gandhi after 1969 are shown as INC; Congress (O) is separate.
+
+- **Rebuild:** the research files are in `tools/govt-src/` (`union1–4.json`, `states1–4.json`, `parties-seed.json`) with corrections in `fixes.json`. Run `python -I tools/build_govt.py tools/govt-src data/govt.js`; it prints a consistency report (overlapping terms, gaps between governments, unknown ids).
 
 ## Origins (Constituent Assembly)
 

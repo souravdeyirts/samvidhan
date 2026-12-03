@@ -382,7 +382,7 @@ a.hl.on { background: color-mix(in srgb, var(--accent) 22%, transparent); outlin
 .nav-sec { padding: 0 8px; }
 .nav-sec-h { padding-left: 10px; padding-right: 10px; }
 /* screens narrower than the full menu: groups wrap onto a second row instead of running off the edge */
-@media (min-width: 761px) and (max-width: 1240px) {
+@media (min-width: 761px) and (max-width: 1420px) {
   .mainnav { flex-wrap: wrap; row-gap: 4px; overflow: visible; }
   .nav-sec { border-left: 0; padding: 0 14px 0 0; position: relative; }
   .nav-sec + .nav-sec::before { content: ""; position: absolute; left: -8px; top: 4px; bottom: 4px; border-left: 1px solid var(--line); }
@@ -444,3 +444,91 @@ a.hl.on { background: color-mix(in srgb, var(--accent) 22%, transparent); outlin
 
 /* report-an-error link at the foot of content pages */
 .report-err { margin: 36px 0 0; padding-top: 14px; border-top: 1px dashed var(--line); }
+
+/* ---------------------------------------------------------------- governments */
+:root { --gv-p1: #8f97c9; --gv-p2: #b8bee3; --gv-gg: #c9b48f; }
+:root[data-theme="dark"] { --gv-p1: #4a5290; --gv-p2: #353b6e; --gv-gg: #6d5f45; }
+.pchip { --pc: #999; display: inline-block; font-size: 11px; font-weight: 700; line-height: 1; padding: 3px 6px; border-radius: 6px; color: #fff; background: var(--pc); letter-spacing: .02em; vertical-align: 1px; text-shadow: 0 0 2px rgba(0,0,0,.35); }
+.pchip.pr { background: repeating-linear-gradient(45deg, var(--surface-2) 0 3px, var(--muted) 3px 5px); color: var(--ink); text-shadow: none; }
+.pchip.emerg { background: rgba(185, 28, 28, .18); width: 18px; }
+.gv-date { margin: 16px 0; }
+.gv-date label { display: block; margin-bottom: 8px; }
+.gv-date .hr-row { max-width: 360px; }
+.gv-quick { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.gv-tl-card { padding: 14px 16px; margin: 16px 0; }
+.gv-tl-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.gv-tl-head h2 { margin: 0; font-size: 19px; }
+.gv-zoom button { font: inherit; min-width: 36px; height: 30px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; cursor: pointer; margin-left: 4px; }
+.gv-zoom button:hover { border-color: var(--accent); color: var(--accent); }
+.gv-tl { position: relative; margin-top: 10px; }
+.gv-tl-labels { position: absolute; left: 0; top: 0; width: 150px; bottom: 0; }
+.gv-tl-labels > div { position: absolute; left: 0; right: 8px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); display: flex; align-items: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gv-tl-labels > div.st { font-weight: 500; font-size: 11.5px; }
+.gv-tl-labels a { color: inherit; text-decoration: none; }
+.gv-tl-labels a:hover { color: var(--accent); text-decoration: underline; }
+.gv-tl-labels .gv-tl-mk { font-weight: 500; color: var(--muted); font-size: 11px; }
+.gv-tl-labels .gv-tl-sh { text-transform: uppercase; letter-spacing: .05em; font-size: 11px; color: var(--muted); }
+.gv-tl-scroll { position: absolute; left: 150px; right: 0; top: 0; bottom: 0; overflow-x: auto; overflow-y: hidden; }
+.gv-tl-scroll svg { display: block; cursor: crosshair; }
+.gv-tl-scroll svg a rect:hover { stroke: var(--ink); stroke-width: 1.5; }
+.gv-tl-scroll rect.coal { stroke: rgba(255,255,255,.8); stroke-dasharray: 3 2; stroke-width: 1; }
+.gv-tl-lab { font-size: 10.5px; font-weight: 600; fill: #fff; pointer-events: none; paint-order: stroke; stroke: rgba(0,0,0,.25); stroke-width: 2px; }
+.gv-grid { stroke: var(--line); stroke-width: 1; }
+.gv-grid.major { stroke: var(--muted); stroke-opacity: .35; }
+.gv-ax { font-size: 10.5px; fill: var(--muted); }
+.gv-emerg { fill: rgba(185, 28, 28, .10); pointer-events: none; }
+.gv-ev { fill: var(--navy); }
+.gv-cursor { stroke: var(--accent); stroke-width: 1.5; pointer-events: none; }
+.gv-tip { position: absolute; top: 0; font-size: 12px; background: var(--ink); color: var(--surface); padding: 3px 8px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
+.gv-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 12.5px; color: var(--ink-2); }
+.gv-mlist { border-top: 1px solid var(--line); }
+.gv-mrow { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; padding: 10px 6px 10px 10px; border-bottom: 1px solid var(--line); border-left: 4px solid var(--pc); text-decoration: none; color: var(--ink); align-items: center; }
+.gv-mrow:hover { background: var(--surface-2); }
+.gv-my { font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gv-mm .small { display: block; }
+.gv-mp { display: flex; gap: 4px; align-items: center; }
+.gv-elist { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; margin-top: 10px; }
+.gv-erow { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--surface); }
+.gv-eh { margin-bottom: 6px; }
+.gv-seats { position: relative; display: flex; height: 16px; border-radius: 4px; overflow: hidden; background: var(--surface-2); }
+.gv-seats span { background: var(--pc); min-width: 1px; }
+.gv-seats span.rest { background: var(--line); }
+.gv-seats i { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--ink); }
+.gv-seatkey { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 6px 0 2px; font-size: 12.5px; }
+.gv-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-top: 10px; }
+.gv-tile { --pc: var(--line); display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid var(--line); border-left: 5px solid var(--pc); border-radius: 8px; background: var(--surface); text-decoration: none; color: var(--ink); font-size: 13px; }
+.gv-tile b { font-size: 13.5px; }
+.gv-tile span { color: var(--ink-2); }
+a.gv-tile:hover { background: var(--surface-2); }
+.gv-tile.off { opacity: .55; border-left-style: dashed; }
+.gv-two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.gv-ol { padding-left: 22px; margin: 8px 0; }
+.gv-ol li { margin: 3px 0; }
+.gv-cab { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 14px; }
+.gv-cab th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); border-bottom: 2px solid var(--line); padding: 6px 8px; }
+.gv-cab td { border-bottom: 1px solid var(--line); padding: 7px 8px; vertical-align: top; }
+.gv-cab tr.pm td { background: var(--accent-soft); }
+.gv-elcard { margin: 12px 0; padding: 12px 14px; }
+.gv-elcard h3 { margin: 0 0 8px; font-size: 15px; }
+.gv-strip { position: relative; height: 22px; border-radius: 5px; background: var(--surface-2); overflow: hidden; margin: 8px 0 2px; }
+.gv-strip > * { position: absolute; top: 0; bottom: 0; }
+.gv-strip a:hover { outline: 2px solid var(--ink); z-index: 1; }
+.gv-strip .pr { background: repeating-linear-gradient(45deg, var(--surface-2) 0 3px, var(--muted) 3px 5px); }
+.gv-strip-ax { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 10px; }
+.gv-gov summary { cursor: pointer; color: var(--accent); margin: 6px 0; }
+.gv-offs time { font-variant-numeric: tabular-nums; }
+.gv-date-inline { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 14px; }
+.gv-date-inline button, .gv-date-inline input { font: inherit; height: 34px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 0 10px; }
+.gv-date-inline button { cursor: pointer; }
+.gv-date-inline button:hover { border-color: var(--accent); color: var(--accent); }
+.gv-now { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin: 10px 0 6px; }
+.gv-now .card { margin: 0; padding: 12px 14px; }
+.gv-cabgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 16px; margin: 8px 0; }
+.gv-events li { margin: 6px 0; }
+@media (max-width: 760px) {
+  .gv-two { grid-template-columns: 1fr; }
+  .gv-tl-labels { width: 96px; }
+  .gv-tl-scroll { left: 96px; }
+  .gv-tiles { grid-template-columns: 1fr 1fr; }
+  .gv-elist { grid-template-columns: 1fr; }
+}

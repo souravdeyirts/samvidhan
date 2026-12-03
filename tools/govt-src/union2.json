@@ -1,0 +1,4575 @@
+{
+ "ministries": [
+  {
+   "id": "desai",
+   "name": "Desai ministry",
+   "pm": {
+    "name": "Morarji Desai",
+    "wd": "Q218661"
+   },
+   "from": "1977-03-24",
+   "to": "1979-07-28",
+   "ls": 6,
+   "party": "janata",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Janata Party, formed by opposition parties after the Emergency was relaxed, won a Lok Sabha majority in March 1977 with its candidates fighting on the Bharatiya Lok Dal symbol. Morarji Desai was chosen as leader over Charan Singh and Jagjivan Ram and sworn in on 24 March 1977, the first Prime Minister not from the Congress.",
+   "ended": "Defections by followers of Charan Singh and Raj Narain cost the government its majority, and Desai resigned on 15 July 1979 while a no-confidence motion was pending. He stayed in office until Charan Singh was sworn in on 28 July 1979.",
+   "cabinet": [
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "janata",
+     "ports": [
+      "Prime Minister"
+     ],
+     "from": "1977-03-24",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "janata",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1977-03-24",
+     "to": "1977-08-14",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Morarji Desai",
+     "wd": "Q218661",
+     "party": "janata",
+     "ports": [
+      "Home Affairs",
+      "Health and Family Welfare"
+     ],
+     "from": "1978-07-01",
+     "to": "1979-01-24",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Charan Singh",
+     "wd": "Q319824",
+     "party": "janata",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1977-03-26",
+     "to": "1978-07-01",
+     "note": "Left the Cabinet in July 1978"
+    },
+    {
+     "name": "Charan Singh",
+     "wd": "Q319824",
+     "party": "janata",
+     "ports": [
+      "Deputy Prime Minister",
+      "Finance"
+     ],
+     "from": "1979-01-24",
+     "to": "1979-07-16",
+     "note": "Resigned"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "janata",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1977-03-28",
+     "to": "1979-07-28",
+     "note": "His Congress for Democracy merged into the Janata Party in May 1977"
+    },
+    {
+     "name": "Jagjivan Ram",
+     "wd": "Q1471625",
+     "party": "janata",
+     "ports": [
+      "Deputy Prime Minister"
+     ],
+     "from": "1979-01-24",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "janata",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "L. K. Advani",
+     "wd": "Q468324",
+     "party": "janata",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "H. M. Patel",
+     "wd": "Q5657287",
+     "party": "janata",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-01-24",
+     "note": ""
+    },
+    {
+     "name": "H. M. Patel",
+     "wd": "Q5657287",
+     "party": "janata",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1979-01-24",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Pratap Chandra Chunder",
+     "wd": "Q2033836",
+     "party": "janata",
+     "ports": [
+      "Education, Social Welfare and Culture"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Madhu Dandavate",
+     "wd": "Q339715",
+     "party": "janata",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Mohan Dharia",
+     "wd": "Q6893532",
+     "party": "janata",
+     "ports": [
+      "Commerce",
+      "Civil Supplies and Cooperation"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "P. Ramachandran",
+     "wd": "Q7117487",
+     "party": "janata",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Shanti Bhushan",
+     "wd": "Q3520878",
+     "party": "janata",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Sikander Bakht",
+     "wd": "Q3629904",
+     "party": "janata",
+     "ports": [
+      "Works and Housing",
+      "Supply and Rehabilitation"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Ravindra Varma",
+     "wd": "Q7296742",
+     "party": "janata",
+     "ports": [
+      "Parliamentary Affairs",
+      "Labour"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Biju Patnaik",
+     "wd": "Q3526595",
+     "party": "janata",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-15",
+     "note": "Resigned"
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "janata",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1977-03-26",
+     "to": "1977-07-06",
+     "note": ""
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "janata",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1977-07-06",
+     "to": "1979-07-15",
+     "note": "Resigned"
+    },
+    {
+     "name": "Brij Lal Verma",
+     "party": "janata",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1977-03-28",
+     "to": "1977-07-06",
+     "note": ""
+    },
+    {
+     "name": "Brij Lal Verma",
+     "party": "janata",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1977-07-06",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Purushottam Kaushik",
+     "wd": "Q19895533",
+     "party": "janata",
+     "ports": [
+      "Tourism and Civil Aviation"
+     ],
+     "from": "1977-03-26",
+     "to": "1979-07-15",
+     "note": "Resigned"
+    },
+    {
+     "name": "Parkash Singh Badal",
+     "wd": "Q1686500",
+     "party": "sad",
+     "ports": [
+      "Agriculture and Irrigation"
+     ],
+     "from": "1977-03-28",
+     "to": "1977-06-17",
+     "note": "Left to become Chief Minister of Punjab"
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "party": "sad",
+     "ports": [
+      "Agriculture and Irrigation"
+     ],
+     "from": "1977-06-18",
+     "to": "1979-07-28",
+     "note": ""
+    },
+    {
+     "name": "Raj Narain",
+     "wd": "Q7285331",
+     "party": "janata",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1977-03-28",
+     "to": "1978-07-01",
+     "note": "Left the Cabinet in July 1978"
+    },
+    {
+     "name": "Hemwati Nandan Bahuguna",
+     "wd": "Q5712859",
+     "party": "janata",
+     "ports": [
+      "Petroleum, Chemicals and Fertilizers"
+     ],
+     "from": "1977-03-28",
+     "to": "1979-07-15",
+     "note": "Resigned"
+    },
+    {
+     "name": "Rabi Ray",
+     "wd": "Q6064863",
+     "party": "janata",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1979-01-25",
+     "to": "1979-07-15",
+     "note": "Resigned"
+    }
+   ],
+   "events": [
+    "Nine Congress-ruled State governments were dismissed in April 1977 and fresh Assembly elections were held in June 1977.",
+    "The Shah Commission was appointed in May 1977 to inquire into excesses during the Emergency.",
+    "Bank notes of 1,000, 5,000 and 10,000 rupees were demonetised in January 1978.",
+    "The Constitution (Forty-fourth Amendment) Act, 1978 reversed many changes made by the 42nd Amendment and removed the right to property from the fundamental rights.",
+    "The Second Backward Classes Commission, chaired by B. P. Mandal, was set up in January 1979."
+   ],
+   "sources": [
+    {
+     "t": "Morarji Desai ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Desai_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "charan-singh",
+   "name": "Charan Singh ministry",
+   "pm": {
+    "name": "Charan Singh",
+    "wd": "Q319824"
+   },
+   "from": "1979-07-28",
+   "to": "1980-01-14",
+   "ls": 6,
+   "party": "jps",
+   "partners": [
+    "incu",
+    "aiadmk"
+   ],
+   "kind": "minority",
+   "formed": "After Desai's resignation, President N. Sanjiva Reddy invited Charan Singh, leader of the breakaway Janata Party (Secular), who formed a government with the Congress (Urs) and with outside support promised by the Congress (Indira). He was sworn in on 28 July 1979 and asked to prove his majority by 20 August.",
+   "ended": "The Congress (Indira) withdrew its support and Charan Singh resigned on 20 August 1979 without facing the Lok Sabha, which was dissolved on 22 August 1979. He continued as caretaker Prime Minister until Indira Gandhi was sworn in after the January 1980 election.",
+   "cabinet": [
+    {
+     "name": "Charan Singh",
+     "wd": "Q319824",
+     "party": "jps",
+     "ports": [
+      "Prime Minister"
+     ],
+     "from": "1979-07-28",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Charan Singh",
+     "wd": "Q319824",
+     "party": "jps",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1979-10-19",
+     "to": "1980-01-14",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Y. B. Chavan",
+     "wd": "Q1764541",
+     "party": "incu",
+     "ports": [
+      "Deputy Prime Minister",
+      "Home Affairs"
+     ],
+     "from": "1979-07-28",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Shyam Nandan Prasad Mishra",
+     "wd": "Q288528",
+     "party": "jps",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1979-07-28",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Hemwati Nandan Bahuguna",
+     "wd": "Q5712859",
+     "party": "jps",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1979-07-28",
+     "to": "1979-10-19",
+     "note": "Resigned"
+    },
+    {
+     "name": "C. Subramaniam",
+     "wd": "Q982295",
+     "party": "incu",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Brahm Prakash",
+     "wd": "Q5088068",
+     "party": "jps",
+     "ports": [
+      "Agriculture and Irrigation"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Purushottam Kaushik",
+     "wd": "Q19895533",
+     "party": "jps",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Rabi Ray",
+     "wd": "Q6064863",
+     "party": "jps",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1979-07-28",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Ram Kinkar",
+     "wd": "Q59655859",
+     "party": "jps",
+     "ports": [
+      "Works and Housing",
+      "Supply and Rehabilitation"
+     ],
+     "from": "1979-07-28",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "H. R. Khanna",
+     "wd": "Q5650645",
+     "party": "none",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1979-07-30",
+     "to": "1979-08-03",
+     "note": "Resigned"
+    },
+    {
+     "name": "Shyam Nath Kacker",
+     "wd": "Q110322150",
+     "party": "jps",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1979-08-03",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Hitendra Desai",
+     "party": "jps",
+     "ports": [
+      "Commerce",
+      "Civil Supplies"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Biju Patnaik",
+     "wd": "Q3526595",
+     "party": "jps",
+     "ports": [
+      "Steel, Mines and Coal"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Mohammad Shafi Qureshi",
+     "wd": "Q6892413",
+     "party": "jps",
+     "ports": [
+      "Tourism and Civil Aviation"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Fazlur Rahman",
+     "party": "jps",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "party": "incu",
+     "ports": [
+      "Education, Social Welfare and Culture"
+     ],
+     "from": "1979-07-30",
+     "to": "1979-08-19",
+     "note": ""
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "party": "incu",
+     "ports": [
+      "Education and Culture"
+     ],
+     "from": "1979-08-19",
+     "to": "1980-01-14",
+     "note": "Social Welfare became a separate ministry"
+    },
+    {
+     "name": "T. A. Pai",
+     "wd": "Q7668113",
+     "party": "incu",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "T. A. Pai",
+     "wd": "Q7668113",
+     "party": "incu",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1979-11-27",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "K. C. Pant",
+     "wd": "Q3595472",
+     "party": "incu",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1979-07-30",
+     "to": "1980-01-14",
+     "note": ""
+    },
+    {
+     "name": "Kasu Brahmananda Reddy",
+     "wd": "Q3764086",
+     "party": "incu",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1979-07-30",
+     "to": "1979-11-27",
+     "note": ""
+    },
+    {
+     "name": "Sathiavani Muthu",
+     "wd": "Q5149885",
+     "party": "aiadmk",
+     "ports": [
+      "Social Welfare"
+     ],
+     "from": "1979-08-19",
+     "to": "1979-12-23",
+     "note": ""
+    },
+    {
+     "name": "Aravinda Bala Pajanor",
+     "wd": "Q108168769",
+     "party": "aiadmk",
+     "ports": [
+      "Petroleum, Chemicals and Fertilizers"
+     ],
+     "from": "1979-08-19",
+     "to": "1979-12-23",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Charan Singh is the only Prime Minister who never faced the Lok Sabha while in office.",
+    "The 6th Lok Sabha was dissolved on 22 August 1979, well before the end of its term.",
+    "Two AIADMK members joined the Cabinet in August 1979 and left in December 1979.",
+    "A mid-term general election was held on 3 and 6 January 1980."
+   ],
+   "sources": [
+    {
+     "t": "Charan Singh ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charan_Singh_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "indira-4",
+   "name": "Fourth Indira Gandhi ministry",
+   "pm": {
+    "name": "Indira Gandhi",
+    "wd": "Q1149"
+   },
+   "from": "1980-01-14",
+   "to": "1984-10-31",
+   "ls": 7,
+   "party": "inci",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress (Indira) won 353 of the 529 seats polled in the January 1980 mid-term election, and Indira Gandhi was sworn in as Prime Minister for the fourth time on 14 January 1980.",
+   "ended": "Indira Gandhi was assassinated by two of her bodyguards on 31 October 1984. Rajiv Gandhi was sworn in as Prime Minister the same evening.",
+   "cabinet": [
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inci",
+     "ports": [
+      "Prime Minister",
+      "Atomic Energy"
+     ],
+     "from": "1980-01-14",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1980-01-14",
+     "to": "1982-01-15",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Indira Gandhi",
+     "wd": "Q1149",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1984-07-19",
+     "to": "1984-10-31",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "R. Venkataraman",
+     "wd": "Q297950",
+     "party": "inci",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1980-01-14",
+     "to": "1982-01-15",
+     "note": ""
+    },
+    {
+     "name": "R. Venkataraman",
+     "wd": "Q297950",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1982-01-15",
+     "to": "1984-08-02",
+     "note": "Left after being elected Vice-President"
+    },
+    {
+     "name": "R. Venkataraman",
+     "wd": "Q297950",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1982-06-22",
+     "to": "1982-09-02",
+     "note": "Additional charge"
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1980-01-14",
+     "to": "1984-07-19",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1984-07-19",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Zail Singh",
+     "wd": "Q334851",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1980-01-14",
+     "to": "1982-06-22",
+     "note": "Resigned to contest the presidential election"
+    },
+    {
+     "name": "Prakash Chandra Sethi",
+     "wd": "Q7238171",
+     "party": "inci",
+     "ports": [
+      "Works and Housing"
+     ],
+     "from": "1980-01-14",
+     "to": "1980-10-19",
+     "note": ""
+    },
+    {
+     "name": "Prakash Chandra Sethi",
+     "wd": "Q7238171",
+     "party": "inci",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1980-10-19",
+     "to": "1982-01-15",
+     "note": ""
+    },
+    {
+     "name": "Prakash Chandra Sethi",
+     "wd": "Q7238171",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1982-01-15",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "Prakash Chandra Sethi",
+     "wd": "Q7238171",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1982-09-02",
+     "to": "1984-07-19",
+     "note": ""
+    },
+    {
+     "name": "Prakash Chandra Sethi",
+     "wd": "Q7238171",
+     "party": "inci",
+     "ports": [
+      "Irrigation"
+     ],
+     "from": "1984-08-02",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inci",
+     "ports": [
+      "Commerce",
+      "Steel and Mines"
+     ],
+     "from": "1980-01-16",
+     "to": "1982-01-15",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inci",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1982-01-15",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inci",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1984-09-07",
+     "to": "1984-10-31",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Rao Birendra Singh",
+     "wd": "Q2657838",
+     "party": "inci",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1980-01-14",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Rao Birendra Singh",
+     "wd": "Q2657838",
+     "party": "inci",
+     "ports": [
+      "Rural Reconstruction (Rural Development from 1982)"
+     ],
+     "from": "1980-01-20",
+     "to": "1983-01-29",
+     "note": ""
+    },
+    {
+     "name": "Rao Birendra Singh",
+     "wd": "Q2657838",
+     "party": "inci",
+     "ports": [
+      "Civil Supplies"
+     ],
+     "from": "1981-03-19",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Education and Culture",
+      "Health and Family Welfare"
+     ],
+     "from": "1980-01-16",
+     "to": "1980-10-19",
+     "note": ""
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Education and Culture"
+     ],
+     "from": "1980-10-19",
+     "to": "1981-08-08",
+     "note": ""
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Planning"
+     ],
+     "from": "1981-08-08",
+     "to": "1984-07-19",
+     "note": ""
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1984-08-02",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "A. B. A. Ghani Khan Choudhury",
+     "wd": "Q4647540",
+     "party": "inci",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1980-01-14",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "A. B. A. Ghani Khan Choudhury",
+     "wd": "Q4647540",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1982-09-02",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1980-01-14",
+     "to": "1982-01-15",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1982-01-15",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1982-09-02",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Kedar Pandey",
+     "wd": "Q6382534",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1980-11-12",
+     "to": "1982-01-15",
+     "note": ""
+    },
+    {
+     "name": "Kedar Pandey",
+     "wd": "Q6382534",
+     "party": "inci",
+     "ports": [
+      "Irrigation"
+     ],
+     "from": "1982-01-15",
+     "to": "1983-01-29",
+     "note": ""
+    },
+    {
+     "name": "Vasant Sathe",
+     "wd": "Q7916339",
+     "party": "inci",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1980-01-14",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "Vasant Sathe",
+     "wd": "Q7916339",
+     "party": "inci",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1982-09-02",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Jagannath Kaushal",
+     "wd": "Q17403863",
+     "party": "inci",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1982-01-15",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Kamalapati Tripathi",
+     "wd": "Q6355661",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1980-01-14",
+     "to": "1980-11-12",
+     "note": ""
+    },
+    {
+     "name": "Anant Prasad Sharma",
+     "wd": "Q16012160",
+     "party": "inci",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1980-01-14",
+     "to": "1980-10-19",
+     "note": ""
+    },
+    {
+     "name": "Anant Prasad Sharma",
+     "wd": "Q16012160",
+     "party": "inci",
+     "ports": [
+      "Tourism and Civil Aviation"
+     ],
+     "from": "1980-06-08",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "Anant Prasad Sharma",
+     "wd": "Q16012160",
+     "party": "inci",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1982-09-02",
+     "to": "1983-02-14",
+     "note": ""
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inci",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1980-03-07",
+     "to": "1980-10-19",
+     "note": ""
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inci",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1980-10-19",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inci",
+     "ports": [
+      "Labour and Rehabilitation"
+     ],
+     "from": "1982-09-02",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "C. M. Stephen",
+     "wd": "Q5006698",
+     "party": "inci",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1980-03-03",
+     "to": "1982-09-02",
+     "note": ""
+    },
+    {
+     "name": "C. M. Stephen",
+     "wd": "Q5006698",
+     "party": "inci",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1982-09-02",
+     "to": "1983-02-02",
+     "note": ""
+    },
+    {
+     "name": "Kotla Vijaya Bhaskara Reddy",
+     "wd": "Q3763961",
+     "party": "inci",
+     "ports": [
+      "Shipping and Transport"
+     ],
+     "from": "1983-02-02",
+     "to": "1984-09-07",
+     "note": ""
+    },
+    {
+     "name": "Kotla Vijaya Bhaskara Reddy",
+     "wd": "Q3763961",
+     "party": "inci",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1984-09-07",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "Janaki Ballabh Patnaik",
+     "wd": "Q1896096",
+     "party": "inci",
+     "ports": [
+      "Tourism and Civil Aviation",
+      "Labour"
+     ],
+     "from": "1980-01-14",
+     "to": "1980-06-08",
+     "note": "Left to become Chief Minister of Odisha"
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1980-01-14",
+     "to": "1983-01-29",
+     "note": ""
+    },
+    {
+     "name": "Bhishma Narain Singh",
+     "wd": "Q4901829",
+     "party": "inci",
+     "ports": [
+      "Works and Housing"
+     ],
+     "from": "1980-10-19",
+     "to": "1983-01-29",
+     "note": ""
+    },
+    {
+     "name": "Buta Singh",
+     "wd": "Q7423687",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs",
+      "Works and Housing",
+      "Supply and Sports"
+     ],
+     "from": "1983-01-29",
+     "to": "1984-10-31",
+     "note": ""
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "Planning"
+     ],
+     "from": "1980-06-08",
+     "to": "1981-08-08",
+     "note": ""
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1980-10-19",
+     "to": "1982-01-15",
+     "note": ""
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1981-08-08",
+     "to": "1984-08-03",
+     "note": "Left to become Chief Minister of Uttar Pradesh"
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1982-01-15",
+     "to": "1983-02-14",
+     "note": ""
+    },
+    {
+     "name": "V. P. Singh",
+     "wd": "Q315338",
+     "party": "inci",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1983-01-29",
+     "to": "1984-09-07",
+     "note": ""
+    },
+    {
+     "name": "Vidya Charan Shukla",
+     "wd": "Q7928167",
+     "party": "inci",
+     "ports": [
+      "Civil Supplies"
+     ],
+     "from": "1980-06-08",
+     "to": "1981-03-19",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Six more private banks were nationalised in April 1980.",
+    "The National Security Act was enacted in 1980.",
+    "The Sarkaria Commission on Centre–State relations was set up in 1983.",
+    "New Delhi hosted the Ninth Asian Games in November–December 1982.",
+    "The Army carried out Operation Blue Star at the Golden Temple, Amritsar, in June 1984."
+   ],
+   "sources": [
+    {
+     "t": "Fourth Indira Gandhi ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Fourth_Indira_Gandhi_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "rajiv-1",
+   "name": "First Rajiv Gandhi ministry",
+   "pm": {
+    "name": "Rajiv Gandhi",
+    "wd": "Q4593"
+   },
+   "from": "1984-10-31",
+   "to": "1984-12-31",
+   "ls": 7,
+   "party": "inci",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "Chosen by the Congress after Indira Gandhi's assassination, Rajiv Gandhi was sworn in by President Zail Singh on the evening of 31 October 1984 with a few senior ministers; the rest of the Cabinet was sworn in on 4 November.",
+   "ended": "On his advice the 7th Lok Sabha was dissolved and a general election held in December 1984. After the Congress won, a new ministry was sworn in on 31 December 1984.",
+   "cabinet": [
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "Prime Minister",
+      "External Affairs"
+     ],
+     "from": "1984-10-31",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inci",
+     "ports": [
+      "Finance",
+      "Commerce and Supply"
+     ],
+     "from": "1984-10-31",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1984-10-31",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Planning"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1984-10-31",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Buta Singh",
+     "wd": "Q7423687",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs",
+      "Works and Housing",
+      "Sports"
+     ],
+     "from": "1984-10-31",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1984-10-31",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inci",
+     "ports": [
+      "Labour and Rehabilitation",
+      "Shipping and Transport"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Kotla Vijaya Bhaskara Reddy",
+     "wd": "Q3763961",
+     "party": "inci",
+     "ports": [
+      "Industry and Company Affairs"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Jagannath Kaushal",
+     "wd": "Q17403863",
+     "party": "inci",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Rao Birendra Singh",
+     "wd": "Q2657838",
+     "party": "inci",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "A. B. A. Ghani Khan Choudhury",
+     "wd": "Q4647540",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Mohsina Kidwai",
+     "wd": "Q6894504",
+     "party": "inci",
+     "ports": [
+      "Rural Development"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    },
+    {
+     "name": "Vasant Sathe",
+     "wd": "Q7916339",
+     "party": "inci",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1984-11-04",
+     "to": "1984-12-31",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Violence against Sikhs in Delhi and elsewhere followed the assassination in early November 1984.",
+    "A gas leak at the Union Carbide plant in Bhopal on the night of 2–3 December 1984 killed thousands of people.",
+    "The 7th Lok Sabha was dissolved and a general election held on 24, 27 and 28 December 1984."
+   ],
+   "sources": [
+    {
+     "t": "First Rajiv Gandhi ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/First_Rajiv_Gandhi_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "rajiv-2",
+   "name": "Second Rajiv Gandhi ministry",
+   "pm": {
+    "name": "Rajiv Gandhi",
+    "wd": "Q4593"
+   },
+   "from": "1984-12-31",
+   "to": "1989-12-02",
+   "ls": 8,
+   "party": "inci",
+   "partners": [],
+   "kind": "single-party majority",
+   "formed": "The Congress won 404 of the 514 seats polled in December 1984 (414 after the 1985 polls in Punjab and Assam), and Rajiv Gandhi's new ministry was sworn in on 31 December 1984.",
+   "ended": "The Congress lost its majority in the November 1989 election, though it remained the largest party. Rajiv Gandhi resigned and V. P. Singh was sworn in on 2 December 1989.",
+   "cabinet": [
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "Prime Minister"
+     ],
+     "from": "1984-12-31",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1984-12-31",
+     "to": "1986-10-22",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1985-09-25",
+     "to": "1987-01-24",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1987-01-24",
+     "to": "1987-07-25",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "wd": "Q4593",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1987-07-25",
+     "to": "1988-06-25",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1984-12-31",
+     "to": "1986-03-12",
+     "note": "Left to become Chief Minister of Maharashtra"
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1985-09-25",
+     "to": "1988-06-25",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1986-03-12",
+     "to": "1986-05-12",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1986-06-24",
+     "to": "1988-02-14",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "V. P. Singh",
+     "wd": "Q315338",
+     "party": "inci",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1984-12-31",
+     "to": "1987-01-24",
+     "note": ""
+    },
+    {
+     "name": "V. P. Singh",
+     "wd": "Q315338",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1987-01-24",
+     "to": "1987-04-12",
+     "note": "Resigned"
+    },
+    {
+     "name": "Buta Singh",
+     "wd": "Q7423687",
+     "party": "inci",
+     "ports": [
+      "Agriculture and Rural Development (Agriculture from September 1985)"
+     ],
+     "from": "1984-12-31",
+     "to": "1986-05-12",
+     "note": ""
+    },
+    {
+     "name": "Buta Singh",
+     "wd": "Q7423687",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1986-05-12",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "K. C. Pant",
+     "wd": "Q3595472",
+     "party": "inci",
+     "ports": [
+      "Education"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "K. C. Pant",
+     "wd": "Q3595472",
+     "party": "inci",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1985-09-25",
+     "to": "1987-04-12",
+     "note": ""
+    },
+    {
+     "name": "K. C. Pant",
+     "wd": "Q3595472",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1987-04-12",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "B. R. Bhagat",
+     "wd": "Q2604943",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1985-09-25",
+     "to": "1986-05-12",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1986-01-20",
+     "to": "1987-07-25",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1986-05-12",
+     "to": "1986-10-22",
+     "note": ""
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Planning",
+      "Programme Implementation"
+     ],
+     "from": "1987-07-25",
+     "to": "1988-06-25",
+     "note": "The two ministries were merged in February 1988"
+    },
+    {
+     "name": "P. Shiv Shankar",
+     "wd": "Q7117543",
+     "party": "inci",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1985-09-25",
+     "to": "1986-10-22",
+     "note": ""
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1986-10-22",
+     "to": "1987-07-25",
+     "note": ""
+    },
+    {
+     "name": "N. D. Tiwari",
+     "wd": "Q3520007",
+     "party": "inci",
+     "ports": [
+      "Finance",
+      "Commerce"
+     ],
+     "from": "1987-07-25",
+     "to": "1988-06-25",
+     "note": "Left to become Chief Minister of Uttar Pradesh"
+    },
+    {
+     "name": "Arjun Singh",
+     "wd": "Q3309208",
+     "party": "inci",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1985-11-15",
+     "to": "1986-01-20",
+     "note": ""
+    },
+    {
+     "name": "Arjun Singh",
+     "wd": "Q3309208",
+     "party": "inci",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1986-10-22",
+     "to": "1988-02-14",
+     "note": "Left to become Chief Minister of Madhya Pradesh"
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inci",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1988-02-14",
+     "to": "1988-06-25",
+     "note": ""
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inci",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Madhavsinh Solanki",
+     "wd": "Q6727271",
+     "party": "inci",
+     "ports": [
+      "Planning and Programme Implementation"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "A. B. A. Ghani Khan Choudhury",
+     "wd": "Q4647540",
+     "party": "inci",
+     "ports": [
+      "Programme Implementation"
+     ],
+     "from": "1985-09-25",
+     "to": "1987-05-04",
+     "note": ""
+    },
+    {
+     "name": "J. Vengal Rao",
+     "wd": "Q6125834",
+     "party": "inci",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1986-10-22",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Veerendra Patil",
+     "wd": "Q7918212",
+     "party": "inci",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "Rao Birendra Singh",
+     "wd": "Q2657838",
+     "party": "inci",
+     "ports": [
+      "Food and Civil Supplies"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "H. K. L. Bhagat",
+     "wd": "Q5628338",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1984-12-31",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "H. K. L. Bhagat",
+     "wd": "Q5628338",
+     "party": "inci",
+     "ports": [
+      "Tourism"
+     ],
+     "from": "1985-09-25",
+     "to": "1986-05-12",
+     "note": ""
+    },
+    {
+     "name": "H. K. L. Bhagat",
+     "wd": "Q5628338",
+     "party": "inci",
+     "ports": [
+      "Food and Civil Supplies"
+     ],
+     "from": "1986-05-12",
+     "to": "1988-02-14",
+     "note": ""
+    },
+    {
+     "name": "H. K. L. Bhagat",
+     "wd": "Q5628338",
+     "party": "inci",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1988-02-14",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Gurdial Singh Dhillon",
+     "wd": "Q5619936",
+     "party": "inci",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1986-05-12",
+     "to": "1988-02-14",
+     "note": ""
+    },
+    {
+     "name": "Bhajan Lal",
+     "wd": "Q4900831",
+     "party": "inci",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1986-10-22",
+     "to": "1988-02-14",
+     "note": ""
+    },
+    {
+     "name": "Bhajan Lal",
+     "wd": "Q4900831",
+     "party": "inci",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1988-02-14",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Irrigation and Power (Water Resources from September 1985)"
+     ],
+     "from": "1984-12-31",
+     "to": "1987-08-22",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Law and Justice",
+      "Water Resources"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-07-04",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "1989-07-04",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Vasant Sathe",
+     "wd": "Q7916339",
+     "party": "inci",
+     "ports": [
+      "Steel, Mines and Coal"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "Vasant Sathe",
+     "wd": "Q7916339",
+     "party": "inci",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1985-09-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Vasant Sathe",
+     "wd": "Q7916339",
+     "party": "inci",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1988-02-14",
+     "to": "1988-06-25",
+     "note": ""
+    },
+    {
+     "name": "Abdul Ghafoor",
+     "wd": "Q4665326",
+     "party": "inci",
+     "ports": [
+      "Works and Housing"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "Mohsina Kidwai",
+     "wd": "Q6894504",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1984-12-31",
+     "to": "1986-06-24",
+     "note": ""
+    },
+    {
+     "name": "Mohsina Kidwai",
+     "wd": "Q6894504",
+     "party": "inci",
+     "ports": [
+      "Transport"
+     ],
+     "from": "1986-06-24",
+     "to": "1986-10-22",
+     "note": ""
+    },
+    {
+     "name": "Mohsina Kidwai",
+     "wd": "Q6894504",
+     "party": "inci",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1986-10-22",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Mohsina Kidwai",
+     "wd": "Q6894504",
+     "party": "inci",
+     "ports": [
+      "Tourism"
+     ],
+     "from": "1988-02-14",
+     "to": "1988-06-25",
+     "note": ""
+    },
+    {
+     "name": "A. K. Sen",
+     "wd": "Q4805815",
+     "party": "inci",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "1984-12-31",
+     "to": "1987-03-31",
+     "note": ""
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1984-12-31",
+     "to": "1985-09-25",
+     "note": ""
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "inci",
+     "ports": [
+      "Transport"
+     ],
+     "from": "1985-09-25",
+     "to": "1986-06-04",
+     "note": "Left to become Chief Minister of Haryana"
+    },
+    {
+     "name": "Mufti Mohammad Sayeed",
+     "wd": "Q6095720",
+     "party": "inci",
+     "ports": [
+      "Tourism"
+     ],
+     "from": "1986-10-22",
+     "to": "1987-07-15",
+     "note": "Resigned"
+    },
+    {
+     "name": "Motilal Vora",
+     "wd": "Q6917707",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare",
+      "Civil Aviation"
+     ],
+     "from": "1988-02-14",
+     "to": "1988-06-25",
+     "note": ""
+    },
+    {
+     "name": "Motilal Vora",
+     "wd": "Q6917707",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-01-24",
+     "note": "Left to become Chief Minister of Madhya Pradesh"
+    },
+    {
+     "name": "Ram Niwas Mirdha",
+     "wd": "Q962538",
+     "party": "inci",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1988-02-14",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Ram Niwas Mirdha",
+     "wd": "Q962538",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1989-01-24",
+     "to": "1989-07-04",
+     "note": ""
+    },
+    {
+     "name": "Makhan Lal Fotedar",
+     "wd": "Q6739352",
+     "party": "inci",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1987-07-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Bindeshwari Dubey",
+     "wd": "Q12441676",
+     "party": "inci",
+     "ports": [
+      "Law and Justice"
+     ],
+     "from": "1988-02-14",
+     "to": "1988-06-25",
+     "note": ""
+    },
+    {
+     "name": "Bindeshwari Dubey",
+     "wd": "Q12441676",
+     "party": "inci",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    },
+    {
+     "name": "Vir Bahadur Singh",
+     "wd": "Q7933531",
+     "party": "inci",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-05-30",
+     "note": "Died in office"
+    },
+    {
+     "name": "Ziaur Rahman Ansari",
+     "wd": "Q94652215",
+     "party": "inci",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1988-06-25",
+     "to": "1989-12-02",
+     "note": ""
+    }
+   ],
+   "events": [
+    "The Constitution (Fifty-second Amendment) Act, 1985 added the Tenth Schedule (anti-defection law).",
+    "The Punjab Accord (July 1985), Assam Accord (August 1985) and Mizoram Accord (June 1986) were signed.",
+    "Parliament passed the Muslim Women (Protection of Rights on Divorce) Act, 1986 after the Supreme Court's Shah Bano judgment.",
+    "Under the India–Sri Lanka Accord of July 1987 the Indian Peace Keeping Force was sent to Sri Lanka.",
+    "The Constitution (Sixty-first Amendment) Act, 1988 lowered the voting age from 21 to 18.",
+    "Allegations of kickbacks in the purchase of Bofors guns became a major political issue from 1987."
+   ],
+   "sources": [
+    {
+     "t": "Second Rajiv Gandhi ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Second_Rajiv_Gandhi_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "vp-singh",
+   "name": "V. P. Singh ministry",
+   "pm": {
+    "name": "V. P. Singh",
+    "wd": "Q315338"
+   },
+   "from": "1989-12-02",
+   "to": "1990-11-10",
+   "ls": 9,
+   "party": "jd",
+   "partners": [
+    "tdp",
+    "dmk",
+    "agp",
+    "ics"
+   ],
+   "kind": "minority",
+   "formed": "The Janata Dal-led National Front formed a minority government after the November 1989 election, with outside support from the Bharatiya Janata Party and the Left parties. V. P. Singh was sworn in on 2 December 1989, with Devi Lal as Deputy Prime Minister.",
+   "ended": "The BJP withdrew support in October 1990 after L. K. Advani was arrested in Bihar during his rath yatra. The government lost a confidence vote on 7 November 1990 and V. P. Singh resigned.",
+   "cabinet": [
+    {
+     "name": "V. P. Singh",
+     "wd": "Q315338",
+     "party": "jd",
+     "ports": [
+      "Prime Minister",
+      "Defence"
+     ],
+     "from": "1989-12-02",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "V. P. Singh",
+     "wd": "Q315338",
+     "party": "jd",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1989-12-02",
+     "to": "1989-12-05",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "V. P. Singh",
+     "wd": "Q315338",
+     "party": "jd",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1990-08-01",
+     "to": "1990-11-10",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Devi Lal",
+     "wd": "Q1764533",
+     "party": "jd",
+     "ports": [
+      "Deputy Prime Minister",
+      "Agriculture"
+     ],
+     "from": "1989-12-02",
+     "to": "1990-08-01",
+     "note": "Dismissed"
+    },
+    {
+     "name": "Madhu Dandavate",
+     "wd": "Q339715",
+     "party": "jd",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "I. K. Gujral",
+     "wd": "Q248484",
+     "party": "jd",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Mufti Mohammad Sayeed",
+     "wd": "Q6095720",
+     "party": "jd",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "jd",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "George Fernandes",
+     "wd": "Q3056379",
+     "party": "jd",
+     "ports": [
+      "Kashmir Affairs"
+     ],
+     "from": "1990-03-13",
+     "to": "1990-05-30",
+     "note": ""
+    },
+    {
+     "name": "Ajit Singh",
+     "wd": "Q4699805",
+     "party": "jd",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "M. S. Gurupadaswamy",
+     "wd": "Q1880782",
+     "party": "jd",
+     "ports": [
+      "Petroleum and Chemicals"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Arun Nehru",
+     "wd": "Q4802123",
+     "party": "jd",
+     "ports": [
+      "Commerce",
+      "Tourism"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Sharad Yadav",
+     "wd": "Q7489368",
+     "party": "jd",
+     "ports": [
+      "Textiles",
+      "Food Processing Industries"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Nilamani Routray",
+     "wd": "Q5092131",
+     "party": "jd",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-04-23",
+     "note": ""
+    },
+    {
+     "name": "Nilamani Routray",
+     "wd": "Q5092131",
+     "party": "jd",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1990-04-23",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Arif Mohammad Khan",
+     "wd": "Q4790546",
+     "party": "jd",
+     "ports": [
+      "Energy",
+      "Civil Aviation"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "jd",
+     "ports": [
+      "Labour",
+      "Welfare"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "K. P. Unnikrishnan",
+     "wd": "Q20065204",
+     "party": "ics",
+     "ports": [
+      "Surface Transport"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "K. P. Unnikrishnan",
+     "wd": "Q20065204",
+     "party": "ics",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-04-23",
+     "note": ""
+    },
+    {
+     "name": "Dinesh Goswami",
+     "wd": "Q21598134",
+     "party": "agp",
+     "ports": [
+      "Law and Justice",
+      "Steel and Mines"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Murasoli Maran",
+     "wd": "Q3523458",
+     "party": "dmk",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "P. Upendra",
+     "wd": "Q7117580",
+     "party": "tdp",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1989-12-05",
+     "to": "1990-11-10",
+     "note": ""
+    },
+    {
+     "name": "Nathuram Mirdha",
+     "wd": "Q6969977",
+     "party": "jd",
+     "ports": [
+      "Food and Civil Supplies"
+     ],
+     "from": "1989-12-08",
+     "to": "1990-11-10",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Rubaiya Sayeed, daughter of the Home Minister, was kidnapped by militants in December 1989 and released in exchange for five prisoners.",
+    "The last Indian Peace Keeping Force troops left Sri Lanka in March 1990.",
+    "On 7 August 1990 the government announced 27% reservation in central government jobs for socially and educationally backward classes, based on the Mandal Commission report.",
+    "Parliament passed the Prasar Bharati (Broadcasting Corporation of India) Act, 1990.",
+    "Devi Lal was dismissed as Deputy Prime Minister on 1 August 1990."
+   ],
+   "sources": [
+    {
+     "t": "V. P. Singh ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/V._P._Singh_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "chandra-shekhar",
+   "name": "Chandra Shekhar ministry",
+   "pm": {
+    "name": "Chandra Shekhar",
+    "wd": "Q334279"
+   },
+   "from": "1990-11-10",
+   "to": "1991-06-21",
+   "ls": 9,
+   "party": "jds_sj",
+   "partners": [
+    "janata"
+   ],
+   "kind": "minority",
+   "formed": "Chandra Shekhar led a breakaway group of Janata Dal MPs, which became the Samajwadi Janata Party, and was sworn in on 10 November 1990 with outside support from the Congress (Indira) and its allies. The rest of the Council of Ministers was sworn in on 21 November.",
+   "ended": "After the Congress boycotted Parliament in March 1991 over alleged surveillance of Rajiv Gandhi's residence by Haryana police, Chandra Shekhar resigned on 6 March 1991. The Lok Sabha was dissolved on 13 March 1991 and he remained caretaker Prime Minister until 21 June 1991.",
+   "cabinet": [
+    {
+     "name": "Chandra Shekhar",
+     "wd": "Q334279",
+     "party": "jds_sj",
+     "ports": [
+      "Prime Minister",
+      "Home Affairs",
+      "Defence",
+      "Information and Broadcasting"
+     ],
+     "from": "1990-11-10",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Chandra Shekhar",
+     "wd": "Q334279",
+     "party": "jds_sj",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1991-02-20",
+     "to": "1991-06-21",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Devi Lal",
+     "wd": "Q1764533",
+     "party": "jds_sj",
+     "ports": [
+      "Deputy Prime Minister",
+      "Agriculture",
+      "Tourism"
+     ],
+     "from": "1990-11-10",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Vidya Charan Shukla",
+     "wd": "Q7928167",
+     "party": "jds_sj",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-02-20",
+     "note": ""
+    },
+    {
+     "name": "Yashwant Sinha",
+     "wd": "Q2723759",
+     "party": "jds_sj",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Subramanian Swamy",
+     "wd": "Q3530322",
+     "party": "janata",
+     "ports": [
+      "Law and Justice",
+      "Commerce"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Janeshwar Mishra",
+     "wd": "Q6153095",
+     "party": "jds_sj",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Sanjay Singh",
+     "wd": "Q7418478",
+     "party": "jds_sj",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Raj Mangal Pande",
+     "wd": "Q55631118",
+     "party": "jds_sj",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Hukmdev Narayan Yadav",
+     "wd": "Q16105255",
+     "party": "jds_sj",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Daulat Ram Saran",
+     "wd": "Q110567988",
+     "party": "jds_sj",
+     "ports": [
+      "Urban Development"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "A. K. Sen",
+     "wd": "Q4805815",
+     "party": "jds_sj",
+     "ports": [
+      "Steel and Mines"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Satya Prakash Malaviya",
+     "wd": "Q17388730",
+     "party": "jds_sj",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Rao Birendra Singh",
+     "wd": "Q2657838",
+     "party": "jds_sj",
+     "ports": [
+      "Food and Civil Supplies"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-06-21",
+     "note": ""
+    },
+    {
+     "name": "Manubhai Kotadia",
+     "wd": "Q40938259",
+     "party": "jds_sj",
+     "ports": [
+      "Water Resources",
+      "Surface Transport"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-04-25",
+     "note": ""
+    },
+    {
+     "name": "Kalyan Singh Kalvi",
+     "wd": "Q6354869",
+     "party": "jds_sj",
+     "ports": [
+      "Energy"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-04-25",
+     "note": ""
+    },
+    {
+     "name": "Shakeelur Rahman",
+     "wd": "Q7462701",
+     "party": "jds_sj",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1990-11-21",
+     "to": "1991-02-20",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Refuelling facilities given to US military aircraft during the Gulf War in January 1991 were withdrawn in February after protests.",
+    "The DMK government of Tamil Nadu was dismissed and President's rule imposed on 30 January 1991.",
+    "No full budget was passed; Parliament approved a vote on account in March 1991 during a balance-of-payments crisis.",
+    "Former Prime Minister Rajiv Gandhi was assassinated at Sriperumbudur on 21 May 1991, during the election campaign."
+   ],
+   "sources": [
+    {
+     "t": "Chandra Shekhar ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Chandra_Shekhar_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "rao",
+   "name": "Narasimha Rao ministry",
+   "pm": {
+    "name": "P. V. Narasimha Rao",
+    "wd": "Q275146"
+   },
+   "from": "1991-06-21",
+   "to": "1996-05-16",
+   "ls": 10,
+   "party": "inci",
+   "partners": [],
+   "kind": "minority",
+   "formed": "The Congress (Indira) emerged as the largest party, short of a majority, in the 1991 election held after Rajiv Gandhi's assassination. P. V. Narasimha Rao was elected Congress parliamentary leader and sworn in on 21 June 1991; the government won a confidence vote in July 1991 with some parties abstaining and later gained a majority through defections from other parties.",
+   "ended": "The Congress fell to 140 seats in the 1996 election. Rao resigned and Atal Bihari Vajpayee, leader of the largest party, was sworn in on 16 May 1996.",
+   "cabinet": [
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Prime Minister"
+     ],
+     "from": "1991-06-21",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1991-06-21",
+     "to": "1995-06-11",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1991-06-21",
+     "to": "1991-06-26",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1992-03-31",
+     "to": "1993-01-18",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "wd": "Q275146",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1993-03-06",
+     "to": "1996-05-16",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "S. B. Chavan",
+     "wd": "Q5607249",
+     "party": "inci",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1991-06-21",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Manmohan Singh",
+     "wd": "Q41914",
+     "party": "inci",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1991-06-21",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Arjun Singh",
+     "wd": "Q3309208",
+     "party": "inci",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1991-06-21",
+     "to": "1994-12-24",
+     "note": "Resigned"
+    },
+    {
+     "name": "Sharad Pawar",
+     "wd": "Q982813",
+     "party": "inci",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1991-06-26",
+     "to": "1993-03-06",
+     "note": "Left to become Chief Minister of Maharashtra"
+    },
+    {
+     "name": "Madhavsinh Solanki",
+     "wd": "Q6727271",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1991-06-21",
+     "to": "1992-03-31",
+     "note": "Resigned"
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1993-01-18",
+     "to": "1995-02-10",
+     "note": ""
+    },
+    {
+     "name": "Dinesh Singh",
+     "wd": "Q5278104",
+     "party": "inci",
+     "ports": [
+      "Minister without portfolio"
+     ],
+     "from": "1995-02-10",
+     "to": "1995-11-30",
+     "note": "Died in office"
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inci",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1993-01-18",
+     "to": "1995-02-10",
+     "note": ""
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "wd": "Q57446",
+     "party": "inci",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1995-02-10",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Balram Jakhar",
+     "wd": "Q3497331",
+     "party": "inci",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1991-06-21",
+     "to": "1996-01-17",
+     "note": "Resigned"
+    },
+    {
+     "name": "Vidya Charan Shukla",
+     "wd": "Q7928167",
+     "party": "inci",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1991-06-21",
+     "to": "1996-01-17",
+     "note": "Resigned"
+    },
+    {
+     "name": "Vidya Charan Shukla",
+     "wd": "Q7928167",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1993-01-18",
+     "to": "1996-01-17",
+     "note": "Resigned"
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1991-06-21",
+     "to": "1993-01-18",
+     "note": ""
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inci",
+     "ports": [
+      "Civil Aviation and Tourism"
+     ],
+     "from": "1993-01-18",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inci",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1996-01-17",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "C. K. Jaffer Sharief",
+     "wd": "Q6121940",
+     "party": "inci",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1991-06-21",
+     "to": "1995-08-17",
+     "note": ""
+    },
+    {
+     "name": "Makhan Lal Fotedar",
+     "wd": "Q6739352",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1991-06-21",
+     "to": "1993-01-18",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "1991-06-21",
+     "to": "1993-01-18",
+     "note": ""
+    },
+    {
+     "name": "B. Shankaranand",
+     "wd": "Q4834211",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1993-01-18",
+     "to": "1994-12-22",
+     "note": "Resigned"
+    },
+    {
+     "name": "Kotla Vijaya Bhaskara Reddy",
+     "wd": "Q3763961",
+     "party": "inci",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1991-06-21",
+     "to": "1992-10-09",
+     "note": "Left to become Chief Minister of Andhra Pradesh"
+    },
+    {
+     "name": "Sitaram Kesri",
+     "wd": "Q2601746",
+     "party": "inci",
+     "ports": [
+      "Welfare"
+     ],
+     "from": "1991-06-21",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Madhavrao Scindia",
+     "wd": "Q1854649",
+     "party": "inci",
+     "ports": [
+      "Civil Aviation and Tourism"
+     ],
+     "from": "1991-06-21",
+     "to": "1993-01-09",
+     "note": "Resigned"
+    },
+    {
+     "name": "Madhavrao Scindia",
+     "wd": "Q1854649",
+     "party": "inci",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1995-02-10",
+     "to": "1996-01-17",
+     "note": "Resigned"
+    },
+    {
+     "name": "Sheila Kaul",
+     "wd": "Q7493078",
+     "party": "inci",
+     "ports": [
+      "Urban Development (Urban Affairs and Employment from May 1995)"
+     ],
+     "from": "1991-06-21",
+     "to": "1995-09-10",
+     "note": ""
+    },
+    {
+     "name": "A. K. Antony",
+     "wd": "Q278849",
+     "party": "inci",
+     "ports": [
+      "Civil Supplies, Consumer Affairs and Public Distribution"
+     ],
+     "from": "1993-01-18",
+     "to": "1995-02-08",
+     "note": "Resigned"
+    },
+    {
+     "name": "Buta Singh",
+     "wd": "Q7423687",
+     "party": "inci",
+     "ports": [
+      "Civil Supplies, Consumer Affairs and Public Distribution"
+     ],
+     "from": "1995-02-10",
+     "to": "1996-02-20",
+     "note": ""
+    },
+    {
+     "name": "Ram Lakhan Singh Yadav",
+     "wd": "Q16017541",
+     "party": "inci",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1994-02-17",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "N. K. P. Salve",
+     "wd": "Q6951677",
+     "party": "inci",
+     "ports": [
+      "Power"
+     ],
+     "from": "1993-01-18",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Ajit Singh",
+     "wd": "Q4699805",
+     "party": "inci",
+     "ports": [
+      "Food"
+     ],
+     "from": "1995-02-10",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "P. A. Sangma",
+     "wd": "Q2741772",
+     "party": "inci",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1995-02-10",
+     "to": "1995-09-15",
+     "note": ""
+    },
+    {
+     "name": "P. A. Sangma",
+     "wd": "Q2741772",
+     "party": "inci",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1995-09-15",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "G. Venkatswamy",
+     "wd": "Q3764490",
+     "party": "inci",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1995-02-10",
+     "to": "1995-09-15",
+     "note": ""
+    },
+    {
+     "name": "G. Venkatswamy",
+     "wd": "Q3764490",
+     "party": "inci",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1995-09-15",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "G. Venkatswamy",
+     "wd": "Q3764490",
+     "party": "inci",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1996-02-20",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "K. Karunakaran",
+     "wd": "Q3521777",
+     "party": "inci",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1995-06-11",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "A. R. Antulay",
+     "wd": "Q3595206",
+     "party": "inci",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1995-06-11",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "A. R. Antulay",
+     "wd": "Q3595206",
+     "party": "inci",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1996-01-17",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Jagannath Mishra",
+     "wd": "Q6122147",
+     "party": "inci",
+     "ports": [
+      "Rural Areas and Employment"
+     ],
+     "from": "1995-06-11",
+     "to": "1996-05-16",
+     "note": ""
+    },
+    {
+     "name": "Jagannath Mishra",
+     "wd": "Q6122147",
+     "party": "inci",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1996-02-07",
+     "to": "1996-05-16",
+     "note": ""
+    }
+   ],
+   "events": [
+    "Economic reforms began in July 1991: the rupee was devalued, most industrial licensing was abolished and trade was liberalised.",
+    "The Constitution (Seventy-third and Seventy-fourth Amendment) Acts, 1992 gave constitutional status to panchayats and municipalities; both came into force in 1993.",
+    "The Babri Masjid at Ayodhya was demolished on 6 December 1992; the BJP governments of Uttar Pradesh, Madhya Pradesh, Rajasthan and Himachal Pradesh were dismissed or resigned.",
+    "Serial bomb blasts in Bombay on 12 March 1993 killed more than 250 people.",
+    "The government survived a no-confidence motion in July 1993; the votes of some JMM MPs later became the subject of a bribery case.",
+    "The National Human Rights Commission was set up under the Protection of Human Rights Act, 1993."
+   ],
+   "sources": [
+    {
+     "t": "Rao ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Rao_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "vajpayee-1",
+   "name": "First Vajpayee ministry",
+   "pm": {
+    "name": "Atal Bihari Vajpayee",
+    "wd": "Q233289"
+   },
+   "from": "1996-05-16",
+   "to": "1996-06-01",
+   "ls": 11,
+   "party": "bjp",
+   "partners": [
+    "ss"
+   ],
+   "kind": "minority",
+   "formed": "The BJP won 161 seats in 1996 and was the largest single party. President Shankar Dayal Sharma invited its leader Atal Bihari Vajpayee, who was sworn in on 16 May 1996 and asked to prove his majority by 31 May.",
+   "ended": "Unable to secure a majority, Vajpayee announced his resignation in the Lok Sabha on 28 May 1996 at the end of the confidence debate, without a vote. He stayed in office until H. D. Deve Gowda was sworn in on 1 June 1996.",
+   "cabinet": [
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "Prime Minister"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "wd": "Q233289",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-05-21",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "Sikander Bakht",
+     "wd": "Q3629904",
+     "party": "bjp",
+     "ports": [
+      "Urban Affairs and Employment"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Sikander Bakht",
+     "wd": "Q3629904",
+     "party": "bjp",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1996-05-21",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Murli Manohar Joshi",
+     "wd": "Q2604936",
+     "party": "bjp",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Jaswant Singh",
+     "wd": "Q3518489",
+     "party": "bjp",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Pramod Mahajan",
+     "wd": "Q7238271",
+     "party": "bjp",
+     "ports": [
+      "Defence",
+      "Parliamentary Affairs"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Ram Jethmalani",
+     "wd": "Q3530303",
+     "party": "bjp",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Suraj Bhan",
+     "wd": "Q7645325",
+     "party": "bjp",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "V. Dhananjaya Kumar",
+     "wd": "Q63997237",
+     "party": "bjp",
+     "ports": [
+      "Civil Aviation and Tourism"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Kariya Munda",
+     "wd": "Q3595482",
+     "party": "bjp",
+     "ports": [
+      "Welfare"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Sartaj Singh",
+     "wd": "Q7424627",
+     "party": "bjp",
+     "ports": [
+      "Health and Family Welfare"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    },
+    {
+     "name": "Suresh Prabhu",
+     "wd": "Q7645772",
+     "party": "ss",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1996-05-16",
+     "to": "1996-06-01",
+     "note": ""
+    }
+   ],
+   "events": [
+    "The first Union government led by the Bharatiya Janata Party.",
+    "The confidence debate of 27–28 May 1996 was televised live; the Prime Minister resigned at its end without a vote being taken.",
+    "At 16 days, it was the shortest-lived Union ministry up to that time."
+   ],
+   "sources": [
+    {
+     "t": "First Vajpayee ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/First_Vajpayee_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "deve-gowda",
+   "name": "Deve Gowda ministry",
+   "pm": {
+    "name": "H. D. Deve Gowda",
+    "wd": "Q377870"
+   },
+   "from": "1996-06-01",
+   "to": "1997-04-21",
+   "ls": 11,
+   "party": "jd",
+   "partners": [
+    "sp",
+    "tmc",
+    "dmk",
+    "tdp",
+    "cpi",
+    "agp",
+    "mgp",
+    "aiict",
+    "jknc"
+   ],
+   "kind": "minority",
+   "formed": "After Vajpayee's resignation, thirteen parties that were neither in the BJP nor the Congress formed the United Front and chose Karnataka Chief Minister H. D. Deve Gowda as leader. The Congress gave outside support, and the CPI(M) backed the Front without joining the government; Deve Gowda was sworn in on 1 June 1996 and won a confidence vote on 12 June.",
+   "ended": "The Congress, under its new president Sitaram Kesri, withdrew support on 30 March 1997 and the government lost a confidence vote on 11 April 1997. The United Front then chose I. K. Gujral as leader, and he was sworn in on 21 April 1997.",
+   "cabinet": [
+    {
+     "name": "H. D. Deve Gowda",
+     "wd": "Q377870",
+     "party": "jd",
+     "ports": [
+      "Prime Minister",
+      "Petroleum and Natural Gas",
+      "Power"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "H. D. Deve Gowda",
+     "wd": "Q377870",
+     "party": "jd",
+     "ports": [
+      "Home Affairs",
+      "Agriculture"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "H. D. Deve Gowda",
+     "wd": "Q377870",
+     "party": "jd",
+     "ports": [
+      "Urban Affairs and Employment"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "I. K. Gujral",
+     "wd": "Q248484",
+     "party": "jd",
+     "ports": [
+      "External Affairs"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "I. K. Gujral",
+     "wd": "Q248484",
+     "party": "jd",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "Mulayam Singh Yadav",
+     "wd": "Q2736550",
+     "party": "sp",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "tmc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "tmc",
+     "ports": [
+      "Law, Justice and Company Affairs"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "Murasoli Maran",
+     "wd": "Q3523458",
+     "party": "dmk",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "jd",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "jd",
+     "ports": [
+      "Parliamentary Affairs"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "S. R. Bommai",
+     "wd": "Q7387781",
+     "party": "jd",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "S. R. Bommai",
+     "wd": "Q7387781",
+     "party": "jd",
+     "ports": [
+      "Coal"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "T. G. Venkatraman",
+     "wd": "Q15993606",
+     "party": "dmk",
+     "ports": [
+      "Surface Transport"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Kinjarapu Yerran Naidu",
+     "wd": "Q3764347",
+     "party": "tdp",
+     "ports": [
+      "Rural Areas and Employment"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "C. M. Ibrahim",
+     "wd": "Q5006683",
+     "party": "jd",
+     "ports": [
+      "Information and Broadcasting",
+      "Civil Aviation"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "C. M. Ibrahim",
+     "wd": "Q5006683",
+     "party": "jd",
+     "ports": [
+      "Tourism"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "Devendra Prasad Yadav",
+     "wd": "Q5266863",
+     "party": "jd",
+     "ports": [
+      "Food",
+      "Civil Supplies, Consumer Affairs and Public Distribution"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Devendra Prasad Yadav",
+     "wd": "Q5266863",
+     "party": "jd",
+     "ports": [
+      "Commerce"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "Balwant Singh Ramoowalia",
+     "wd": "Q4853134",
+     "party": "ind",
+     "ports": [
+      "Welfare"
+     ],
+     "from": "1996-06-01",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Balwant Singh Ramoowalia",
+     "wd": "Q4853134",
+     "party": "ind",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "M. Arunachalam",
+     "wd": "Q3524472",
+     "party": "tmc",
+     "ports": [
+      "Urban Affairs and Employment"
+     ],
+     "from": "1996-06-01",
+     "to": "1996-06-29",
+     "note": ""
+    },
+    {
+     "name": "M. Arunachalam",
+     "wd": "Q3524472",
+     "party": "tmc",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Indrajit Gupta",
+     "wd": "Q6026897",
+     "party": "cpi",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Chaturanan Mishra",
+     "wd": "Q1068309",
+     "party": "cpi",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Janeshwar Mishra",
+     "wd": "Q6153095",
+     "party": "sp",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Srikant Kumar Jena",
+     "wd": "Q7586381",
+     "party": "jd",
+     "ports": [
+      "Parliamentary Affairs",
+      "Tourism"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Birendra Prasad Baishya",
+     "wd": "Q27734284",
+     "party": "agp",
+     "ports": [
+      "Steel",
+      "Mines"
+     ],
+     "from": "1996-06-29",
+     "to": "1997-04-21",
+     "note": ""
+    },
+    {
+     "name": "Saifuddin Soz",
+     "wd": "Q7400033",
+     "party": "jknc",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1997-02-21",
+     "to": "1997-04-21",
+     "note": ""
+    }
+   ],
+   "events": [
+    "On 15 August 1996 the Prime Minister announced the government's intention to create a separate Uttarakhand state.",
+    "India declined to sign the Comprehensive Nuclear-Test-Ban Treaty in 1996.",
+    "The Ganga Waters Treaty with Bangladesh was signed in December 1996.",
+    "A bill to reserve one-third of Lok Sabha and Assembly seats for women was introduced in September 1996 but lapsed.",
+    "The February 1997 Union budget lowered income-tax rates and opened a Voluntary Disclosure of Income Scheme."
+   ],
+   "sources": [
+    {
+     "t": "Deve Gowda ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Deve_Gowda_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  },
+  {
+   "id": "gujral",
+   "name": "Gujral ministry",
+   "pm": {
+    "name": "I. K. Gujral",
+    "wd": "Q248484"
+   },
+   "from": "1997-04-21",
+   "to": "1998-03-19",
+   "ls": 11,
+   "party": "jd",
+   "partners": [
+    "sp",
+    "tmc",
+    "dmk",
+    "tdp",
+    "cpi",
+    "agp",
+    "mgp",
+    "aiict",
+    "jknc",
+    "rjd"
+   ],
+   "kind": "minority",
+   "formed": "After Deve Gowda lost the confidence vote, the United Front chose External Affairs Minister I. K. Gujral as its leader and the Congress agreed to resume outside support. Gujral was sworn in on 21 April 1997 and won a confidence vote the next day.",
+   "ended": "The Congress withdrew support in November 1997 after the Jain Commission's interim report on the Rajiv Gandhi assassination criticised the DMK, a United Front member. Gujral resigned on 28 November 1997; the Lok Sabha was dissolved on 4 December 1997 and he stayed on as caretaker until Vajpayee was sworn in on 19 March 1998.",
+   "cabinet": [
+    {
+     "name": "I. K. Gujral",
+     "wd": "Q248484",
+     "party": "jd",
+     "ports": [
+      "Prime Minister",
+      "External Affairs"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "I. K. Gujral",
+     "wd": "Q248484",
+     "party": "jd",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1997-04-21",
+     "to": "1997-05-01",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "I. K. Gujral",
+     "wd": "Q248484",
+     "party": "jd",
+     "ports": [
+      "Health and Family Welfare",
+      "Planning and Programme Implementation"
+     ],
+     "from": "1997-06-09",
+     "to": "1998-03-19",
+     "note": "Held by the Prime Minister"
+    },
+    {
+     "name": "P. Chidambaram",
+     "wd": "Q377358",
+     "party": "tmc",
+     "ports": [
+      "Finance"
+     ],
+     "from": "1997-05-01",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Indrajit Gupta",
+     "wd": "Q6026897",
+     "party": "cpi",
+     "ports": [
+      "Home Affairs"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Mulayam Singh Yadav",
+     "wd": "Q2736550",
+     "party": "sp",
+     "ports": [
+      "Defence"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Murasoli Maran",
+     "wd": "Q3523458",
+     "party": "dmk",
+     "ports": [
+      "Industry"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Ram Vilas Paswan",
+     "wd": "Q6036905",
+     "party": "jd",
+     "ports": [
+      "Railways"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "S. R. Bommai",
+     "wd": "Q7387781",
+     "party": "jd",
+     "ports": [
+      "Human Resource Development"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "T. G. Venkatraman",
+     "wd": "Q15993606",
+     "party": "dmk",
+     "ports": [
+      "Surface Transport"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Kinjarapu Yerran Naidu",
+     "wd": "Q3764347",
+     "party": "tdp",
+     "ports": [
+      "Rural Areas and Employment"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Chaturanan Mishra",
+     "wd": "Q1068309",
+     "party": "cpi",
+     "ports": [
+      "Agriculture"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Chaturanan Mishra",
+     "wd": "Q1068309",
+     "party": "cpi",
+     "ports": [
+      "Food",
+      "Civil Supplies, Consumer Affairs and Public Distribution"
+     ],
+     "from": "1997-04-24",
+     "to": "1997-06-09",
+     "note": ""
+    },
+    {
+     "name": "C. M. Ibrahim",
+     "wd": "Q5006683",
+     "party": "jd",
+     "ports": [
+      "Civil Aviation"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "C. M. Ibrahim",
+     "wd": "Q5006683",
+     "party": "jd",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1997-04-21",
+     "to": "1997-05-01",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "jd",
+     "ports": [
+      "Information and Broadcasting"
+     ],
+     "from": "1997-05-01",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "S. Jaipal Reddy",
+     "wd": "Q3595150",
+     "party": "jd",
+     "ports": [
+      "Food Processing Industries"
+     ],
+     "from": "1997-12-25",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Srikant Kumar Jena",
+     "wd": "Q7586381",
+     "party": "jd",
+     "ports": [
+      "Parliamentary Affairs",
+      "Tourism"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Balwant Singh Ramoowalia",
+     "wd": "Q4853134",
+     "party": "ind",
+     "ports": [
+      "Welfare"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Balwant Singh Ramoowalia",
+     "wd": "Q4853134",
+     "party": "ind",
+     "ports": [
+      "Food and Consumer Affairs"
+     ],
+     "from": "1998-01-11",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Birendra Prasad Baishya",
+     "wd": "Q27734284",
+     "party": "agp",
+     "ports": [
+      "Steel",
+      "Mines"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Saifuddin Soz",
+     "wd": "Q7400033",
+     "party": "jknc",
+     "ports": [
+      "Environment and Forests"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Janeshwar Mishra",
+     "wd": "Q6153095",
+     "party": "sp",
+     "ports": [
+      "Water Resources"
+     ],
+     "from": "1997-04-21",
+     "to": "1997-06-09",
+     "note": ""
+    },
+    {
+     "name": "Janeshwar Mishra",
+     "wd": "Q6153095",
+     "party": "sp",
+     "ports": [
+      "Petroleum and Natural Gas"
+     ],
+     "from": "1997-06-09",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "M. Arunachalam",
+     "wd": "Q3524472",
+     "party": "tmc",
+     "ports": [
+      "Labour"
+     ],
+     "from": "1997-05-01",
+     "to": "1997-06-09",
+     "note": ""
+    },
+    {
+     "name": "M. Arunachalam",
+     "wd": "Q3524472",
+     "party": "tmc",
+     "ports": [
+      "Chemicals and Fertilizers"
+     ],
+     "from": "1997-06-09",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "Beni Prasad Verma",
+     "wd": "Q4887907",
+     "party": "sp",
+     "ports": [
+      "Communications"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-03-19",
+     "note": ""
+    },
+    {
+     "name": "R. L. Jalappa",
+     "wd": "Q7273797",
+     "party": "jd",
+     "ports": [
+      "Textiles"
+     ],
+     "from": "1997-04-21",
+     "to": "1998-01-21",
+     "note": "Resigned"
+    }
+   ],
+   "events": [
+    "Lalu Prasad Yadav formed the Rashtriya Janata Dal in July 1997 after a split in the Janata Dal; the RJD stayed in the United Front.",
+    "K. R. Narayanan was elected President in July 1997.",
+    "Parliament held a special midnight session on 14–15 August 1997 to mark fifty years of independence.",
+    "In October 1997 President Narayanan returned the Cabinet's recommendation for President's rule in Uttar Pradesh for reconsideration, and it was not pursued.",
+    "The government accepted the Fifth Central Pay Commission's recommendations in 1997."
+   ],
+   "sources": [
+    {
+     "t": "Gujral ministry – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gujral_ministry"
+    },
+    {
+     "t": "Prime Minister of India (Q192711) – Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q192711"
+    }
+   ]
+  }
+ ],
+ "elections": [
+  {
+   "n": 6,
+   "name": "1977 general election",
+   "from": "1977-03-16",
+   "to": "1977-03-20",
+   "seats": 542,
+   "turnout": 60.49,
+   "results": [
+    {
+     "party": "bld",
+     "seats": 295
+    },
+    {
+     "party": "inc",
+     "seats": 154
+    },
+    {
+     "party": "cpim",
+     "seats": 22
+    },
+    {
+     "party": "aiadmk",
+     "seats": 18
+    },
+    {
+     "party": "sad",
+     "seats": 9
+    },
+    {
+     "party": "cpi",
+     "seats": 7
+    },
+    {
+     "party": "ind",
+     "seats": 9
+    }
+   ],
+   "note": "Candidates of the newly formed Janata Party contested on the Bharatiya Lok Dal symbol, so their seats are recorded under the BLD.",
+   "sources": [
+    {
+     "t": "1977 Indian general election – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1977_Indian_general_election"
+    },
+    {
+     "t": "IPU Parline: India, 1977 elections",
+     "u": "http://archive.ipu.org/parline-e/reports/arc/INDIA_1977_E.PDF"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "name": "1980 general election",
+   "from": "1980-01-03",
+   "to": "1980-01-06",
+   "seats": 529,
+   "turnout": 56.92,
+   "results": [
+    {
+     "party": "inci",
+     "seats": 353
+    },
+    {
+     "party": "jps",
+     "seats": 41
+    },
+    {
+     "party": "cpim",
+     "seats": 37
+    },
+    {
+     "party": "janata",
+     "seats": 31
+    },
+    {
+     "party": "dmk",
+     "seats": 16
+    },
+    {
+     "party": "incu",
+     "seats": 13
+    },
+    {
+     "party": "ind",
+     "seats": 9
+    }
+   ],
+   "note": "A mid-term election after the 6th Lok Sabha was dissolved in August 1979; polling in most of Assam's seats and one Meghalaya seat was postponed because of the Assam agitation.",
+   "sources": [
+    {
+     "t": "1980 Indian general election – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1980_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "name": "1984 general election",
+   "from": "1984-12-24",
+   "to": "1984-12-28",
+   "seats": 514,
+   "turnout": 64.01,
+   "results": [
+    {
+     "party": "inci",
+     "seats": 404
+    },
+    {
+     "party": "tdp",
+     "seats": 30
+    },
+    {
+     "party": "cpim",
+     "seats": 22
+    },
+    {
+     "party": "aiadmk",
+     "seats": 12
+    },
+    {
+     "party": "janata",
+     "seats": 10
+    },
+    {
+     "party": "cpi",
+     "seats": 6
+    },
+    {
+     "party": "ind",
+     "seats": 5
+    }
+   ],
+   "note": "Held weeks after Indira Gandhi's assassination; voting in Punjab (13 seats, September 1985) and Assam (14 seats, December 1985) was held separately, where the Congress won 10, the Akali Dal 7, independents 8, and the Indian Congress (Socialist) and Plains Tribals Council of Assam one each, taking the Congress total to 414.",
+   "sources": [
+    {
+     "t": "1984 Indian general election – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1984_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "name": "1989 general election",
+   "from": "1989-11-22",
+   "to": "1989-11-26",
+   "seats": 529,
+   "turnout": 61.95,
+   "results": [
+    {
+     "party": "inci",
+     "seats": 197
+    },
+    {
+     "party": "jd",
+     "seats": 143
+    },
+    {
+     "party": "bjp",
+     "seats": 85
+    },
+    {
+     "party": "cpim",
+     "seats": 33
+    },
+    {
+     "party": "cpi",
+     "seats": 12
+    },
+    {
+     "party": "aiadmk",
+     "seats": 11
+    },
+    {
+     "party": "ind",
+     "seats": 12
+    }
+   ],
+   "note": "No polling was held in Assam's 14 seats; the Janata Dal-led National Front formed a minority government with outside support from the BJP and the Left.",
+   "sources": [
+    {
+     "t": "1989 Indian general election – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1989_Indian_general_election"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "name": "1991 general election",
+   "from": "1991-05-20",
+   "to": "1991-06-15",
+   "seats": 521,
+   "turnout": 56.73,
+   "results": [
+    {
+     "party": "inci",
+     "seats": 232
+    },
+    {
+     "party": "bjp",
+     "seats": 120
+    },
+    {
+     "party": "jd",
+     "seats": 59
+    },
+    {
+     "party": "cpim",
+     "seats": 35
+    },
+    {
+     "party": "cpi",
+     "seats": 14
+    },
+    {
+     "party": "tdp",
+     "seats": 13
+    },
+    {
+     "party": "ind",
+     "seats": 1
+    }
+   ],
+   "note": "Polling after the first phase was postponed following Rajiv Gandhi's assassination on 21 May; Jammu and Kashmir did not vote, and Punjab voted on 19 February 1992, when the Congress won 12 of 13 seats (total 244).",
+   "sources": [
+    {
+     "t": "1991 Indian general election – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1991_Indian_general_election"
+    },
+    {
+     "t": "IPU Parline: India, Lok Sabha 1991",
+     "u": "http://archive.ipu.org/parline-e/reports/arc/2145_91.htm"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "name": "1996 general election",
+   "from": "1996-04-27",
+   "to": "1996-05-07",
+   "seats": 543,
+   "turnout": 57.94,
+   "results": [
+    {
+     "party": "bjp",
+     "seats": 161
+    },
+    {
+     "party": "inc",
+     "seats": 140
+    },
+    {
+     "party": "jd",
+     "seats": 46
+    },
+    {
+     "party": "cpim",
+     "seats": 32
+    },
+    {
+     "party": "tmc",
+     "seats": 20
+    },
+    {
+     "party": "sp",
+     "seats": 17
+    },
+    {
+     "party": "dmk",
+     "seats": 17
+    },
+    {
+     "party": "ind",
+     "seats": 9
+    }
+   ],
+   "note": "A hung parliament in which the BJP was the largest party; the Samajwadi Party and DMK tied for sixth place with 17 seats each.",
+   "sources": [
+    {
+     "t": "1996 Indian general election – Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1996_Indian_general_election"
+    }
+   ]
+  }
+ ],
+ "newParties": {
+  "jps": "Janata Party (Secular) (Lok Dal from 1980)",
+  "incu": "Indian National Congress (Urs)",
+  "ics": "Indian Congress (Socialist)",
+  "tmc": "Tamil Maanila Congress (Moopanar)",
+  "aiict": "All India Indira Congress (Tiwari)"
+ },
+ "unverified": [
+  "Cabinet membership and portfolio dates come from Wikipedia's ministry tables, cross-checked against Wikidata for the Home, Finance, Defence and External Affairs ministers only. The Lok Sabha Secretariat's 'Council of Ministers' volume (eparlib.sansad.in) could not be reached to confirm them.",
+  "Swearing-in dates of the first batch of ministers: Desai ministry 26/28 March 1977, V. P. Singh ministry 5/6 December 1989 (5 December used), Chandra Shekhar ministry 21 November 1990, First Vajpayee ministry 16 or 21 May 1996 (16 May used except for Sikander Bakht's External Affairs charge).",
+  "Desai ministry: Wikipedia also lists Parkash Singh Badal as Minister of Communications on 26–27 March 1977; left out. Ministers who resigned in July 1979 are dated 15 July (Charan Singh 16 July), as given by Wikipedia.",
+  "Charan Singh ministry: the parties of Brahm Prakash, Hitendra Desai, Mohammad Shafi Qureshi and Shyam Nath Kacker (recorded as Janata (Secular)) and whether H. R. Khanna had any party are uncertain; it is also uncertain whether the AIADMK ministers held Cabinet rank.",
+  "Fourth Indira Gandhi ministry: Wikipedia gives A. B. A. Ghani Khan Choudhury as Railways Minister only from 19 July 1984, but other sources put him there from September 1982 (used here). Wikipedia ends Pranab Mukherjee's Finance term on 31 August 1984; Wikidata and his own article give 31 December 1984 (used). Smaller additional charges held by Indira Gandhi (Industry, Labour, Communications, Science and Technology, Space, Electronics) are left out.",
+  "First Rajiv Gandhi ministry: whether Mohsina Kidwai held Cabinet rank in November–December 1984 is unconfirmed.",
+  "Second Rajiv Gandhi ministry: Wikipedia's table gives Health to A. K. Sen from December 1984, but Mohsina Kidwai's article gives her Health from 31 December 1984 to 24 June 1986 (used). H. K. L. Bhagat's date of elevation to Cabinet rank, V. P. Singh's charge of Commerce in early 1985, and Mohsina Kidwai's end date (2 September or 2 December 1989) are uncertain. Ministers of State with independent charge are excluded.",
+  "V. P. Singh ministry: K. P. Unnikrishnan is recorded as Indian Congress (Socialist); whether P. Upendra also held Parliamentary Affairs is unconfirmed.",
+  "Chandra Shekhar ministry: the end dates of Manubhai Kotadia and Kalyan Singh Kalvi (25 April 1991) and Shakeelur Rahman (20 February 1991) come only from Wikipedia.",
+  "Rao ministry: dates for Railways (C. K. Jaffer Sharief to 17 August 1995), Buta Singh, Ram Lakhan Singh Yadav, N. K. P. Salve, Sheila Kaul (to 10 September 1995) and the Jagannath Mishra and G. Venkatswamy portfolios are from Wikipedia alone; Wikipedia's 17 January 1996 end for S. B. Chavan at Home was replaced by Wikidata's 16 May 1996. Cabinet rank for N. K. P. Salve and Ram Lakhan Singh Yadav is unconfirmed.",
+  "Deve Gowda and Gujral ministries: Beni Prasad Verma and R. L. Jalappa appear as Ministers of State (independent charge) until July 1997 in one Wikipedia table and as Cabinet ministers from 21 April 1997 in another; Cabinet rank from 21 April 1997 is used. Whether Devendra Prasad Yadav continued in the Gujral ministry is unconfirmed (left out). Party labels for ministers who moved to the RJD in July 1997 were not changed.",
+  "Wikidata IDs not found: Brij Lal Verma, Hitendra Desai, Fazlur Rahman (Charan Singh ministry)."
+ ]
+}

@@ -1,0 +1,2545 @@
+{
+ "states": [
+  {
+   "id": "punjab",
+   "name": "Punjab",
+   "type": "state",
+   "formed": "1966-11-01",
+   "formedText": "East Punjab, the Indian part of the partitioned province, was renamed Punjab in 1950, and absorbed the Patiala and East Punjab States Union in 1956. The present State took shape on 1 November 1966, when Haryana was carved out and some hill areas went to Himachal Pradesh.",
+   "act": "The Punjab Reorganisation Act, 1966",
+   "predecessors": [
+    {
+     "name": "East Punjab",
+     "from": "1947-08-15",
+     "to": "1950-01-25"
+    },
+    {
+     "name": "Punjab (1950–1966)",
+     "from": "1950-01-26",
+     "to": "1966-10-31"
+    },
+    {
+     "name": "Patiala and East Punjab States Union",
+     "from": "1948-07-15",
+     "to": "1956-10-31"
+    }
+   ],
+   "capital": "Chandigarh",
+   "seats": {
+    "assembly": 117,
+    "lokSabha": 13
+   },
+   "cms": [
+    {
+     "name": "Gopi Chand Bhargava",
+     "wd": "Q5584274",
+     "party": "inc",
+     "from": "1947-08-15",
+     "to": "1949-04-13",
+     "unit": "East Punjab",
+     "acting": false,
+     "note": "Premier of East Punjab"
+    },
+    {
+     "name": "Bhim Sen Sachar",
+     "wd": "Q3576672",
+     "party": "inc",
+     "from": "1949-04-13",
+     "to": "1949-10-18",
+     "unit": "East Punjab",
+     "acting": false,
+     "note": "Premier of East Punjab"
+    },
+    {
+     "name": "Gopi Chand Bhargava",
+     "wd": "Q5584274",
+     "party": "inc",
+     "from": "1949-10-18",
+     "to": "1951-06-20",
+     "unit": "East Punjab",
+     "acting": false,
+     "note": "Premier of East Punjab until 26 January 1950, then Chief Minister of Punjab"
+    },
+    {
+     "name": "Bhim Sen Sachar",
+     "wd": "Q3576672",
+     "party": "inc",
+     "from": "1952-04-17",
+     "to": "1956-01-23",
+     "unit": "Punjab (1950–1966)",
+     "acting": false
+    },
+    {
+     "name": "Partap Singh Kairon",
+     "wd": "Q7238601",
+     "party": "inc",
+     "from": "1956-01-23",
+     "to": "1964-06-21",
+     "unit": "Punjab (1950–1966)",
+     "acting": false
+    },
+    {
+     "name": "Gopi Chand Bhargava",
+     "wd": "Q5584274",
+     "party": "inc",
+     "from": "1964-06-21",
+     "to": "1964-07-06",
+     "unit": "Punjab (1950–1966)",
+     "acting": true
+    },
+    {
+     "name": "Ram Kishan",
+     "wd": "Q7288498",
+     "party": "inc",
+     "from": "1964-07-07",
+     "to": "1966-07-05",
+     "unit": "Punjab (1950–1966)",
+     "acting": false
+    },
+    {
+     "name": "Gurmukh Singh Musafir",
+     "wd": "Q5558123",
+     "party": "inc",
+     "from": "1966-11-01",
+     "to": "1967-03-08",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Gurnam Singh",
+     "wd": "Q5620189",
+     "party": "sad",
+     "from": "1967-03-08",
+     "to": "1967-11-25",
+     "unit": "Punjab",
+     "acting": false,
+     "note": "Akali Dal (Sant Fateh Singh group), heading a United Front ministry"
+    },
+    {
+     "name": "Lachhman Singh Gill",
+     "wd": "Q6468385",
+     "party": "pjp",
+     "from": "1967-11-25",
+     "to": "1968-08-23",
+     "unit": "Punjab",
+     "acting": false,
+     "note": "Punjab Janata Party, with outside support from Congress"
+    },
+    {
+     "name": "Gurnam Singh",
+     "wd": "Q5620189",
+     "party": "sad",
+     "from": "1969-02-17",
+     "to": "1970-03-27",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Parkash Singh Badal",
+     "wd": "Q1686500",
+     "party": "sad",
+     "from": "1970-03-27",
+     "to": "1971-06-14",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Zail Singh",
+     "wd": "Q334851",
+     "party": "inc",
+     "from": "1972-03-17",
+     "to": "1977-04-30",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Parkash Singh Badal",
+     "wd": "Q1686500",
+     "party": "sad",
+     "from": "1977-06-20",
+     "to": "1980-02-17",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Darbara Singh",
+     "wd": "Q65963696",
+     "party": "inc",
+     "from": "1980-06-06",
+     "to": "1983-10-06",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Surjit Singh Barnala",
+     "wd": "Q3534319",
+     "party": "sad",
+     "from": "1985-09-29",
+     "to": "1987-06-11",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Beant Singh",
+     "wd": "Q4876323",
+     "party": "inc",
+     "from": "1992-02-25",
+     "to": "1995-08-31",
+     "unit": "Punjab",
+     "acting": false,
+     "note": "Assassinated in office"
+    },
+    {
+     "name": "Harcharan Singh Brar",
+     "wd": "Q1584960",
+     "party": "inc",
+     "from": "1995-08-31",
+     "to": "1996-11-21",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Rajinder Kaur Bhattal",
+     "wd": "Q7286156",
+     "party": "inc",
+     "from": "1996-11-21",
+     "to": "1997-02-11",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Parkash Singh Badal",
+     "wd": "Q1686500",
+     "party": "sad",
+     "from": "1997-02-12",
+     "to": "2002-02-26",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Amarinder Singh",
+     "wd": "Q3633236",
+     "party": "inc",
+     "from": "2002-02-26",
+     "to": "2007-03-01",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Parkash Singh Badal",
+     "wd": "Q1686500",
+     "party": "sad",
+     "from": "2007-03-01",
+     "to": "2017-03-16",
+     "unit": "Punjab",
+     "acting": false,
+     "note": "Re-sworn on 14 March 2012 after the 2012 election"
+    },
+    {
+     "name": "Amarinder Singh",
+     "wd": "Q3633236",
+     "party": "inc",
+     "from": "2017-03-16",
+     "to": "2021-09-20",
+     "unit": "Punjab",
+     "acting": false,
+     "note": "Resigned on 18 September 2021; continued until his successor was sworn in"
+    },
+    {
+     "name": "Charanjit Singh Channi",
+     "wd": "Q5073934",
+     "party": "inc",
+     "from": "2021-09-20",
+     "to": "2022-03-16",
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Bhagwant Mann",
+     "wd": "Q4900687",
+     "party": "aap",
+     "from": "2022-03-16",
+     "to": null,
+     "unit": "Punjab",
+     "acting": false
+    },
+    {
+     "name": "Gian Singh Rarewala",
+     "wd": "Q16008783",
+     "party": "ind",
+     "from": "1949-01-13",
+     "to": "1951-05-23",
+     "unit": "Patiala and East Punjab States Union",
+     "acting": false,
+     "note": "Premier, later Chief Minister, of PEPSU"
+    },
+    {
+     "name": "Raghbir Singh",
+     "wd": null,
+     "party": "inc",
+     "from": "1951-05-23",
+     "to": "1952-04-22",
+     "unit": "Patiala and East Punjab States Union",
+     "acting": false
+    },
+    {
+     "name": "Gian Singh Rarewala",
+     "wd": "Q16008783",
+     "party": "ind",
+     "from": "1952-04-22",
+     "to": "1953-03-05",
+     "unit": "Patiala and East Punjab States Union",
+     "acting": false,
+     "note": "Led a United Front ministry of non-Congress members"
+    },
+    {
+     "name": "Raghbir Singh",
+     "wd": null,
+     "party": "inc",
+     "from": "1954-03-08",
+     "to": "1955-01-12",
+     "unit": "Patiala and East Punjab States Union",
+     "acting": false,
+     "note": "Died in office"
+    },
+    {
+     "name": "Brish Bhan",
+     "wd": "Q65588818",
+     "party": "inc",
+     "from": "1955-01-12",
+     "to": "1956-11-01",
+     "unit": "Patiala and East Punjab States Union",
+     "acting": false,
+     "note": "Held office until PEPSU merged into Punjab"
+    }
+   ],
+   "governors": [
+    {
+     "name": "C. M. Trivedi",
+     "wd": "Q5071509",
+     "from": "1947-08-15",
+     "to": "1953-03-11",
+     "acting": false,
+     "title": "Governor",
+     "note": "Governor of East Punjab until 26 January 1950"
+    },
+    {
+     "name": "C. P. N. Singh",
+     "wd": "Q5071023",
+     "from": "1953-03-11",
+     "to": "1958-09-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "N. V. Gadgil",
+     "wd": "Q6965275",
+     "from": "1958-09-15",
+     "to": "1962-10-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Pattom A. Thanu Pillai",
+     "wd": "Q3595542",
+     "from": "1962-10-01",
+     "to": "1964-05-04",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hafiz Mohamad Ibrahim",
+     "wd": "Q17421384",
+     "from": "1964-05-04",
+     "to": "1965-09-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ujjal Singh",
+     "wd": "Q7423737",
+     "from": "1965-09-01",
+     "to": "1966-06-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Dharma Vira",
+     "wd": "Q5269254",
+     "from": "1966-06-27",
+     "to": "1967-06-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mehar Singh",
+     "wd": null,
+     "from": "1967-06-01",
+     "to": "1967-10-16",
+     "acting": true,
+     "title": "Governor",
+     "note": "Chief Justice, Punjab and Haryana High Court"
+    },
+    {
+     "name": "D. C. Pavate",
+     "wd": "Q5203531",
+     "from": "1967-10-16",
+     "to": "1973-05-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mahendra Mohan Choudhry",
+     "wd": "Q6733751",
+     "from": "1973-05-21",
+     "to": "1977-09-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ranjit Singh Narula",
+     "wd": "Q17495841",
+     "from": "1977-09-01",
+     "to": "1977-09-24",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Jaisukhlal Hathi",
+     "wd": "Q6124294",
+     "from": "1977-09-24",
+     "to": "1981-08-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Amin ud-din Ahmad Khan",
+     "wd": "Q4746334",
+     "from": "1981-08-26",
+     "to": "1982-04-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Marri Chenna Reddy",
+     "wd": "Q3764358",
+     "from": "1982-04-21",
+     "to": "1983-02-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surjit Singh Sandhawalia",
+     "wd": "Q17495928",
+     "from": "1983-02-07",
+     "to": "1983-02-21",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Anant Prasad Sharma",
+     "wd": "Q16012160",
+     "from": "1983-02-21",
+     "to": "1983-10-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bhairab Dutt Pande",
+     "wd": "Q4900784",
+     "from": "1983-10-10",
+     "to": "1984-07-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "K. T. Satarawala",
+     "wd": "Q23062552",
+     "from": "1984-07-03",
+     "to": "1985-03-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Arjun Singh",
+     "wd": "Q3309208",
+     "from": "1985-03-14",
+     "to": "1985-11-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hokishe Sema",
+     "wd": "Q5878019",
+     "from": "1985-11-14",
+     "to": "1985-11-26",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "Shankar Dayal Sharma",
+     "wd": "Q332157",
+     "from": "1985-11-26",
+     "to": "1986-04-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Siddhartha Shankar Ray",
+     "wd": "Q983457",
+     "from": "1986-04-02",
+     "to": "1989-12-08",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Nirmal Kumar Mukarji",
+     "wd": "Q16015579",
+     "from": "1989-12-08",
+     "to": "1990-06-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Virendra Verma",
+     "wd": "Q7933699",
+     "from": "1990-06-14",
+     "to": "1990-12-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Om Prakash Malhotra",
+     "wd": "Q7089352",
+     "from": "1990-12-18",
+     "to": "1991-08-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surendra Nath",
+     "wd": "Q17496610",
+     "from": "1991-08-07",
+     "to": "1994-07-09",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "Sudhakar Panditrao Kurdukar",
+     "wd": null,
+     "from": "1994-07-10",
+     "to": "1994-09-18",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "B. K. N. Chhibber",
+     "wd": "Q62476923",
+     "from": "1994-09-18",
+     "to": "1999-11-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "J. F. R. Jacob",
+     "wd": "Q6105676",
+     "from": "1999-11-27",
+     "to": "2003-05-08",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "O. P. Verma",
+     "wd": "Q6224007",
+     "from": "2003-05-08",
+     "to": "2004-11-03",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Akhlaqur Rahman Kidwai",
+     "wd": "Q3633158",
+     "from": "2004-11-03",
+     "to": "2004-11-16",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge"
+    },
+    {
+     "name": "S. F. Rodrigues",
+     "wd": "Q304000",
+     "from": "2004-11-16",
+     "to": "2010-01-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shivraj Patil",
+     "wd": "Q1897174",
+     "from": "2010-01-22",
+     "to": "2015-01-22",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kaptan Singh Solanki",
+     "wd": "Q16105216",
+     "from": "2015-01-22",
+     "to": "2016-08-22",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Haryana)"
+    },
+    {
+     "name": "V. P. Singh Badnore",
+     "wd": "Q7929313",
+     "from": "2016-08-22",
+     "to": "2021-08-30",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Banwarilal Purohit",
+     "wd": "Q4857338",
+     "from": "2021-08-31",
+     "to": "2024-07-28",
+     "acting": false,
+     "title": "Governor",
+     "note": "Additional charge until 11 September 2021"
+    },
+    {
+     "name": "Gulab Chand Kataria",
+     "wd": "Q5617192",
+     "from": "2024-07-31",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Yadavindra Singh",
+     "wd": "Q620287",
+     "from": "1948-07-15",
+     "to": "1956-11-01",
+     "acting": false,
+     "title": "Rajpramukh",
+     "unit": "Patiala and East Punjab States Union",
+     "note": "Rajpramukh of PEPSU (Maharaja of Patiala)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of chief ministers of Punjab (India)",
+     "u": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Punjab_(India)"
+    },
+    {
+     "t": "Wikipedia: List of governors of Punjab (India)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Punjab_(India)"
+    },
+    {
+     "t": "Wikipedia: Patiala and East Punjab States Union",
+     "u": "https://en.wikipedia.org/wiki/Patiala_and_East_Punjab_States_Union"
+    },
+    {
+     "t": "Punjab Vidhan Sabha",
+     "u": "https://punjabassembly.nic.in/"
+    }
+   ]
+  },
+  {
+   "id": "haryana",
+   "name": "Haryana",
+   "type": "state",
+   "formed": "1966-11-01",
+   "formedText": "Haryana was formed on 1 November 1966 from the Hindi-speaking districts of the former State of Punjab.",
+   "act": "The Punjab Reorganisation Act, 1966",
+   "predecessors": [
+    {
+     "name": "Punjab (1950–1966)",
+     "from": "1950-01-26",
+     "to": "1966-10-31"
+    }
+   ],
+   "capital": "Chandigarh",
+   "seats": {
+    "assembly": 90,
+    "lokSabha": 10
+   },
+   "cms": [
+    {
+     "name": "Bhagwat Dayal Sharma",
+     "wd": "Q4833952",
+     "party": "inc",
+     "from": "1966-11-01",
+     "to": "1967-03-23",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Rao Birender Singh",
+     "wd": "Q2657838",
+     "party": "vhp",
+     "from": "1967-03-24",
+     "to": "1967-11-20",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "inc",
+     "from": "1968-05-21",
+     "to": "1975-12-01",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Banarsi Das Gupta",
+     "wd": "Q304693",
+     "party": "inc",
+     "from": "1975-12-01",
+     "to": "1977-04-30",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Devi Lal",
+     "wd": "Q1764533",
+     "party": "janata",
+     "from": "1977-06-21",
+     "to": "1979-06-28",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Bhajan Lal",
+     "wd": "Q4900831",
+     "party": "inc",
+     "from": "1979-06-28",
+     "to": "1986-06-05",
+     "unit": "Haryana",
+     "acting": false,
+     "note": "Took office as a Janata Party leader; moved with his ministry to the Congress (I) in January 1980"
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "inc",
+     "from": "1986-06-05",
+     "to": "1987-06-20",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Devi Lal",
+     "wd": "Q1764533",
+     "party": "lkd",
+     "from": "1987-06-20",
+     "to": "1989-12-02",
+     "unit": "Haryana",
+     "acting": false,
+     "note": "Lok Dal; later Janata Dal"
+    },
+    {
+     "name": "Om Prakash Chautala",
+     "wd": "Q3195894",
+     "party": "jd",
+     "from": "1989-12-02",
+     "to": "1990-05-22",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Banarsi Das Gupta",
+     "wd": "Q304693",
+     "party": "jd",
+     "from": "1990-05-22",
+     "to": "1990-07-12",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Om Prakash Chautala",
+     "wd": "Q3195894",
+     "party": "jd",
+     "from": "1990-07-12",
+     "to": "1990-07-17",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Hukam Singh",
+     "wd": "Q5935381",
+     "party": "jd",
+     "from": "1990-07-17",
+     "to": "1991-03-22",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Om Prakash Chautala",
+     "wd": "Q3195894",
+     "party": "jds_sj",
+     "from": "1991-03-22",
+     "to": "1991-04-06",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Bhajan Lal",
+     "wd": "Q4900831",
+     "party": "inc",
+     "from": "1991-06-23",
+     "to": "1996-05-11",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Bansi Lal",
+     "wd": "Q3634914",
+     "party": "hvp",
+     "from": "1996-05-11",
+     "to": "1999-07-24",
+     "unit": "Haryana",
+     "acting": false
+    },
+    {
+     "name": "Om Prakash Chautala",
+     "wd": "Q3195894",
+     "party": "inld",
+     "from": "1999-07-24",
+     "to": "2005-03-05",
+     "unit": "Haryana",
+     "acting": false,
+     "note": "Re-sworn on 2 March 2000 after the 2000 election"
+    },
+    {
+     "name": "Bhupinder Singh Hooda",
+     "wd": "Q3523063",
+     "party": "inc",
+     "from": "2005-03-05",
+     "to": "2014-10-26",
+     "unit": "Haryana",
+     "acting": false,
+     "note": "Re-sworn on 25 October 2009"
+    },
+    {
+     "name": "Manohar Lal Khattar",
+     "wd": "Q18336221",
+     "party": "bjp",
+     "from": "2014-10-26",
+     "to": "2024-03-12",
+     "unit": "Haryana",
+     "acting": false,
+     "note": "Re-sworn on 27 October 2019"
+    },
+    {
+     "name": "Nayab Singh Saini",
+     "wd": "Q28408160",
+     "party": "bjp",
+     "from": "2024-03-12",
+     "to": null,
+     "unit": "Haryana",
+     "acting": false,
+     "note": "Re-sworn on 17 October 2024 after the 2024 election"
+    }
+   ],
+   "governors": [
+    {
+     "name": "Dharma Vira",
+     "wd": "Q5269254",
+     "from": "1966-11-01",
+     "to": "1967-09-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. N. Chakraborty",
+     "wd": "Q4916197",
+     "from": "1967-09-15",
+     "to": "1976-03-26",
+     "acting": false,
+     "title": "Governor",
+     "note": "Died in office"
+    },
+    {
+     "name": "Ranjit Singh Narula",
+     "wd": "Q17495841",
+     "from": "1976-03-27",
+     "to": "1976-08-13",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Jaisukhlal Hathi",
+     "wd": "Q6124294",
+     "from": "1976-08-14",
+     "to": "1977-09-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Harcharan Singh Brar",
+     "wd": "Q1584960",
+     "from": "1977-09-24",
+     "to": "1979-12-09",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surjit Singh Sandhawalia",
+     "wd": "Q17495928",
+     "from": "1979-12-10",
+     "to": "1980-02-27",
+     "acting": true,
+     "title": "Governor"
+    },
+    {
+     "name": "Ganpatrao Devji Tapase",
+     "wd": "Q5521474",
+     "from": "1980-02-28",
+     "to": "1984-06-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. H. Burney",
+     "wd": "Q7387654",
+     "from": "1984-06-14",
+     "to": "1988-02-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hari Anand Barari",
+     "wd": "Q17495718",
+     "from": "1988-02-22",
+     "to": "1990-02-06",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Dhanik Lal Mandal",
+     "wd": "Q5268980",
+     "from": "1990-02-07",
+     "to": "1995-06-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mahabir Prasad",
+     "wd": "Q337001",
+     "from": "1995-06-14",
+     "to": "2000-06-18",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Babu Parmanand",
+     "wd": "Q4838057",
+     "from": "2000-06-19",
+     "to": "2004-07-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "O. P. Verma",
+     "wd": "Q6224007",
+     "from": "2004-07-02",
+     "to": "2004-07-07",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Punjab)"
+    },
+    {
+     "name": "Akhlaqur Rahman Kidwai",
+     "wd": "Q3633158",
+     "from": "2004-07-07",
+     "to": "2009-07-27",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Jagannath Pahadia",
+     "wd": "Q1896702",
+     "from": "2009-07-27",
+     "to": "2014-07-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kaptan Singh Solanki",
+     "wd": "Q16105216",
+     "from": "2014-07-27",
+     "to": "2018-08-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Satyadeo Narain Arya",
+     "wd": "Q20312274",
+     "from": "2018-08-25",
+     "to": "2021-07-14",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bandaru Dattatreya",
+     "wd": "Q4854461",
+     "from": "2021-07-15",
+     "to": "2025-07-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Ashim Kumar Ghosh",
+     "wd": "Q135317452",
+     "from": "2025-07-21",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of chief ministers of Haryana",
+     "u": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Haryana"
+    },
+    {
+     "t": "Wikipedia: List of governors of Haryana",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Haryana"
+    },
+    {
+     "t": "Lok Bhavan Haryana",
+     "u": "https://lokbhavan.haryana.gov.in/"
+    },
+    {
+     "t": "Haryana Vidhan Sabha",
+     "u": "https://haryanaassembly.gov.in/"
+    }
+   ]
+  },
+  {
+   "id": "himachal-pradesh",
+   "name": "Himachal Pradesh",
+   "type": "state",
+   "formed": "1971-01-25",
+   "formedText": "Formed in 1948 from hill princely states, Himachal Pradesh was a Part C State, then a Union territory from 1956, with a legislature again from 1963. It became a full State on 25 January 1971.",
+   "act": "The State of Himachal Pradesh Act, 1970",
+   "predecessors": [
+    {
+     "name": "Himachal Pradesh (Chief Commissioner's province / Part C State)",
+     "from": "1948-04-15",
+     "to": "1956-10-31"
+    },
+    {
+     "name": "Union territory of Himachal Pradesh",
+     "from": "1956-11-01",
+     "to": "1971-01-24"
+    }
+   ],
+   "capital": "Shimla (Dharamshala is the second, winter capital)",
+   "seats": {
+    "assembly": 68,
+    "lokSabha": 4
+   },
+   "cms": [
+    {
+     "name": "Yashwant Singh Parmar",
+     "wd": "Q3633927",
+     "party": "inc",
+     "from": "1952-03-08",
+     "to": "1956-10-31",
+     "unit": "Himachal Pradesh (Part C State)",
+     "acting": false,
+     "note": "The post lapsed when Himachal Pradesh became a Union territory without a legislature on 1 November 1956"
+    },
+    {
+     "name": "Yashwant Singh Parmar",
+     "wd": "Q3633927",
+     "party": "inc",
+     "from": "1963-07-01",
+     "to": "1977-01-28",
+     "unit": "Union territory of Himachal Pradesh",
+     "acting": false,
+     "note": "Chief Minister of the Union territory until statehood on 25 January 1971, then of the State"
+    },
+    {
+     "name": "Thakur Ram Lal",
+     "wd": "Q2155313",
+     "party": "inc",
+     "from": "1977-01-28",
+     "to": "1977-04-30",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Shanta Kumar",
+     "wd": "Q2045095",
+     "party": "janata",
+     "from": "1977-06-22",
+     "to": "1980-02-14",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Thakur Ram Lal",
+     "wd": "Q2155313",
+     "party": "inc",
+     "from": "1980-02-14",
+     "to": "1983-04-08",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Virbhadra Singh",
+     "wd": "Q777478",
+     "party": "inc",
+     "from": "1983-04-08",
+     "to": "1990-03-05",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Shanta Kumar",
+     "wd": "Q2045095",
+     "party": "bjp",
+     "from": "1990-03-05",
+     "to": "1992-12-15",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Virbhadra Singh",
+     "wd": "Q777478",
+     "party": "inc",
+     "from": "1993-12-03",
+     "to": "1998-03-24",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Prem Kumar Dhumal",
+     "wd": "Q3520354",
+     "party": "bjp",
+     "from": "1998-03-24",
+     "to": "2003-03-06",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Virbhadra Singh",
+     "wd": "Q777478",
+     "party": "inc",
+     "from": "2003-03-06",
+     "to": "2007-12-30",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Prem Kumar Dhumal",
+     "wd": "Q3520354",
+     "party": "bjp",
+     "from": "2007-12-30",
+     "to": "2012-12-25",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Virbhadra Singh",
+     "wd": "Q777478",
+     "party": "inc",
+     "from": "2012-12-25",
+     "to": "2017-12-27",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Jai Ram Thakur",
+     "wd": "Q6123452",
+     "party": "bjp",
+     "from": "2017-12-27",
+     "to": "2022-12-11",
+     "unit": "Himachal Pradesh",
+     "acting": false
+    },
+    {
+     "name": "Sukhvinder Singh Sukhu",
+     "wd": "Q112191581",
+     "party": "inc",
+     "from": "2022-12-11",
+     "to": null,
+     "unit": "Himachal Pradesh",
+     "acting": false
+    }
+   ],
+   "governors": [
+    {
+     "name": "K. S. Himmatsinhji",
+     "wd": "Q18125590",
+     "from": "1952-03-01",
+     "to": "1954-12-31",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Himachal Pradesh (Part C State)"
+    },
+    {
+     "name": "Bajrang Bahadur Singh",
+     "wd": "Q4848944",
+     "from": "1955-01-01",
+     "to": "1963-08-13",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "note": "Lieutenant Governor, later Administrator, as the territory's status changed"
+    },
+    {
+     "name": "Bhagwan Sahay",
+     "wd": "Q4900675",
+     "from": "1963-08-14",
+     "to": "1966-02-25",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Himachal Pradesh"
+    },
+    {
+     "name": "V. Viswanathan",
+     "wd": "Q7906300",
+     "from": "1966-02-26",
+     "to": "1967-05-06",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Himachal Pradesh"
+    },
+    {
+     "name": "Om Parkash",
+     "wd": null,
+     "from": "1967-05-07",
+     "to": "1967-05-15",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Himachal Pradesh"
+    },
+    {
+     "name": "Kanwar Bahadur Singh",
+     "wd": "Q6365742",
+     "from": "1967-05-16",
+     "to": "1971-01-24",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Himachal Pradesh"
+    },
+    {
+     "name": "S. Chakravarti",
+     "wd": null,
+     "from": "1971-01-25",
+     "to": "1977-02-16",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Amin ud-din Ahmad Khan",
+     "wd": "Q4746334",
+     "from": "1977-02-17",
+     "to": "1981-08-25",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "A. K. Banerji",
+     "wd": "Q13158428",
+     "from": "1981-08-26",
+     "to": "1983-04-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hokishe Sema",
+     "wd": "Q5878019",
+     "from": "1983-04-16",
+     "to": "1986-03-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "P. D. Desai",
+     "wd": null,
+     "from": "1986-03-08",
+     "to": "1986-04-16",
+     "acting": true,
+     "title": "Governor",
+     "note": "Chief Justice, Himachal Pradesh High Court"
+    },
+    {
+     "name": "R. K. S. Ghandhi",
+     "wd": "Q7382534",
+     "from": "1986-04-17",
+     "to": "1987-12-02",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "S. M. H. Burney",
+     "wd": "Q7387654",
+     "from": "1987-12-02",
+     "to": "1988-01-10",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Haryana)"
+    },
+    {
+     "name": "R. K. S. Ghandhi",
+     "wd": "Q7382534",
+     "from": "1988-01-11",
+     "to": "1989-12-20",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Hari Anand Barari",
+     "wd": "Q17495718",
+     "from": "1989-12-20",
+     "to": "1990-01-12",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Haryana)"
+    },
+    {
+     "name": "R. K. S. Ghandhi",
+     "wd": "Q7382534",
+     "from": "1990-01-13",
+     "to": "1990-02-15",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "B. Rachaiah",
+     "wd": "Q4834168",
+     "from": "1990-02-16",
+     "to": "1990-12-19",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Virendra Verma",
+     "wd": "Q7933699",
+     "from": "1990-12-20",
+     "to": "1993-01-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surendra Nath",
+     "wd": "Q17496610",
+     "from": "1993-01-30",
+     "to": "1993-02-10",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Punjab)"
+    },
+    {
+     "name": "Bali Ram Bhagat",
+     "wd": "Q2604943",
+     "from": "1993-02-11",
+     "to": "1993-06-29",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Gulsher Ahmed",
+     "wd": "Q5617892",
+     "from": "1993-06-30",
+     "to": "1993-11-26",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Surendra Nath",
+     "wd": "Q17496610",
+     "from": "1993-11-27",
+     "to": "1994-07-09",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Punjab); died in office"
+    },
+    {
+     "name": "Viswanathan Ratnam",
+     "wd": "Q60733312",
+     "from": "1994-07-10",
+     "to": "1994-07-30",
+     "acting": true,
+     "title": "Governor",
+     "note": "Chief Justice, Himachal Pradesh High Court"
+    },
+    {
+     "name": "Sudhakarrao Naik",
+     "wd": "Q7406163",
+     "from": "1994-07-30",
+     "to": "1995-09-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mahabir Prasad",
+     "wd": "Q337001",
+     "from": "1995-09-18",
+     "to": "1995-11-17",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Haryana)"
+    },
+    {
+     "name": "Sheila Kaul",
+     "wd": "Q7493078",
+     "from": "1995-11-17",
+     "to": "1996-04-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Mahabir Prasad",
+     "wd": "Q337001",
+     "from": "1996-04-23",
+     "to": "1997-07-25",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Haryana)"
+    },
+    {
+     "name": "V. S. Ramadevi",
+     "wd": "Q6543227",
+     "from": "1997-07-26",
+     "to": "1999-12-01",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Vishnu Kant Shastri",
+     "wd": "Q3634902",
+     "from": "1999-12-02",
+     "to": "2000-11-23",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Suraj Bhan",
+     "wd": "Q7645325",
+     "from": "2000-11-23",
+     "to": "2003-05-07",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Vishnu Sadashiv Kokje",
+     "wd": "Q7935979",
+     "from": "2003-05-08",
+     "to": "2008-07-19",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Prabha Rau",
+     "wd": "Q584951",
+     "from": "2008-07-19",
+     "to": "2010-01-24",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Urmila Singh",
+     "wd": "Q1896758",
+     "from": "2010-01-25",
+     "to": "2015-01-28",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kalyan Singh",
+     "wd": "Q3633385",
+     "from": "2015-01-28",
+     "to": "2015-08-12",
+     "acting": true,
+     "title": "Governor",
+     "note": "Additional charge (Governor of Rajasthan)"
+    },
+    {
+     "name": "Acharya Devvrat",
+     "wd": "Q20781437",
+     "from": "2015-08-12",
+     "to": "2019-07-21",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kalraj Mishra",
+     "wd": "Q6354410",
+     "from": "2019-07-22",
+     "to": "2019-09-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Bandaru Dattatreya",
+     "wd": "Q4854461",
+     "from": "2019-09-11",
+     "to": "2021-07-13",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Rajendra Arlekar",
+     "wd": "Q15960598",
+     "from": "2021-07-13",
+     "to": "2023-02-17",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Shiv Pratap Shukla",
+     "wd": "Q7499213",
+     "from": "2023-02-18",
+     "to": "2026-03-10",
+     "acting": false,
+     "title": "Governor"
+    },
+    {
+     "name": "Kavinder Gupta",
+     "wd": null,
+     "from": "2026-03-10",
+     "to": null,
+     "acting": false,
+     "title": "Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of chief ministers of Himachal Pradesh",
+     "u": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Himachal_Pradesh"
+    },
+    {
+     "t": "Wikipedia: List of governors of Himachal Pradesh",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Himachal_Pradesh"
+    },
+    {
+     "t": "Himachal Pradesh Vidhan Sabha",
+     "u": "https://hpvidhansabha.nic.in/"
+    },
+    {
+     "t": "All India Radio News: Kavinder Gupta takes oath as Governor (10 March 2026)",
+     "u": "https://www.newsonair.gov.in/kavinder-gupta-takes-oath-as-30th-governor-of-himachal-pradesh"
+    }
+   ]
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "type": "ut-legislature",
+   "formed": "1992-02-01",
+   "formedText": "Delhi was a Part C State with an elected ministry from 1952 to 1956, then a Union territory. From 1966 to 1990 it had a Metropolitan Council, whose executive was led by a Chief Executive Councillor. The 69th Amendment (1991) created the National Capital Territory with an elected Legislative Assembly, first elected in 1993.",
+   "act": "The Government of National Capital Territory of Delhi Act, 1991 (with the Constitution (Sixty-ninth Amendment) Act, 1991)",
+   "predecessors": [
+    {
+     "name": "Delhi (Part C State)",
+     "from": "1950-01-26",
+     "to": "1956-10-31"
+    },
+    {
+     "name": "Union territory of Delhi",
+     "from": "1956-11-01",
+     "to": "1992-01-31"
+    }
+   ],
+   "capital": "New Delhi",
+   "seats": {
+    "assembly": 70,
+    "lokSabha": 7
+   },
+   "note": "Metropolitan Council era (1966–1990): the Chief Executive Councillors were Vijay Kumar Malhotra (1967–1972), Radha Raman (1972–1977), Kidar Nath Sahni (1977–1980) and Jag Parvesh Chandra (1983–1990); exact dates are not established here. Chief Commissioners (1948–1966) are also omitted for want of exact dates.",
+   "cms": [
+    {
+     "name": "Brahm Prakash",
+     "wd": "Q5088068",
+     "party": "inc",
+     "from": "1952-03-17",
+     "to": "1955-02-12",
+     "unit": "Delhi (Part C State)",
+     "acting": false
+    },
+    {
+     "name": "Gurmukh Nihal Singh",
+     "wd": "Q17279338",
+     "party": "inc",
+     "from": "1955-02-12",
+     "to": "1956-11-01",
+     "unit": "Delhi (Part C State)",
+     "acting": false,
+     "note": "The post lapsed when Delhi became a Union territory without a legislature"
+    },
+    {
+     "name": "Madan Lal Khurana",
+     "wd": "Q3595255",
+     "party": "bjp",
+     "from": "1993-12-02",
+     "to": "1996-02-26",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false
+    },
+    {
+     "name": "Sahib Singh Verma",
+     "wd": "Q7399611",
+     "party": "bjp",
+     "from": "1996-02-26",
+     "to": "1998-10-12",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false
+    },
+    {
+     "name": "Sushma Swaraj",
+     "wd": "Q1652493",
+     "party": "bjp",
+     "from": "1998-10-12",
+     "to": "1998-12-03",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false
+    },
+    {
+     "name": "Sheila Dikshit",
+     "wd": "Q464900",
+     "party": "inc",
+     "from": "1998-12-03",
+     "to": "2013-12-28",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false
+    },
+    {
+     "name": "Arvind Kejriwal",
+     "wd": "Q59155",
+     "party": "aap",
+     "from": "2013-12-28",
+     "to": "2014-02-14",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false,
+     "note": "Resigned on 14 February 2014"
+    },
+    {
+     "name": "Arvind Kejriwal",
+     "wd": "Q59155",
+     "party": "aap",
+     "from": "2015-02-14",
+     "to": "2024-09-21",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false,
+     "note": "Re-sworn on 16 February 2020"
+    },
+    {
+     "name": "Atishi",
+     "wd": "Q19559992",
+     "party": "aap",
+     "from": "2024-09-21",
+     "to": "2025-02-20",
+     "unit": "National Capital Territory of Delhi",
+     "acting": false
+    },
+    {
+     "name": "Rekha Gupta",
+     "wd": "Q19560653",
+     "party": "bjp",
+     "from": "2025-02-20",
+     "to": null,
+     "unit": "National Capital Territory of Delhi",
+     "acting": false
+    }
+   ],
+   "governors": [
+    {
+     "name": "Aditya Nath Jha",
+     "wd": "Q4683078",
+     "from": "1966-09-07",
+     "to": "1966-11-01",
+     "acting": false,
+     "title": "Chief Commissioner",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Aditya Nath Jha",
+     "wd": "Q4683078",
+     "from": "1966-11-07",
+     "to": "1972-01-19",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "M. C. Pimputkar",
+     "wd": null,
+     "from": "1972-01-19",
+     "to": "1972-04-23",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Baleshwar Prasad",
+     "wd": null,
+     "from": "1972-04-24",
+     "to": "1974-10-03",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Krishan Chand",
+     "wd": null,
+     "from": "1974-10-03",
+     "to": "1978-03-30",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Dalip Rai Kohli",
+     "wd": null,
+     "from": "1978-03-30",
+     "to": "1980-02-17",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "from": "1980-02-17",
+     "to": "1981-03-30",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Sundar Lal Khurana",
+     "wd": "Q7639211",
+     "from": "1981-03-30",
+     "to": "1982-09-02",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "from": "1982-09-02",
+     "to": "1984-04-25",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "P. G. Gavai",
+     "wd": null,
+     "from": "1984-04-25",
+     "to": "1984-11-04",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi",
+     "note": "End date according to secondary lists; sources differ by a day"
+    },
+    {
+     "name": "M. M. K. Wali",
+     "wd": null,
+     "from": "1984-11-04",
+     "to": "1985-11-15",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi",
+     "note": "Dates according to secondary lists"
+    },
+    {
+     "name": "H. L. Kapur",
+     "wd": null,
+     "from": "1985-11-16",
+     "to": "1988-08-03",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Romesh Bhandari",
+     "wd": "Q7363169",
+     "from": "1988-08-04",
+     "to": "1989-12-11",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi"
+    },
+    {
+     "name": "Arjan Singh",
+     "wd": "Q4791529",
+     "from": "1989-12-12",
+     "to": "1990-12",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Delhi",
+     "note": "Exact end day in December 1990 not established"
+    },
+    {
+     "name": "Markandey Singh",
+     "wd": null,
+     "from": "1990-12",
+     "to": "1992-05-04",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "note": "Exact start day in December 1990 not established"
+    },
+    {
+     "name": "P. K. Dave",
+     "wd": null,
+     "from": "1992-05-04",
+     "to": "1997-01-04",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Tejendra Khanna",
+     "wd": "Q1898849",
+     "from": "1997-01-04",
+     "to": "1998-04-20",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Vijai Kapoor",
+     "wd": "Q16730581",
+     "from": "1998-04-20",
+     "to": "2004-06-09",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Banwari Lal Joshi",
+     "wd": "Q1898542",
+     "from": "2004-06-09",
+     "to": "2007-04-09",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Tejendra Khanna",
+     "wd": "Q1898849",
+     "from": "2007-04-09",
+     "to": "2013-07-09",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Najeeb Jung",
+     "wd": "Q6959958",
+     "from": "2013-07-09",
+     "to": "2016-12-22",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Anil Baijal",
+     "wd": "Q28086313",
+     "from": "2016-12-31",
+     "to": "2022-05-18",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Vinai Kumar Saxena",
+     "wd": "Q112117305",
+     "from": "2022-05-26",
+     "to": "2026-03-11",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Taranjit Singh Sandhu",
+     "wd": "Q76849931",
+     "from": "2026-03-11",
+     "to": null,
+     "acting": false,
+     "title": "Lieutenant Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of chief ministers of Delhi",
+     "u": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Delhi"
+    },
+    {
+     "t": "Wikipedia: List of lieutenant governors of Delhi",
+     "u": "https://en.wikipedia.org/wiki/List_of_lieutenant_governors_of_Delhi"
+    },
+    {
+     "t": "Wikipedia: Delhi Metropolitan Council",
+     "u": "https://en.wikipedia.org/wiki/Delhi_Metropolitan_Council"
+    },
+    {
+     "t": "The Tribune: Taranjit Singh Sandhu sworn in as Delhi's 23rd Lieutenant Governor",
+     "u": "https://www.tribuneindia.com/news/delhi/taranjit-singh-sandhu-sworn-in-as-delhis-23rd-lieutenant-governor/"
+    }
+   ]
+  },
+  {
+   "id": "jammu-and-kashmir",
+   "name": "Jammu and Kashmir",
+   "type": "ut-legislature",
+   "formed": "2019-10-31",
+   "formedText": "The princely State of Jammu and Kashmir acceded to India on 26 October 1947 and had a special status under Article 370, with its own constitution and a Prime Minister until 1965. In August 2019 that status ended, and on 31 October 2019 the State was reorganised into two Union territories: Jammu and Kashmir, with a legislature, and Ladakh.",
+   "act": "The Jammu and Kashmir Reorganisation Act, 2019",
+   "predecessors": [
+    {
+     "name": "State of Jammu and Kashmir",
+     "from": "1947-10-26",
+     "to": "2019-10-30"
+    }
+   ],
+   "capital": "Srinagar (summer), Jammu (winter)",
+   "seats": {
+    "assembly": 90,
+    "lokSabha": 5
+   },
+   "cms": [
+    {
+     "name": "Mehr Chand Mahajan",
+     "wd": "Q6809722",
+     "party": "none",
+     "from": "1947-10-26",
+     "to": "1948-03-05",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Prime Minister of Jammu and Kashmir, appointed by the Maharaja on 15 October 1947. Sheikh Abdullah headed an Emergency Administration from 30 October 1947"
+    },
+    {
+     "name": "Sheikh Abdullah",
+     "wd": "Q983328",
+     "party": "jknc",
+     "from": "1948-03-05",
+     "to": "1953-08-09",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Prime Minister of Jammu and Kashmir; dismissed and detained in August 1953"
+    },
+    {
+     "name": "Bakshi Ghulam Mohammad",
+     "wd": "Q4849562",
+     "party": "jknc",
+     "from": "1953-08-09",
+     "to": "1963-10-12",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Prime Minister of Jammu and Kashmir"
+    },
+    {
+     "name": "Khwaja Shamsuddin",
+     "wd": "Q6403437",
+     "party": "jknc",
+     "from": "1963-10-12",
+     "to": "1964-02-29",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Prime Minister of Jammu and Kashmir"
+    },
+    {
+     "name": "Ghulam Mohammed Sadiq",
+     "wd": "Q8963992",
+     "party": "jknc",
+     "from": "1964-02-29",
+     "to": "1965-03-30",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Prime Minister of Jammu and Kashmir; the title changed to Chief Minister on 30 March 1965"
+    },
+    {
+     "name": "Ghulam Mohammed Sadiq",
+     "wd": "Q8963992",
+     "party": "inc",
+     "from": "1965-03-30",
+     "to": "1971-12-12",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "First Chief Minister; the National Conference unit he led merged into the Indian National Congress in 1965. Died in office"
+    },
+    {
+     "name": "Syed Mir Qasim",
+     "wd": "Q7660381",
+     "party": "inc",
+     "from": "1971-12-12",
+     "to": "1975-02-25",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Sheikh Abdullah",
+     "wd": "Q983328",
+     "party": "jknc",
+     "from": "1975-02-25",
+     "to": "1977-03-26",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Sheikh Abdullah",
+     "wd": "Q983328",
+     "party": "jknc",
+     "from": "1977-07-09",
+     "to": "1982-09-08",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Died in office"
+    },
+    {
+     "name": "Farooq Abdullah",
+     "wd": "Q3517911",
+     "party": "jknc",
+     "from": "1982-09-08",
+     "to": "1984-07-02",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Ghulam Mohammad Shah",
+     "wd": "Q1413250",
+     "party": "anc",
+     "from": "1984-07-02",
+     "to": "1986-03-06",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Led a breakaway National Conference group, supported by the Congress"
+    },
+    {
+     "name": "Farooq Abdullah",
+     "wd": "Q3517911",
+     "party": "jknc",
+     "from": "1986-11-07",
+     "to": "1990-01-19",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Farooq Abdullah",
+     "wd": "Q3517911",
+     "party": "jknc",
+     "from": "1996-10-09",
+     "to": "2002-10-18",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Mufti Mohammad Sayeed",
+     "wd": "Q6095720",
+     "party": "jkpdp",
+     "from": "2002-11-02",
+     "to": "2005-11-02",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Ghulam Nabi Azad",
+     "wd": "Q3595131",
+     "party": "inc",
+     "from": "2005-11-02",
+     "to": "2008-07-11",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Omar Abdullah",
+     "wd": "Q2745305",
+     "party": "jknc",
+     "from": "2009-01-05",
+     "to": "2015-01-08",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Mufti Mohammad Sayeed",
+     "wd": "Q6095720",
+     "party": "jkpdp",
+     "from": "2015-03-01",
+     "to": "2016-01-07",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false,
+     "note": "Died in office"
+    },
+    {
+     "name": "Mehbooba Mufti",
+     "wd": "Q6809265",
+     "party": "jkpdp",
+     "from": "2016-04-04",
+     "to": "2018-06-19",
+     "unit": "State of Jammu and Kashmir",
+     "acting": false
+    },
+    {
+     "name": "Omar Abdullah",
+     "wd": "Q2745305",
+     "party": "jknc",
+     "from": "2024-10-16",
+     "to": null,
+     "unit": "Union territory of Jammu and Kashmir",
+     "acting": false
+    }
+   ],
+   "governors": [
+    {
+     "name": "Hari Singh",
+     "wd": null,
+     "from": "1947-10-26",
+     "to": "1949-06-20",
+     "acting": false,
+     "title": "Maharaja",
+     "unit": "State of Jammu and Kashmir",
+     "note": "Ruler who signed the Instrument of Accession; left the State in 1949 and remained titular ruler until the monarchy was abolished in November 1952"
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "from": "1949-06-20",
+     "to": "1952-11-17",
+     "acting": false,
+     "title": "Regent",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "from": "1952-11-17",
+     "to": "1965-03-30",
+     "acting": false,
+     "title": "Sadr-i-Riyasat",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Karan Singh",
+     "wd": "Q1234662",
+     "from": "1965-03-30",
+     "to": "1967-05-15",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Bhagwan Sahay",
+     "wd": "Q4900675",
+     "from": "1967-05-15",
+     "to": "1973-07-03",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "L. K. Jha",
+     "wd": "Q3764143",
+     "from": "1973-07-03",
+     "to": "1981-02-22",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "B. K. Nehru",
+     "wd": "Q743568",
+     "from": "1981-02-22",
+     "to": "1984-04-26",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "from": "1984-04-26",
+     "to": "1989-07-11",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "K. V. Krishna Rao",
+     "wd": "Q6324156",
+     "from": "1989-07-11",
+     "to": "1990-01-19",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Jagmohan",
+     "wd": "Q5924734",
+     "from": "1990-01-19",
+     "to": "1990-05-26",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Girish Chandra Saxena",
+     "wd": "Q5564291",
+     "from": "1990-05-26",
+     "to": "1993-03-12",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "K. V. Krishna Rao",
+     "wd": "Q6324156",
+     "from": "1993-03-12",
+     "to": "1998-05-02",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Girish Chandra Saxena",
+     "wd": "Q5564291",
+     "from": "1998-05-02",
+     "to": "2003-06-04",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "S. K. Sinha",
+     "wd": null,
+     "from": "2003-06-04",
+     "to": "2008-06-25",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "N. N. Vohra",
+     "wd": null,
+     "from": "2008-06-25",
+     "to": "2018-08-23",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir"
+    },
+    {
+     "name": "Satya Pal Malik",
+     "wd": "Q7426876",
+     "from": "2018-08-23",
+     "to": "2019-10-30",
+     "acting": false,
+     "title": "Governor",
+     "unit": "State of Jammu and Kashmir",
+     "note": "Last Governor of the State"
+    },
+    {
+     "name": "Girish Chandra Murmu",
+     "wd": "Q20684902",
+     "from": "2019-10-31",
+     "to": "2020-08-05",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Jammu and Kashmir"
+    },
+    {
+     "name": "Manoj Sinha",
+     "wd": "Q6751189",
+     "from": "2020-08-07",
+     "to": null,
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "unit": "Union territory of Jammu and Kashmir"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of chief ministers of Jammu and Kashmir",
+     "u": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Jammu_and_Kashmir"
+    },
+    {
+     "t": "Wikipedia: List of governors of Jammu and Kashmir",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Jammu_and_Kashmir"
+    },
+    {
+     "t": "Jammu and Kashmir Reorganisation Act, 2019 (India Code)",
+     "u": "https://www.indiacode.nic.in/handle/123456789/11265"
+    },
+    {
+     "t": "Jammu & Kashmir Legislative Assembly",
+     "u": "https://jklegislativeassembly.nic.in/"
+    }
+   ]
+  },
+  {
+   "id": "ladakh",
+   "name": "Ladakh",
+   "type": "ut",
+   "formed": "2019-10-31",
+   "formedText": "Ladakh, comprising the Leh and Kargil districts of the former State of Jammu and Kashmir, became a Union territory without a legislature on 31 October 2019.",
+   "act": "The Jammu and Kashmir Reorganisation Act, 2019",
+   "predecessors": [
+    {
+     "name": "State of Jammu and Kashmir",
+     "from": "1947-10-26",
+     "to": "2019-10-30"
+    }
+   ],
+   "capital": "Leh (Kargil also serves as a seat)",
+   "seats": {
+    "assembly": null,
+    "lokSabha": 1
+   },
+   "cms": [],
+   "governors": [
+    {
+     "name": "R. K. Mathur",
+     "wd": "Q29026584",
+     "from": "2019-10-31",
+     "to": "2023-02-12",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "B. D. Mishra",
+     "wd": "Q41694037",
+     "from": "2023-02-19",
+     "to": "2025-07-18",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Kavinder Gupta",
+     "wd": null,
+     "from": "2025-07-18",
+     "to": "2026-03-09",
+     "acting": false,
+     "title": "Lieutenant Governor",
+     "note": "Left to become Governor of Himachal Pradesh (sworn in there on 10 March 2026)"
+    },
+    {
+     "name": "Vinai Kumar Saxena",
+     "wd": "Q112117305",
+     "from": "2026-03-13",
+     "to": null,
+     "acting": false,
+     "title": "Lieutenant Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of lieutenant governors of Ladakh",
+     "u": "https://en.wikipedia.org/wiki/List_of_lieutenant_governors_of_Ladakh"
+    },
+    {
+     "t": "Ladakh administration: Shri Saxena to take oath as LG on 13 March",
+     "u": "https://ladakh.gov.in/shri-saxena-set-to-take-oath-as-new-lg-of-ladakh-on-13th-march-shri-saxena-succeeds-shri-kavinder-gupta-as-4th-lg-of-ut-ladakh/"
+    }
+   ]
+  },
+  {
+   "id": "chandigarh",
+   "name": "Chandigarh",
+   "type": "ut",
+   "formed": "1966-11-01",
+   "formedText": "Chandigarh became a Union territory on 1 November 1966 and serves as the capital of both Punjab and Haryana. Since 1984 the Governor of Punjab has been its Administrator. Listed here from 2019 only.",
+   "act": "The Punjab Reorganisation Act, 1966",
+   "predecessors": [],
+   "capital": "Chandigarh",
+   "seats": {
+    "assembly": null,
+    "lokSabha": 1
+   },
+   "cms": [],
+   "governors": [
+    {
+     "name": "V. P. Singh Badnore",
+     "wd": "Q7929313",
+     "from": "2016-08-22",
+     "to": "2021-08-30",
+     "acting": false,
+     "title": "Administrator",
+     "note": "Governor of Punjab, ex officio Administrator"
+    },
+    {
+     "name": "Banwarilal Purohit",
+     "wd": "Q4857338",
+     "from": "2021-08-31",
+     "to": "2024-07-28",
+     "acting": false,
+     "title": "Administrator",
+     "note": "Governor of Punjab, ex officio Administrator"
+    },
+    {
+     "name": "Gulab Chand Kataria",
+     "wd": "Q5617192",
+     "from": "2024-07-31",
+     "to": null,
+     "acting": false,
+     "title": "Administrator",
+     "note": "Governor of Punjab, ex officio Administrator"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of administrators of Chandigarh",
+     "u": "https://en.wikipedia.org/wiki/List_of_administrators_of_Chandigarh"
+    },
+    {
+     "t": "Wikipedia: List of governors of Punjab (India)",
+     "u": "https://en.wikipedia.org/wiki/List_of_governors_of_Punjab_(India)"
+    }
+   ]
+  },
+  {
+   "id": "andaman-and-nicobar-islands",
+   "name": "Andaman and Nicobar Islands",
+   "type": "ut",
+   "formed": "1956-11-01",
+   "formedText": "A Union territory since 1956, administered by a Lieutenant Governor since 1982. Listed here from 2019 only.",
+   "act": "The States Reorganisation Act, 1956",
+   "predecessors": [],
+   "capital": "Sri Vijaya Puram (formerly Port Blair)",
+   "seats": {
+    "assembly": null,
+    "lokSabha": 1
+   },
+   "cms": [],
+   "governors": [
+    {
+     "name": "D. K. Joshi",
+     "wd": "Q5266858",
+     "from": "2017-10-08",
+     "to": "2026-09-14",
+     "acting": false,
+     "title": "Lieutenant Governor"
+    },
+    {
+     "name": "Dinesh Sharma",
+     "wd": "Q5278101",
+     "from": "2026-09-15",
+     "to": null,
+     "acting": false,
+     "title": "Lieutenant Governor"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of lieutenant governors of Andaman and Nicobar Islands",
+     "u": "https://en.wikipedia.org/wiki/List_of_lieutenant_governors_of_Andaman_and_Nicobar_Islands"
+    },
+    {
+     "t": "ThePrint: Dinesh Sharma sworn in as Lieutenant Governor",
+     "u": "https://theprint.in/india/dinesh-sharma-sworn-in-as-lieutenant-governor-of-andaman-and-nicobar/3042960/"
+    }
+   ]
+  },
+  {
+   "id": "lakshadweep",
+   "name": "Lakshadweep",
+   "type": "ut",
+   "formed": "1956-11-01",
+   "formedText": "A Union territory since 1956 (named Lakshadweep in 1973), run by an Administrator. Listed here from 2019 only.",
+   "act": "The States Reorganisation Act, 1956",
+   "predecessors": [],
+   "capital": "Kavaratti",
+   "seats": {
+    "assembly": null,
+    "lokSabha": 1
+   },
+   "cms": [],
+   "governors": [
+    {
+     "name": "Mihir Vardhan",
+     "wd": "Q67905040",
+     "from": "2019-07-19",
+     "to": "2019-11-02",
+     "acting": false,
+     "title": "Administrator"
+    },
+    {
+     "name": "Dineshwar Sharma",
+     "wd": "Q19538833",
+     "from": "2019-11-03",
+     "to": "2020-12-04",
+     "acting": false,
+     "title": "Administrator",
+     "note": "Died in office"
+    },
+    {
+     "name": "Praful Khoda Patel",
+     "wd": null,
+     "from": "2020-12-05",
+     "to": null,
+     "acting": false,
+     "title": "Administrator",
+     "note": "Additional charge (Administrator of Dadra and Nagar Haveli and Daman and Diu)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of administrators of Lakshadweep",
+     "u": "https://en.wikipedia.org/wiki/List_of_administrators_of_Lakshadweep"
+    }
+   ]
+  },
+  {
+   "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+   "name": "Dadra and Nagar Haveli and Daman and Diu",
+   "type": "ut",
+   "formed": "2020-01-26",
+   "formedText": "Formed on 26 January 2020 by merging two Union territories, Dadra and Nagar Haveli and Daman and Diu.",
+   "act": "The Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Act, 2019",
+   "predecessors": [
+    {
+     "name": "Dadra and Nagar Haveli",
+     "from": "1961-08-11",
+     "to": "2020-01-25"
+    },
+    {
+     "name": "Daman and Diu",
+     "from": "1987-05-30",
+     "to": "2020-01-25"
+    }
+   ],
+   "capital": "Daman",
+   "seats": {
+    "assembly": null,
+    "lokSabha": 2
+   },
+   "cms": [],
+   "governors": [
+    {
+     "name": "Praful Khoda Patel",
+     "wd": null,
+     "from": "2020-01-26",
+     "to": null,
+     "acting": false,
+     "title": "Administrator"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia: List of administrators of Dadra and Nagar Haveli and Daman and Diu",
+     "u": "https://en.wikipedia.org/wiki/List_of_administrators_of_Dadra_and_Nagar_Haveli_and_Daman_and_Diu"
+    }
+   ]
+  }
+ ],
+ "newParties": {
+  "pjp": "Punjab Janata Party (1967–68)",
+  "vhp": "Vishal Haryana Party",
+  "hvp": "Haryana Vikas Party",
+  "anc": "Awami National Conference (Jammu and Kashmir)"
+ },
+ "unverified": [
+  "Delhi Chief Commissioners 1948–1966 (Shankar Prasada, A. D. Pandit, Bhagwan Sahay, V. Viswanathan) omitted: only years available.",
+  "Delhi Metropolitan Council Chief Executive Councillors (1967–1990) given only as a note with years; exact dates and parties not established.",
+  "Delhi LGs: P. G. Gavai / M. M. K. Wali changeover (3 or 4 Nov 1984) and Wali's end (15 Nov 1985) from secondary lists; Arjan Singh / Markandey Singh changeover known only as December 1990.",
+  "Delhi 'formed' 1992-02-01 is the commencement of the GNCTD Act, 1991, from memory; not checked against the Gazette.",
+  "PEPSU: an interim ministry under Gian Singh Rarewala from 15 July 1948 (before his 13 Jan 1949 swearing-in) is reported by Wikipedia; omitted.",
+  "Ladakh LG dates: R. K. Mathur's end (12 Feb 2023) and B. D. Mishra's start (19 Feb 2023; Wikipedia gives 16 Feb) not confirmed; Kavinder Gupta's end in Ladakh set to 9 Mar 2026 (he was sworn in as HP Governor on 10 Mar; who held charge 10–13 Mar 2026 not established).",
+  "HP Governors: Rajendra Arlekar's end (17 Feb 2023) / Shiv Pratap Shukla's start (18 Feb 2023) from memory; Wikipedia gives 20 Feb. Surendra Nath's first additional-charge spell (30 Jan–10 Feb 1993) inferred because Wikipedia's table overlaps.",
+  "HP Lt Governor 1955–1963 (Bajrang Bahadur Singh) and Om Parkash (May 1967) taken from Wikipedia only; HP Chief Commissioners 1948–1952 omitted.",
+  "Haryana: Satyadeo Narain Arya's end (14 Jul 2021) approximated around Bandaru Dattatreya's oath on 15 Jul 2021. Bhagwat Dayal Sharma's end (23 Mar 1967; Wikipedia table shows 21 Feb 1967) taken from Wikidata.",
+  "Punjab: Banwarilal Purohit's end (28 Jul 2024 per Punjab list; 30 Jul per Chandigarh list).",
+  "J&K: Hari Singh/Karan Singh Regent start 20 June 1949 from memory. Mehr Chand Mahajan is listed from the accession date (26 Oct 1947), though appointed 15 Oct 1947.",
+  "Party labels: Thakur Ram Lal (1980) and Bhajan Lal (1979–80) changed party during their terms; recorded as 'inc' with a note where relevant."
+ ]
+}

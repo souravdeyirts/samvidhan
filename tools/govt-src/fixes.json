@@ -1,0 +1,11 @@
+{
+ "_about": "Corrections applied by tools/build_govt.py after merging the research files. Each names the record by state id (or 'pr' for President's Rule), person name and start date.",
+ "cms": [
+  {"state": "west-bengal", "name": "Ajoy Mukherjee", "from": "1969-02-25", "set": {"to": "1970-03-19", "note": "Resigned on 16 March 1970; President's Rule from 19 March."}, "why": "End date 1970-07-30 overlapped President's Rule"},
+  {"state": "west-bengal", "name": "Ajoy Mukherjee", "from": "1971-04-02", "set": {"to": "1971-06-28"}, "why": "One-day overlap with President's Rule from 28 June 1971"},
+  {"state": "punjab", "name": "Surjit Singh Barnala", "from": "1985-09-29", "set": {"to": "1987-05-11"}, "why": "Government dismissed and President's Rule imposed on 11 May 1987"}
+ ],
+ "pr": [
+  {"state": "punjab", "from": "1980-02-17", "set": {"to": "1980-06-06"}, "why": "Darbara Singh sworn in on 6 June 1980"}
+ ]
+}

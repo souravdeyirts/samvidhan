@@ -1518,5 +1518,49 @@ window.COI_PENDING_AMENDMENTS = [
     "status": "Introduced in the Lok Sabha on 20 August 2025 and referred to a Joint Parliamentary Committee, which deferred adoption of its draft report in 2026; not enacted as of November 2026.",
     "sources": ["https://prsindia.org/billtrack/the-constitution-one-hundred-and-thirtieth-amendment-bill-2025", "https://www.freepressjournal.in/india/parliamentary-panel-defers-adoption-of-report-on-bill-to-remove-pm-cm-detained-for-30-days"],
     "checked": "2026-11"
+  },
+  {
+    "n": 131,
+    "year": 2026,
+    "act": "The Constitution (One Hundred and Thirty-first Amendment) Bill, 2026",
+    "date": "16 April 2026",
+    "pm": "Narendra Modi",
+    "title": "Delimitation and women's reservation (2011 Census)",
+    "outcome": "defeated",
+    "summary": "Would have raised the Lok Sabha's maximum size to 850 (up to 815 from States, 35 from Union territories), let Parliament choose by law which census is used, removed the freeze on readjusting seats until after the first census after 2026 (Arts. 82 and 170), and started women's reservation after a delimitation carried out for that purpose rather than after the next census. Its companion Delimitation Bill, 2026 would have set up a new Delimitation Commission using the latest published census, which in practice meant 2011.",
+    "why": "The government argued that women's reservation had waited decades and should not be delayed past 2029 by the new census. The opposition, especially southern and north-eastern States, objected that redrawing seats on the 2011 Census would shrink their relative share in Parliament.",
+    "articles": ["55", "81", "82", "170", "330", "332", "334A"],
+    "themes": ["elections", "federalism"],
+    "cases": [],
+    "major": false,
+    "status": "Defeated in the Lok Sabha on 17 April 2026: 298 voted for and 230 against, short of the two-thirds of members present and voting (352) that Article 368 requires. It was the first constitutional amendment Bill of the Modi government to be defeated. The companion Delimitation Bill, 2026 was dropped and formally withdrawn on 30 November 2026.",
+    "sources": [
+      "https://prsindia.org/billtrack/the-constitution-131st-amendment-bill-2026",
+      "https://www.livelaw.in/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736",
+      "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+    ],
+    "checked": "2026-12"
+  },
+  {
+    "n": 132,
+    "year": 2026,
+    "act": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026",
+    "date": "30 November 2026",
+    "pm": "Narendra Modi",
+    "title": "Delimitation with a 50% increase in seats for every State",
+    "outcome": "Passed by Parliament",
+    "summary": "A revised version of the defeated 131st Amendment Bill. Every State and Union territory would get 50% more Lok Sabha seats (543 to about 824, within a new maximum of 850), and State Assemblies could grow by 50% (the cap rising from 500 to 650). Each State's share of seats would stay fixed on the 1971 Census until 2051, while constituency boundaries would be redrawn on the latest published census (2011). Women's reservation would start after the first delimitation following commencement. It came with a Delimitation (Second) Bill, 2026.",
+    "why": "By raising every State's seats by the same proportion, the revised Bill answered the main objection to the April Bill, that southern and north-eastern States would lose relative weight; parties that had opposed the first Bill, including the DMK, supported it.",
+    "articles": ["55", "81", "82", "170", "330", "332", "334A"],
+    "themes": ["elections", "federalism"],
+    "cases": [],
+    "major": false,
+    "status": "Introduced in the Lok Sabha on 30 November 2026. Passed by the Lok Sabha on 1 December (363 for, 166 against) and by the Rajya Sabha on 3 December 2026 (177 for, 65 against). Because it changes the representation of States in Parliament, it must also be ratified by at least half the State legislatures before it goes to the President (Art. 368(2)); not yet law as of 4 December 2026.",
+    "sources": [
+      "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828",
+      "https://www.tribuneindia.com/live-blog/india/special-parliament-session-live-rajya-sabha-proceedings-begin-house-set-to-vote-on-delimitation-bill-today"
+    ],
+    "checked": "2026-12"
   }
 ];

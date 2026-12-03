@@ -135,7 +135,7 @@ Readers can select text in any "In plain language" card and highlight it (four c
 - **Basis is mostly inferred.** Acts rarely say which entry they rest on. The basis is marked **stated** only when the Act's own long title shows it (a public-interest declaration, a treaty, or States' resolutions under Art. 252); everything else is marked **inferred** from the subject, and about 37 Acts are marked "basis unclear". Treat it as a guide, not a legal opinion.
 - **79 key Acts explained** (`#/law/<id>`), in 13 groups from criminal justice to federalism: what the Act does, why it matters for the Constitution, key provisions, major changes up to 2026, court rulings, and links to Articles, judgments and rights scenarios. Article, judgment and rights pages link back to them. Fact-checked in November 2026; these change often (for example MGNREGA's replacement in July 2026 and the 2026 Tribunals Reforms Act).
 - **Not covered:** State Acts, rules, regulations and bylaws (there are many thousands); the page points to India Code and the Gazettes.
-- **Rebuild:** download the India Code search pages (the DSpace API, 100 Acts per page), then run `python -I tools/build_laws.py <work-dir> data/laws.js`. The script's docstring describes the inputs.
+- **Rebuild:** the hand-made inputs (key-Act explainers `key*.json`, per-Act subject and basis `out*.jsonl`, and `groups.json`) are kept in `tools/laws-src/`. Edit those, download the India Code search pages (the DSpace API, 100 Acts per page) into the same folder, then run `python -I tools/build_laws.py tools/laws-src data/laws.js`. The script's docstring describes the inputs.
 
 ## Origins (Constituent Assembly)
 

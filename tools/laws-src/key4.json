@@ -1,0 +1,1095 @@
+[
+ {
+  "id": "uapa-1967",
+  "short": "UAPA",
+  "title": "The Unlawful Activities (Prevention) Act, 1967",
+  "year": 1967,
+  "no": "37",
+  "u": "fa986084-35d9-4391-a7e1-9561c880d8bb",
+  "status": "In force. Major amendments in 2004, 2008, 2012 and 2019. In 2026 the Supreme Court gave mixed signals on bail: in January (Gulfisha Fatima) it refused bail to two accused in the Delhi riots conspiracy case while granting it to five others, in May another bench (Syed Iftikhar Andrabi v. NIA) reaffirmed that the bail bar must yield to the right to life and liberty where undertrials have been jailed for years, and days later a third bench referred the question to a larger bench, where it was pending as of November 2026.",
+  "summary": "India's main anti-terror law. It lets the Central Government ban organisations as 'unlawful' or 'terrorist', name individuals as terrorists, and punish terrorist acts, terror funding and membership of banned groups. It also makes bail much harder to get than under ordinary criminal law.",
+  "why": "Article 19 lets the State put reasonable limits on speech, assembly and association in the interest of the sovereignty and integrity of India; those words were added by the 16th Amendment in 1963, and this Act was passed to use them. Because it allows long detention before trial, it constantly tests the promise of personal liberty in Articles 21 and 22.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "1"
+   ],
+   "a": [
+    "19"
+   ],
+   "how": "inferred",
+   "text": "Parliament's power over the defence of India (Union List entry 1), used within the limits the 16th Amendment wrote into Article 19."
+  },
+  "points": [
+   "The Central Government can declare an association 'unlawful' (s. 3); a tribunal headed by a High Court judge must confirm the ban, which can last up to five years at a time.",
+   "Defines a 'terrorist act' (s. 15) and punishes committing, funding, conspiring in or recruiting for terrorism with long prison terms, up to death where someone is killed.",
+   "Being a member of a banned terrorist organisation is itself an offence.",
+   "Since 2019 the government can name an individual, not just a group, as a 'terrorist' in a Schedule to the Act.",
+   "Bail limits (s. 43D(5)): a court must refuse bail if the accusation appears prima facie (on first look) true.",
+   "Police can get up to 180 days, instead of the usual 90, to file a chargesheet if the court allows, before an accused can claim default bail (s. 43D).",
+   "Property linked to terrorism can be attached and forfeited."
+  ],
+  "articles": [
+   "19",
+   "21",
+   "22"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "NIA v. Zahoor Ahmad Shah Watali",
+    "year": 2019,
+    "note": "Held that at the bail stage courts should not examine evidence in detail; if the case appears prima facie true, bail must be refused."
+   },
+   {
+    "name": "Union of India v. K.A. Najeeb",
+    "year": 2021,
+    "note": "Held that the UAPA bail bar does not stop a court from granting bail when trial is long delayed and the accused has spent years in jail, because Article 21 still applies."
+   },
+   {
+    "name": "Arup Bhuyan v. State of Assam",
+    "year": 2023,
+    "note": "A three-judge bench held that mere membership of a banned organisation can be punished under the Act, overruling its own 2011 view that active violence was required."
+   }
+  ],
+  "history": [
+   {
+    "year": 2004,
+    "text": "Terrorism offences moved into this Act after the Prevention of Terrorism Act (POTA) was repealed."
+   },
+   {
+    "year": 2008,
+    "text": "After the Mumbai attacks: stricter bail conditions and longer periods of custody before chargesheet."
+   },
+   {
+    "year": 2012,
+    "text": "Threats to economic security, such as high-quality counterfeit currency, brought within 'terrorist act'."
+   },
+   {
+    "year": 2019,
+    "text": "Government allowed to designate individuals as terrorists; NIA officers given wider powers to investigate and seize property."
+   }
+  ],
+  "scenarios": [
+   "undertrial-long-time",
+   "peaceful-protest",
+   "social-media-post",
+   "arrested-not-told-why"
+  ],
+  "themes": [
+   "life-liberty",
+   "free-speech",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/fa986084-35d9-4391-a7e1-9561c880d8bb"
+   },
+   {
+    "t": "PRS: UAPA Amendment Bill, 2019",
+    "u": "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
+   },
+   {
+    "t": "LiveLaw: 'Bail is rule, jail exception even under UAPA' (May 2026)",
+    "u": "https://www.livelaw.in/top-stories/bail-is-rule-jail-exception-even-under-uapa-supreme-court-534593"
+   }
+  ]
+ },
+ {
+  "id": "nsa-1980",
+  "short": "National Security Act",
+  "title": "The National Security Act, 1980",
+  "year": 1980,
+  "no": "65",
+  "u": "b67d0436-8079-4c58-befe-acb0576c280c",
+  "status": "In force. Used regularly by the Centre and States. In September 2025 climate activist Sonam Wangchuk was detained under it in Ladakh; the Centre revoked the order in March 2026 and the Supreme Court then closed the habeas corpus case without ruling on the merits.",
+  "summary": "A preventive detention law: it lets the government lock someone up without charge or trial to stop them from acting against national security, public order or essential supplies. The detention is reviewed by an Advisory Board of judges, and can last up to a year.",
+  "why": "Article 22 allows preventive detention but sets safeguards: grounds must be told to the detainee, they must be allowed to object, and detention beyond three months needs an Advisory Board's approval. This Act fills in those rules, and courts check it strictly because it takes away liberty without a trial.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "9"
+   ],
+   "a": [
+    "22"
+   ],
+   "how": "inferred",
+   "text": "Union List entry 9 (preventive detention for defence, foreign affairs or security of India) and Concurrent List entry 3 (security of a State, public order, essential supplies), within the safeguards of Article 22."
+  },
+  "points": [
+   "The Central or State Government, or a District Magistrate or Police Commissioner empowered by it, can order detention to prevent a person from acting against the security of India, public order or essential supplies (s. 3).",
+   "Orders by district officers lapse unless the State Government approves them within 12 days.",
+   "The detainee must be told the grounds, normally within 5 days and in exceptional cases within 10 days, and may make a representation against them (s. 8).",
+   "Each case goes to an Advisory Board of persons qualified to be High Court judges; if the Board finds no sufficient cause, the person must be released (ss. 9-12).",
+   "Maximum detention is 12 months, though a fresh order can be made on new facts (s. 13).",
+   "The government can revoke an order at any time (s. 14).",
+   "Detainees have no right to a lawyer before the Advisory Board, a point upheld by the Supreme Court."
+  ],
+  "articles": [
+   "22",
+   "21"
+  ],
+  "cases": [
+   "ak-gopalan",
+   "adm-jabalpur",
+   "maneka-gandhi"
+  ],
+  "otherCases": [
+   {
+    "name": "A.K. Roy v. Union of India",
+    "year": 1982,
+    "note": "Upheld the Act but said its vague terms must be read narrowly and that detainees should be held near home in humane conditions."
+   }
+  ],
+  "history": [
+   {
+    "year": 1980,
+    "text": "Enacted, replacing an ordinance; it followed the repeal in 1978 of the Emergency-era MISA."
+   },
+   {
+    "year": 2026,
+    "text": "Sonam Wangchuk's detention revoked in March after the Supreme Court questioned its grounds."
+   }
+  ],
+  "scenarios": [
+   "arrested-not-told-why",
+   "held-more-than-24-hours",
+   "peaceful-protest"
+  ],
+  "themes": [
+   "life-liberty",
+   "emergency",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/b67d0436-8079-4c58-befe-acb0576c280c"
+   },
+   {
+    "t": "LiveLaw: Supreme Court disposes of Wangchuk detention plea (2026)",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-disposes-plea-challenging-sonam-wangchuks-detention-noting-his-release-527460"
+   }
+  ]
+ },
+ {
+  "id": "afspa-1958",
+  "short": "AFSPA",
+  "title": "The Armed Forces (Special Powers) Act, 1958",
+  "year": 1958,
+  "no": "28",
+  "u": "14da6411-be34-44df-9f03-71a6ec270c75",
+  "status": "In force in parts of the North-East. Covered areas have shrunk since 2022 (it was withdrawn earlier from Tripura in 2015 and Meghalaya in 2018). In September 2026 the Home Ministry extended it for six months from 1 October 2026 in most of Manipur (outside 13 police-station areas) and in parts of Nagaland and Arunachal Pradesh. Jammu and Kashmir has a separate 1990 Act.",
+  "summary": "Gives soldiers and central armed forces special powers in areas declared 'disturbed': to use force, even lethal force, arrest without warrant and search without warrant. It also protects them from prosecution unless the Central Government agrees.",
+  "why": "It deals with using the Union's armed forces to help civil authorities keep order, a Union subject, and with the Union's duty under Article 355 to protect States from internal disturbance. Critics argue it weakens the right to life and to legal remedy under Articles 21 and 32; the government says the powers are needed against insurgency.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "2A"
+   ],
+   "a": [
+    "355"
+   ],
+   "how": "inferred",
+   "text": "Union List entry 2A (deploying Union armed forces in aid of the civil power and their powers while deployed), read with the Union's duty under Article 355."
+  },
+  "points": [
+   "The Governor, or the Central Government, can declare all or part of a State as a 'disturbed area' (s. 3).",
+   "In a disturbed area, an officer may fire on or use force, even causing death, against people breaking orders banning assemblies of five or more or carrying weapons, after giving a warning (s. 4).",
+   "Officers may arrest without a warrant anyone suspected of a cognisable offence, and enter and search premises without a warrant (s. 4).",
+   "Anyone arrested must be handed to the nearest police station with the least possible delay (s. 5).",
+   "No prosecution or lawsuit against a member of the forces without the Central Government's prior sanction (s. 6).",
+   "Declarations are reviewed and renewed, usually every six months."
+  ],
+  "articles": [
+   "21",
+   "355",
+   "32"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Naga People's Movement of Human Rights v. Union of India",
+    "year": 1997,
+    "note": "Upheld the Act but required periodic review of disturbed-area declarations, minimum force, and handing arrested persons to police promptly."
+   },
+   {
+    "name": "Extra Judicial Execution Victim Families Association v. Union of India",
+    "year": 2016,
+    "note": "Held that there is no absolute immunity: deaths caused by excessive force in disturbed areas must be investigated."
+   }
+  ],
+  "history": [
+   {
+    "year": 1972,
+    "text": "Central Government also given power to declare an area disturbed."
+   },
+   {
+    "year": 2022,
+    "text": "Areas under the Act began to be cut back in Assam, Manipur and Nagaland."
+   },
+   {
+    "year": 2026,
+    "text": "Extended again for six months from 1 October in parts of Manipur, Nagaland and Arunachal Pradesh."
+   }
+  ],
+  "scenarios": [
+   "custodial-violence",
+   "arrested-not-told-why",
+   "rights-violated-where-to-go"
+  ],
+  "themes": [
+   "life-liberty",
+   "federalism",
+   "emergency"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/14da6411-be34-44df-9f03-71a6ec270c75"
+   },
+   {
+    "t": "All India Radio: AFSPA extended for six months (Sept 2026)",
+    "u": "https://newsonair.gov.in/centre-extends-afspa-in-disturbed-areas-of-manipur-nagaland-and-arunachal-for-another-6-months/"
+   }
+  ]
+ },
+ {
+  "id": "dma-2005",
+  "short": "Disaster Management Act",
+  "title": "The Disaster Management Act, 2005",
+  "year": 2005,
+  "no": "53",
+  "u": "c749fc23-ea1a-4d98-8ed7-473d0d1d0941",
+  "status": "In force. Amended by the Disaster Management (Amendment) Act, 2025 (assent March 2025). The Act was the legal basis for the national COVID-19 lockdown and orders in 2020-21.",
+  "summary": "Sets up a chain of disaster authorities, from the national level (chaired by the Prime Minister) down to every district, to plan for, respond to and recover from disasters. It creates the National Disaster Response Force, disaster funds, and offences for obstructing relief or raising false alarms.",
+  "why": "Protecting people from floods, cyclones, earthquakes and epidemics is part of the State's duty to protect life under Article 21. The Act also shows cooperative federalism at work: the Centre can issue binding directions across the country in a disaster, while States and districts run most relief.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "23"
+   ],
+   "a": [],
+   "how": "inferred",
+   "text": "The Constitution has no entry for 'disasters'; Parliament is usually said to have relied on Concurrent List entry 23 (social security and social insurance) along with related entries."
+  },
+  "points": [
+   "National Disaster Management Authority (NDMA), chaired by the Prime Minister, lays down national policy and plans (s. 3).",
+   "Every State has a State Disaster Management Authority chaired by the Chief Minister (s. 14), and every district one headed by the Collector (s. 25).",
+   "NDMA must recommend minimum standards of relief, including ex gratia help to families of those who die (s. 12).",
+   "Creates the National Disaster Response Force, a specialist rescue force (s. 44).",
+   "Provides for national and state disaster response and mitigation funds.",
+   "Punishes obstructing officials or refusing to follow directions (s. 51) and spreading false alarms about a disaster (s. 54).",
+   "The 2025 amendment gave legal status to the National Crisis Management Committee and High Level Committee, allowed Urban Disaster Management Authorities for big cities, and provided for national and state disaster databases."
+  ],
+  "articles": [
+   "21",
+   "256",
+   "246"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Gaurav Kumar Bansal v. Union of India",
+    "year": 2021,
+    "note": "Held that NDMA was bound to recommend ex gratia compensation for COVID-19 deaths, leading to payments of Rs 50,000 per death."
+   }
+  ],
+  "history": [
+   {
+    "year": 2020,
+    "text": "First used nationwide to impose the COVID-19 lockdown and related orders."
+   },
+   {
+    "year": 2025,
+    "text": "Amendment Act: statutory crisis committees, urban disaster authorities, disaster databases, and a clearer planning role for NDMA."
+   }
+  ],
+  "scenarios": [
+   "denied-emergency-treatment",
+   "ration-food"
+  ],
+  "themes": [
+   "life-liberty",
+   "federalism",
+   "executive"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/c749fc23-ea1a-4d98-8ed7-473d0d1d0941"
+   },
+   {
+    "t": "PRS: Disaster Management (Amendment) Bill, 2024",
+    "u": "https://prsindia.org/billtrack/the-disaster-management-amendment-bill-2024"
+   },
+   {
+    "t": "National Disaster Management Authority",
+    "u": "https://ndma.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "osa-1923",
+  "short": "Official Secrets Act",
+  "title": "The Official Secrets Act, 1923",
+  "year": 1923,
+  "no": "19",
+  "u": "1f3a00a8-2f8a-4646-9e0d-cef239b84b27",
+  "status": "In force (a colonial-era law continued after 1950). Not significantly amended; the RTI Act, 2005 overrides it where public interest in disclosure outweighs the harm.",
+  "summary": "Punishes spying and the leaking of secret government information, especially about defence and national security. It covers officials who pass on secrets and others who obtain or receive them.",
+  "why": "It protects national security, one of the grounds on which Article 19 lets free speech be limited. Its broad wording clashes with the right to information that courts have read into Article 19(1)(a), so the RTI Act was written to override it where disclosure serves the public interest.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "1"
+   ],
+   "a": [
+    "372"
+   ],
+   "how": "inferred",
+   "text": "A pre-Constitution law that continues under Article 372; today it would fall under Union List entry 1 (defence of India)."
+  },
+  "points": [
+   "Spying (s. 3): approaching prohibited places, or making or passing on plans, codes or information useful to an enemy, for purposes harmful to the safety of the State.",
+   "Spying offences linked to defence works or military matters can carry up to 14 years in prison.",
+   "Wrongful communication (s. 5): passing on secret official information without authority, or knowingly receiving it, is punishable.",
+   "Prohibited places include defence installations and places notified by the government.",
+   "The Right to Information Act, 2005 lets public authorities release information protected by this Act when public interest outweighs the harm, and overrides it where they conflict."
+  ],
+  "articles": [
+   "19",
+   "372"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Yashwant Sinha v. CBI (Rafale review)",
+    "year": 2019,
+    "note": "Rejected the government's plea that leaked defence documents could not be looked at by the Court because of official secrecy."
+   }
+  ],
+  "history": [
+   {
+    "year": 1923,
+    "text": "Enacted under British rule, consolidating earlier official secrets laws."
+   },
+   {
+    "year": 2005,
+    "text": "RTI Act provided that it prevails over this Act and allows disclosure in the public interest."
+   }
+  ],
+  "scenarios": [
+   "government-information",
+   "social-media-post"
+  ],
+  "themes": [
+   "free-speech",
+   "executive"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/1f3a00a8-2f8a-4646-9e0d-cef239b84b27"
+   },
+   {
+    "t": "India Code: Right to Information Act, 2005 (ss. 8 and 22)",
+    "u": "https://indiacode.gov.in/items/37520cf3-5c3f-4c0b-aa4a-5985e6f522bf"
+   }
+  ]
+ },
+ {
+  "id": "contempt-1971",
+  "short": "Contempt of Courts Act",
+  "title": "The Contempt of Courts Act, 1971",
+  "year": 1971,
+  "no": "70",
+  "u": "f27f2e75-5b1c-4e01-aec1-1eacf34e05b0",
+  "status": "In force. Amended in 2006 to let truth be a defence when raised in the public interest and in good faith.",
+  "summary": "Defines what counts as contempt of court and limits how courts can punish it. Civil contempt is wilfully disobeying a court order; criminal contempt is words or acts that scandalise a court, interfere with a case, or obstruct justice.",
+  "why": "Articles 129 and 215 make the Supreme Court and High Courts 'courts of record' with power to punish contempt, and Article 19(2) allows contempt as a limit on free speech. The Act sets fair procedures and maximum punishments, balancing respect for courts against the right to criticise them.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "14"
+   ],
+   "a": [
+    "129",
+    "215"
+   ],
+   "how": "inferred",
+   "text": "Concurrent List entry 14 (contempt of court) and Union List entry 77 (Supreme Court, including contempt of that Court), alongside the courts' own powers in Articles 129 and 215."
+  },
+  "points": [
+   "Defines civil contempt (wilful disobedience of a court order or breach of an undertaking) and criminal contempt (scandalising or lowering the authority of a court, prejudicing a case, or obstructing justice) (s. 2).",
+   "Fair and accurate reporting of court proceedings, and fair criticism of a decided case, are not contempt (ss. 4 and 5).",
+   "Punishment: up to six months' simple imprisonment, a fine up to Rs 2,000, or both; a genuine apology can end the case (s. 12).",
+   "No punishment unless the contempt substantially interferes with justice; truth is a defence if raised in the public interest and in good faith (s. 13).",
+   "A private person needs the Attorney General's or Advocate General's consent to start criminal contempt proceedings; courts can also act on their own (s. 15).",
+   "Proceedings must start within one year of the alleged contempt (s. 20)."
+  ],
+  "articles": [
+   "129",
+   "215",
+   "19",
+   "142"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Supreme Court Bar Association v. Union of India",
+    "year": 1998,
+    "note": "Held that in contempt cases the Supreme Court cannot suspend a lawyer's licence, which is for the Bar Councils."
+   },
+   {
+    "name": "In re Prashant Bhushan",
+    "year": 2020,
+    "note": "Held a lawyer guilty of criminal contempt for two tweets and fined him Re 1, reviving debate on the 'scandalising' offence."
+   }
+  ],
+  "history": [
+   {
+    "year": 1971,
+    "text": "Enacted on the recommendations of the H.N. Sanyal Committee, replacing the 1952 Act."
+   },
+   {
+    "year": 2006,
+    "text": "Truth allowed as a defence; contempt punishable only if it substantially interferes with justice."
+   }
+  ],
+  "scenarios": [
+   "social-media-post"
+  ],
+  "themes": [
+   "judiciary",
+   "free-speech"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/f27f2e75-5b1c-4e01-aec1-1eacf34e05b0"
+   },
+   {
+    "t": "Law Commission of India, Report No. 274 on the Act (2018)",
+    "u": "https://lawcommissionofindia.nic.in/"
+   }
+  ]
+ },
+ {
+  "id": "judges-inquiry-1968",
+  "short": "Judges (Inquiry) Act",
+  "title": "The Judges (Inquiry) Act, 1968",
+  "year": 1968,
+  "no": "51",
+  "u": "5c94ffc6-0aee-4ce1-9cce-5cc94ca57f65",
+  "status": "In force, not significantly amended. Most recently used against Justice Yashwant Varma: a committee set up in 2025 found all charges proved in a report laid before Parliament in August 2026; he had already resigned in April 2026.",
+  "summary": "Lays down how a Supreme Court or High Court judge accused of misbehaviour or incapacity is investigated before Parliament can vote to remove (impeach) them. An MP motion starts the process, and an expert committee examines the charges.",
+  "why": "Article 124(4) and (5) say a judge can be removed only by a special majority in both Houses after proof of misbehaviour or incapacity, with the procedure set by law; Article 218 applies the same to High Court judges. This Act is that law, and its high bar protects judicial independence.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "124",
+    "218"
+   ],
+   "how": "stated",
+   "text": "Article 124(5) itself tells Parliament to regulate by law the procedure for investigating and proving a judge's misbehaviour or incapacity."
+  },
+  "points": [
+   "A removal motion needs the signatures of at least 100 Lok Sabha members or 50 Rajya Sabha members (s. 3).",
+   "The Speaker or Chairman may admit or refuse the motion.",
+   "If admitted, a three-member committee is formed: a Supreme Court judge, a High Court Chief Justice, and a distinguished jurist (s. 3).",
+   "The committee frames charges, gives the judge a chance to defend, and can summon witnesses like a civil court.",
+   "If the committee finds the judge not guilty, the motion goes no further; if guilty, Parliament votes on removal.",
+   "No judge has yet been removed; motions against Justice V. Ramaswami (1993) failed and Justice Soumitra Sen (2011) resigned before the Lok Sabha vote."
+  ],
+  "articles": [
+   "124",
+   "217",
+   "218"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Sarojini Ramaswami v. Union of India",
+    "year": 1992,
+    "note": "Held that the judge must get a copy of the committee's report and that the inquiry stage is governed by this Act and open to judicial review."
+   }
+  ],
+  "history": [
+   {
+    "year": 1993,
+    "text": "Removal motion against Justice V. Ramaswami failed in the Lok Sabha."
+   },
+   {
+    "year": 2011,
+    "text": "Rajya Sabha voted to remove Justice Soumitra Sen; he resigned before the Lok Sabha vote."
+   },
+   {
+    "year": 2026,
+    "text": "Inquiry committee found charges proved against Justice Yashwant Varma (who had resigned); report laid in Parliament."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "judiciary",
+   "legislature"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/5c94ffc6-0aee-4ce1-9cce-5cc94ca57f65"
+   },
+   {
+    "t": "SCC Online: Varma inquiry report findings (Aug 2026)",
+    "u": "https://www.scconline.com/blog/post/2026/08/13/justice-yashwant-varma-inquiry-report-all-three-charges-proved/"
+   }
+  ]
+ },
+ {
+  "id": "commissions-of-inquiry-1952",
+  "short": "Commissions of Inquiry Act",
+  "title": "The Commissions of Inquiry Act, 1952",
+  "year": 1952,
+  "no": "60",
+  "u": "990c55ba-70c2-4c60-b30f-cc66c9655e2c",
+  "status": "In force.",
+  "summary": "Lets the Central or a State Government appoint a commission to investigate a matter of public importance, such as riots, disasters or scandals, and gives it court-like powers to summon witnesses and documents. The commission's findings are advice, not binding judgments.",
+  "why": "It helps governments answer to the legislature and the public, part of the collective responsibility of ministers under Articles 75 and 164. A House of Parliament or a State legislature can force the government to set one up.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "94"
+   ],
+   "a": [],
+   "how": "inferred",
+   "text": "The inquiry entries in each List: Union List entry 94, State List entry 45 and Concurrent List entry 45, which allow inquiries for any matter in those Lists."
+  },
+  "points": [
+   "The appropriate government may appoint a commission on any definite matter of public importance, and must do so if the Lok Sabha or a State Assembly passes a resolution asking for one (s. 3).",
+   "The government must lay the report, with a note on action taken, before the legislature within six months of receiving it (s. 3).",
+   "Commissions have civil-court powers to summon witnesses, take evidence on oath and require documents (s. 4).",
+   "Statements made before a commission cannot be used against the person in later criminal or civil cases, except for giving false evidence (s. 6).",
+   "Anyone whose reputation is likely to be harmed must be given a chance to be heard (s. 8B).",
+   "Well-known examples include the Shah Commission on the Emergency and the Nanavati and Liberhan Commissions."
+  ],
+  "articles": [
+   "75",
+   "164"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Ram Krishna Dalmia v. Justice S.R. Tendolkar",
+    "year": 1958,
+    "note": "Upheld the Act and the government's power to appoint a commission to inquire into a particular company's affairs."
+   }
+  ],
+  "history": [
+   {
+    "year": 1971,
+    "text": "Amended to give persons likely to be affected a right to be heard and to strengthen commissions' powers."
+   }
+  ],
+  "scenarios": [
+   "government-information"
+  ],
+  "themes": [
+   "executive",
+   "legislature"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/990c55ba-70c2-4c60-b30f-cc66c9655e2c"
+   },
+   {
+    "t": "iPleaders: summary of Ram Krishna Dalmia v. Justice Tendolkar (1958)",
+    "u": "https://blog.ipleaders.in/shri-ram-krishna-dalmia-vs-shri-justice-s-r-tendolkar-others-1958/"
+   }
+  ]
+ },
+ {
+  "id": "tribunals-reforms-2026",
+  "short": "Tribunals Reforms Act",
+  "title": "The Tribunals Reforms Act, 2026",
+  "year": 2026,
+  "no": "17",
+  "u": "505f0079-9aee-49b0-93f3-dfd48511f81e",
+  "status": "In force from 25 August 2026 (assent 13 August 2026). This is a new Act, not a re-enactment: it repeals the Tribunals Reforms Act, 2021, key provisions of which the Supreme Court struck down in Madras Bar Association v. Union of India (19 November 2025), and creates the National Tribunals Commission the Court had ordered. Rules were notified in September 2026. Commentators are divided on whether it fully meets the Court's standards.",
+  "summary": "Creates a National Tribunals Commission to select members, review performance and oversee complaints for 16 major tribunals, such as the Central Administrative Tribunal, National Green Tribunal, NCLT, Armed Forces Tribunal and Income Tax Appellate Tribunal. It sets uniform five-year terms and age limits for their chairpersons and members.",
+  "why": "Tribunals decide disputes that would otherwise go to courts, under Articles 323A and 323B, so they must be independent of the government, which is often a party before them. The Supreme Court has repeatedly held this independence part of the separation of powers (Article 50) and judicial review, which belong to the basic structure.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "323A",
+    "323B"
+   ],
+   "how": "inferred",
+   "text": "Articles 323A and 323B let Parliament set up tribunals; the Act also amends each tribunal's parent law under the entry that law was made under."
+  },
+  "points": [
+   "Sets up a National Tribunals Commission of a Chairperson (a former Supreme Court judge or High Court Chief Justice), two judicial members and two technical members.",
+   "The Commission runs selections for tribunal chairpersons and members, reviews tribunal performance, oversees inquiries into complaints, and maintains a National Tribunals Data Grid.",
+   "The Central Government appoints Commission members, consulting the Chief Justice of India for the Chairperson and judicial members.",
+   "Search-cum-selection committees led by Commission members recommend one name plus one waitlisted name per vacancy; the government must make the appointment within three months.",
+   "Tribunal chairpersons serve five years or until 70, and members five years or until 67, whichever is earlier.",
+   "Removal for misconduct-type grounds (abuse of position, conflict of interest, incompetence, paid work) needs an inquiry by the Commission first.",
+   "The 2021 Act's abolition of several appellate tribunals, whose work moved to High Courts and other bodies, is not undone."
+  ],
+  "articles": [
+   "323A",
+   "323B",
+   "50",
+   "14"
+  ],
+  "cases": [
+   "l-chandra-kumar"
+  ],
+  "otherCases": [
+   {
+    "name": "Madras Bar Association v. Union of India",
+    "year": 2020,
+    "note": "Required five-year terms, ordered a National Tribunals Commission and limited executive control of selections."
+   },
+   {
+    "name": "Madras Bar Association v. Union of India",
+    "year": 2021,
+    "note": "Struck down the 2021 Ordinance's four-year term and minimum age of 50 for tribunal members."
+   },
+   {
+    "name": "Madras Bar Association v. Union of India",
+    "year": 2025,
+    "note": "Struck down key provisions of the Tribunals Reforms Act, 2021 for re-enacting rules the Court had already invalidated, and ordered a Commission within four months."
+   }
+  ],
+  "history": [
+   {
+    "year": 2017,
+    "text": "Finance Act merged several tribunals and let the government set service conditions by rules."
+   },
+   {
+    "year": 2021,
+    "text": "Tribunals Reforms Act, 2021 abolished several appellate tribunals and set four-year terms, later struck down in part."
+   },
+   {
+    "year": 2025,
+    "text": "Supreme Court struck down core provisions of the 2021 Act and ordered a National Tribunals Commission."
+   },
+   {
+    "year": 2026,
+    "text": "New Tribunals Reforms Act, 2026 repealed the 2021 Act and created the Commission."
+   }
+  ],
+  "scenarios": [
+   "rights-violated-where-to-go"
+  ],
+  "themes": [
+   "judiciary",
+   "services"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/505f0079-9aee-49b0-93f3-dfd48511f81e"
+   },
+   {
+    "t": "PRS: Tribunals Reforms Bill, 2026 (text)",
+    "u": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Tribunals_Reforms_Bill_2026.pdf"
+   },
+   {
+    "t": "SCC Online: Act comes into force (Aug 2026)",
+    "u": "https://www.scconline.com/blog/post/2026/08/27/tribunals-reforms-act-2026-comes-into-force/"
+   },
+   {
+    "t": "LiveLaw: Supreme Court strikes down Tribunals Reforms Act 2021 (Nov 2025)",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-strikes-down-tribunal-reforms-act-2021-says-it-violated-judicial-independence-310436"
+   }
+  ]
+ },
+ {
+  "id": "lokpal-2013",
+  "short": "Lokpal Act",
+  "title": "The Lokpal and Lokayuktas Act, 2013",
+  "year": 2013,
+  "no": "1",
+  "u": "15f6da06-72aa-4959-8a6c-e0490a72122c",
+  "status": "In force since 16 January 2014 (it is Act 1 of 2014). Amended 2016 (asset declarations by public servants). The first Lokpal was appointed in 2019; Justice A.M. Khanwilkar has chaired it since 2024. The Supreme Court stayed the Lokpal's January 2025 ruling that it could hear complaints against High Court judges, and in 2026 agreed to settle how the Act's sanction-for-prosecution provisions work.",
+  "summary": "Creates the Lokpal, an independent anti-corruption ombudsman for the Union, with power to inquire into corruption complaints against the Prime Minister, ministers, MPs and central government officials. It also requires every State to set up a Lokayukta for its own officials.",
+  "why": "Corruption by people in power undermines equal treatment under Article 14 and honest government. The Act's preamble links it to India's ratification of the UN Convention against Corruption, which lets Parliament legislate under Article 253 to carry out treaty duties.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "14"
+   ],
+   "a": [
+    "253"
+   ],
+   "how": "inferred",
+   "text": "Its preamble cites the UN Convention against Corruption, so it rests on Article 253 and Union List entry 14 (implementing treaties), along with criminal law and procedure in the Concurrent List."
+  },
+  "points": [
+   "The Lokpal has a Chairperson and up to eight members; half must be judicial members, and at least half must be from SC, ST, OBC, minority communities or women (s. 3).",
+   "Members are chosen by a committee of the Prime Minister, the Lok Sabha Speaker, the Leader of the Opposition (or largest opposition party leader), the Chief Justice of India or a nominated judge, and an eminent jurist (s. 4).",
+   "Covers the Prime Minister (with exclusions such as national security and foreign affairs, and only with approval of a two-thirds full bench, held in private), ministers, MPs and all groups of central officials (s. 14).",
+   "Can order a preliminary inquiry and then investigation by the CBI or other agencies, and has its own inquiry and prosecution wings.",
+   "Public servants must declare their assets and liabilities (s. 44).",
+   "Every State had to set up a Lokayukta by its own law within a year (s. 63)."
+  ],
+  "articles": [
+   "253",
+   "14"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Common Cause v. Union of India",
+    "year": 2017,
+    "note": "Held that the Lokpal could be appointed even without a recognised Leader of the Opposition, as the Act already allowed for that."
+   }
+  ],
+  "history": [
+   {
+    "year": 2014,
+    "text": "Came into force after the 2011 anti-corruption movement."
+   },
+   {
+    "year": 2016,
+    "text": "Asset-declaration rules for public servants revised."
+   },
+   {
+    "year": 2019,
+    "text": "First Lokpal, Justice Pinaki Chandra Ghose, appointed."
+   }
+  ],
+  "scenarios": [
+   "government-information",
+   "rights-violated-where-to-go"
+  ],
+  "themes": [
+   "executive",
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c"
+   },
+   {
+    "t": "Lokpal of India",
+    "u": "https://lokpal.gov.in/"
+   },
+   {
+    "t": "Bar & Bench: Supreme Court to clarify sanction law under Lokpal Act (2026)",
+    "u": "https://www.barandbench.com/news/litigation/supreme-court-to-clarify-law-on-sanctions-under-lokpal-act-mahua-moitra-cash-for-query-case-on-hold"
+   }
+  ]
+ },
+ {
+  "id": "pc-act-1988",
+  "short": "Prevention of Corruption Act",
+  "title": "The Prevention of Corruption Act, 1988",
+  "year": 1988,
+  "no": "49",
+  "u": "5b300920-4878-4e39-8d87-fa87d4953f09",
+  "status": "In force. Heavily amended in 2018 (bribe-giving made an offence; prior approval needed before probing official decisions). In January 2026 a two-judge Supreme Court bench split on whether that prior-approval rule (s. 17A) is valid; the question was sent to a larger bench and was still pending at last check.",
+  "summary": "India's main law against bribery and corruption by public servants, including ministers, MPs, MLAs, officials and judges. It punishes taking and giving bribes, and 'criminal misconduct' such as holding wealth beyond known income.",
+  "why": "Bribery denies people equal treatment by the State (Article 14). In 2024 the Supreme Court held that the special freedoms of MPs and MLAs under Articles 105 and 194 do not protect them from prosecution under this Act for taking bribes to vote or speak.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1",
+    "2"
+   ],
+   "a": [],
+   "how": "inferred",
+   "text": "Concurrent List entries 1 and 2 (criminal law and criminal procedure)."
+  },
+  "points": [
+   "A public servant who takes or tries to take an undue advantage to do their duty improperly faces 3 to 7 years in prison and a fine (s. 7).",
+   "Since 2018, giving or offering a bribe is itself an offence, with protection for a person forced to pay who reports it within seven days (s. 8).",
+   "Companies can be liable when someone acting for them bribes a public servant (s. 9).",
+   "Criminal misconduct includes dishonestly misappropriating property and intentionally enriching oneself illicitly, such as owning assets beyond known income (s. 13).",
+   "Police need prior approval from the government before inquiring into a public servant's official decisions, except when caught red-handed (s. 17A).",
+   "Courts can take up a case against a serving public servant only with sanction from the authority that can remove them (s. 19).",
+   "Cases are tried by special judges, who should try to finish within two years."
+  ],
+  "articles": [
+   "14",
+   "105",
+   "194"
+  ],
+  "cases": [
+   "sita-soren",
+   "vineet-narain"
+  ],
+  "otherCases": [
+   {
+    "name": "Neeraj Dutta v. State (Govt. of NCT of Delhi)",
+    "year": 2022,
+    "note": "Constitution Bench held that a bribe demand can be proved by circumstantial evidence even if the complainant does not testify."
+   },
+   {
+    "name": "Centre for Public Interest Litigation v. Union of India (s. 17A)",
+    "year": 2026,
+    "note": "Split verdict on whether prior approval before investigation is constitutional; referred to a larger bench."
+   }
+  ],
+  "history": [
+   {
+    "year": 1988,
+    "text": "Consolidated earlier anti-corruption laws, including the 1947 Act."
+   },
+   {
+    "year": 2018,
+    "text": "Bribe-giving and corporate liability made offences; s. 17A prior approval added; criminal misconduct narrowed."
+   },
+   {
+    "year": 2024,
+    "text": "Sita Soren judgment: legislators cannot claim immunity for bribes under this Act."
+   }
+  ],
+  "scenarios": [
+   "government-information"
+  ],
+  "themes": [
+   "executive",
+   "legislature",
+   "services"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/5b300920-4878-4e39-8d87-fa87d4953f09"
+   },
+   {
+    "t": "PRS: Prevention of Corruption (Amendment) Bill, 2013 (passed 2018)",
+    "u": "https://prsindia.org/billtrack/the-prevention-of-corruption-amendment-bill-2013"
+   },
+   {
+    "t": "LiveLaw: split verdict on s. 17A (Jan 2026)",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-delivers-split-verdict-on-validity-of-s17a-prevention-of-corruption-act-mandating-prior-sanction-before-investigation-518640"
+   }
+  ]
+ },
+ {
+  "id": "cvc-2003",
+  "short": "CVC Act",
+  "title": "The Central Vigilance Commission Act, 2003",
+  "year": 2003,
+  "no": "45",
+  "u": "5ae4200f-f970-4b87-8e54-f0c67377970a",
+  "status": "In force. Amended by the Lokpal and Lokayuktas Act, 2013, which links the CVC with the Lokpal for complaints against central officials, and in 2021 to let the Enforcement Directorate (ED) Director's term be extended year by year up to five years; the Supreme Court upheld that amendment in 2023 but held the then Director's extensions illegal.",
+  "summary": "Gives legal status to the Central Vigilance Commission, the Centre's anti-corruption watchdog. The CVC supervises the CBI in corruption cases, oversees vigilance work in ministries and public sector bodies, and advises on action against officials.",
+  "why": "The Supreme Court in Vineet Narain (1997) ordered that the CVC be made a statutory body to protect anti-corruption investigations from political interference. That aim serves equal and fair government under Article 14 and honest public services under Part XIV of the Constitution.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "8",
+    "70"
+   ],
+   "a": [],
+   "how": "inferred",
+   "text": "Union List entries 8 (Central Bureau of Intelligence and Investigation) and 70 (Union public services), along with criminal procedure in the Concurrent List."
+  },
+  "points": [
+   "The Commission has a Central Vigilance Commissioner and up to two Vigilance Commissioners (s. 3).",
+   "They are appointed by the President on the recommendation of a committee of the Prime Minister, the Home Minister and the Leader of the Opposition in the Lok Sabha (s. 4).",
+   "They serve four years or until age 65, whichever is earlier, and can be removed only after a Supreme Court inquiry for misbehaviour (ss. 5 and 6).",
+   "The CVC superintends the CBI's investigation of offences under the Prevention of Corruption Act and reviews their progress (s. 8).",
+   "It can inquire into complaints of corruption against senior central officials and advise ministries on disciplinary action.",
+   "It also handles whistleblower complaints under a government resolution of 2004.",
+   "A committee headed by the Central Vigilance Commissioner recommends the Director of the Enforcement Directorate (s. 25)."
+  ],
+  "articles": [
+   "14",
+   "311"
+  ],
+  "cases": [
+   "vineet-narain"
+  ],
+  "otherCases": [
+   {
+    "name": "Centre for PIL v. Union of India (P.J. Thomas case)",
+    "year": 2011,
+    "note": "Quashed the appointment of a Chief Vigilance Commissioner, holding that the selection committee must consider the candidate's institutional integrity."
+   },
+   {
+    "name": "Dr. Jaya Thakur v. Union of India",
+    "year": 2023,
+    "note": "Upheld the 2021 amendment allowing extensions of the ED Director's term but set aside the extensions given to the then Director."
+   }
+  ],
+  "history": [
+   {
+    "year": 1964,
+    "text": "CVC first set up by a government resolution on the Santhanam Committee's advice."
+   },
+   {
+    "year": 2003,
+    "text": "Made a statutory body after Vineet Narain."
+   },
+   {
+    "year": 2014,
+    "text": "Lokpal Act changes took effect, giving the CVC a role in Lokpal-referred inquiries."
+   },
+   {
+    "year": 2021,
+    "text": "ED Director's tenure made extendable up to five years."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "executive",
+   "services"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/5ae4200f-f970-4b87-8e54-f0c67377970a"
+   },
+   {
+    "t": "Central Vigilance Commission",
+    "u": "https://cvc.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "sc-number-of-judges-1956",
+  "short": "Supreme Court (Number of Judges) Act",
+  "title": "The Supreme Court (Number of Judges) Act, 1956",
+  "year": 1956,
+  "no": "55",
+  "u": "e3c0d4bb-b1cb-424e-bb12-1280cadba448",
+  "status": "In force. Last amended in 2026: an Ordinance of 16 May 2026, replaced by the Supreme Court (Number of Judges) Amendment Act, 2026 (Act 14 of 2026, assent 11 August 2026), raised the number of judges other than the Chief Justice from 33 to 37, so the Court's full strength is now 38.",
+  "summary": "A one-line law that fixes how many judges the Supreme Court can have besides the Chief Justice of India. Parliament changes the number as caseloads grow.",
+  "why": "Article 124(1) set the Court at a Chief Justice and seven judges 'until Parliament by law prescribes a larger number'. This Act is how Parliament uses that power; more judges are meant to cut delays, which affects the right to speedy justice.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "77"
+   ],
+   "a": [
+    "124"
+   ],
+   "how": "stated",
+   "text": "Article 124(1) lets Parliament by law prescribe a larger number of judges; Union List entry 77 covers the constitution of the Supreme Court."
+  },
+  "points": [
+   "The maximum number of Supreme Court judges, not counting the Chief Justice of India, is 37 (s. 2, as amended in 2026).",
+   "The Act only fixes the sanctioned strength; appointments are made by the President under Article 124 through the collegium system.",
+   "The 2026 increase cited a backlog of over 92,000 pending cases."
+  ],
+  "articles": [
+   "124"
+  ],
+  "cases": [
+   "second-judges",
+   "third-judges"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1956,
+    "text": "Raised the number from 7 (fixed by the Constitution) to 10."
+   },
+   {
+    "year": 1960,
+    "text": "Raised to 13."
+   },
+   {
+    "year": 1986,
+    "text": "Raised to 25 (after an increase to 17 in 1977)."
+   },
+   {
+    "year": 2019,
+    "text": "Raised to 33 (after an increase to 30 in 2008)."
+   },
+   {
+    "year": 2026,
+    "text": "Raised to 37, by Ordinance in May and Act in August."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "judiciary"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/e3c0d4bb-b1cb-424e-bb12-1280cadba448"
+   },
+   {
+    "t": "PRS: Bill summary, Supreme Court (Number of Judges) Amendment Bill, 2026",
+    "u": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Bill_Summary_Supreme_Court_(Number_of_Judges)_A_Bill_2026.pdf"
+   },
+   {
+    "t": "Bar & Bench: Lok Sabha passes Bill raising strength to 38",
+    "u": "https://www.barandbench.com/news/lok-sabha-passes-bill-to-increase-supreme-court-judge-strength-to-38"
+   }
+  ]
+ },
+ {
+  "id": "public-exams-2024",
+  "short": "Public Examinations Act",
+  "title": "The Public Examinations (Prevention of Unfair Means) Act, 2024",
+  "year": 2024,
+  "no": "1",
+  "u": "787ebbb6-45cd-4abb-8d2f-e4e01bbc4f7d",
+  "status": "In force since 21 June 2024 (notified amid the NEET-UG paper leak controversy); rules made under it were notified soon after.",
+  "summary": "A central anti-cheating law for recruitment and entrance exams run by bodies such as UPSC, SSC, the Railway Recruitment Boards, IBPS and the National Testing Agency. It punishes paper leaks, impersonation rackets, tampering with computer systems and fake exams; ordinary candidates caught cheating are dealt with by the exam body's own rules.",
+  "why": "Fair, open competition for public jobs is part of equality of opportunity in public employment under Article 16, and UPSC exams are a constitutional duty under Article 320. Leaks and rackets defeat that fairness for millions of honest candidates.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1"
+   ],
+   "a": [
+    "16"
+   ],
+   "how": "inferred",
+   "text": "Concurrent List entry 1 (criminal law), with Union List entry 70 (Union public services and UPSC) for central recruitment exams."
+  },
+  "points": [
+   "Covers exams by UPSC, SSC, Railway Recruitment Boards, IBPS, NTA, central ministries and departments, and other bodies the Centre notifies.",
+   "Unfair means include leaking question papers or answer keys, helping candidates during the exam, tampering with computer networks, tampering with merit lists, and running fake exams or issuing fake admit cards or offer letters.",
+   "Offenders face 3 to 5 years in prison and a fine of up to Rs 10 lakh.",
+   "Organised paper-leak rackets face 5 to 10 years and a fine of at least Rs 1 crore, plus attachment of property.",
+   "Service providers that run exams can be fined up to Rs 1 crore and barred from conducting public exams for four years.",
+   "All offences are cognisable, non-bailable and non-compoundable (police can arrest without warrant; no settlement between parties).",
+   "Investigation must be by an officer of at least Deputy Superintendent rank, and the Centre can hand cases to a central agency."
+  ],
+  "articles": [
+   "16",
+   "320",
+   "315"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2024,
+    "text": "Passed in February; brought into force in June after the NEET-UG and UGC-NET controversies."
+   }
+  ],
+  "scenarios": [
+   "government-job-discrimination"
+  ],
+  "themes": [
+   "services",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/787ebbb6-45cd-4abb-8d2f-e4e01bbc4f7d"
+   },
+   {
+    "t": "PRS: Public Examinations (Prevention of Unfair Means) Bill, 2024",
+    "u": "https://prsindia.org/billtrack/the-public-examinations-prevention-of-unfair-means-bill-2024"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1867 @@
+[
+ {
+  "id": "bns-2023",
+  "short": "BNS",
+  "title": "The Bharatiya Nyaya Sanhita, 2023",
+  "year": 2023,
+  "no": "45",
+  "u": "4bb3e636-ed67-4731-8fb1-7ebfd83e1584",
+  "status": "In force since 1 July 2024; replaced the Indian Penal Code, 1860. The hit-and-run clause (s. 106(2)) has still not been brought into force. The exception for rape within marriage (s. 63, Exception 2) is under challenge in the Supreme Court, listed for final hearing in 2026. Maharashtra passed its own state amendment in 2026.",
+  "summary": "India's main criminal code. It defines crimes such as murder, rape, theft, cheating and hate speech, and sets the punishment for each. It replaced the colonial-era Indian Penal Code, keeping most of it but renumbering it and adding some new offences.",
+  "why": "Criminal law is a Concurrent List subject, and every crime and punishment must be set by a law in force when the act was done (Article 20). How crimes are defined shapes rights like free speech (Article 19) and personal liberty (Article 21).",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1"
+   ],
+   "a": [
+    "246"
+   ],
+   "how": "inferred",
+   "text": "Criminal law is entry 1 of the Concurrent List, so both Parliament and the States can legislate on it."
+  },
+  "points": [
+   "Has 358 sections, against 511 in the old IPC; most offences carry over with new numbers.",
+   "Adds community service as a punishment for some minor offences (s. 4).",
+   "Creates new offences of organised crime (s. 111) and terrorist act (s. 113), and treats murder by a group of five or more on grounds such as caste, race or religion (mob lynching) as a separate offence (s. 103(2)).",
+   "Drops the old sedition offence; s. 152 instead punishes acts endangering the sovereignty, unity and integrity of India. Critics argue it is as broad as sedition; the government says it targets only real threats to the nation.",
+   "Makes sexual intercourse obtained by deceit, such as a false promise of marriage, a separate offence (s. 69).",
+   "Does not carry over adultery or the old IPC s. 377, which the Supreme Court had struck down or narrowed.",
+   "Keeps the exception that sex by a man with his wife (if she is 18 or over) is not rape (s. 63) - this is being challenged in the Supreme Court.",
+   "Dowry death (s. 80) and cruelty by a husband or his relatives (s. 85) continue as offences."
+  ],
+  "articles": [
+   "20",
+   "21",
+   "19",
+   "246",
+   "14"
+  ],
+  "cases": [
+   "navtej-johar",
+   "joseph-shine",
+   "bachan-singh"
+  ],
+  "otherCases": [
+   {
+    "name": "Kedar Nath Singh v. State of Bihar",
+    "year": 1962,
+    "note": "Read the old sedition law narrowly, limiting it to speech that incites violence or public disorder; the debate over s. 152 BNS draws on it."
+   }
+  ],
+  "history": [
+   {
+    "year": 2023,
+    "text": "Passed by Parliament in December 2023 to replace the Indian Penal Code, 1860."
+   },
+   {
+    "year": 2024,
+    "text": "Came into force on 1 July 2024, except the hit-and-run clause s. 106(2), put on hold after truckers' protests."
+   },
+   {
+    "year": 2026,
+    "text": "Supreme Court lists challenges to the marital rape exception for final hearing; Maharashtra passes a state amendment on offences against women."
+   }
+  ],
+  "scenarios": [
+   "social-media-post",
+   "peaceful-protest"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty",
+   "free-speech"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496548"
+   },
+   {
+    "t": "PRS: The Bharatiya Nyaya Sanhita, 2023",
+    "u": "https://prsindia.org/billtrack/the-bharatiya-nyaya-sanhita-2023"
+   },
+   {
+    "t": "Business Standard: key changes in the BNS (2024)",
+    "u": "https://www.business-standard.com/india-news/sexual-offences-now-gender-neutral-as-bns-introduces-key-changes-124070300464_1.html"
+   }
+  ]
+ },
+ {
+  "id": "bnss-2023",
+  "short": "BNSS",
+  "title": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "year": 2023,
+  "no": "46",
+  "u": "72592ac7-d084-4545-95d3-0c98dc49fac3",
+  "status": "In force since 1 July 2024; replaced the Code of Criminal Procedure, 1973. In August 2024 the Supreme Court, with the Centre's agreement, applied the undertrial-release rule in s. 479 to people already in jail before that date.",
+  "summary": "The rulebook for how criminal cases run: registering a complaint (FIR), arrest, investigation, bail, trial and appeal. It replaced the Code of Criminal Procedure, keeping most of its structure while adding deadlines, forensics and more use of technology.",
+  "why": "It is the main law that turns the arrest safeguards of Article 22 and the promise of 'procedure established by law' in Article 21 into everyday police and court practice. How it works decides whether liberty and fair trial are real for ordinary people.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "2"
+   ],
+   "a": [
+    "246"
+   ],
+   "how": "inferred",
+   "text": "Criminal procedure is entry 2 of the Concurrent List."
+  },
+  "points": [
+   "A police station must register an FIR even if the crime happened elsewhere (zero FIR), and information can be given electronically (s. 173).",
+   "For offences punishable with 3 to 7 years, police may hold a short preliminary enquiry before registering a case (s. 173(3)).",
+   "A person arrested must be told the grounds of arrest and, for bailable offences, of the right to bail (s. 47).",
+   "Searches and seizures must be video-recorded (s. 105), and forensic experts must visit the scene for offences punishable with 7 years or more (s. 176(3)).",
+   "Police custody of up to 15 days may be taken in parts during the first 40 or 60 days of detention (s. 187); critics say this can prolong police custody.",
+   "An undertrial who has spent half the maximum sentence in jail must be released on bond; a first-time offender, after one-third (s. 479).",
+   "Allows trial in absentia of proclaimed offenders who abscond (s. 356) and allows many proceedings to be held electronically (s. 530).",
+   "Courts should give judgment within 30 days of arguments ending, extendable to 45 days (s. 258)."
+  ],
+  "articles": [
+   "21",
+   "22",
+   "20",
+   "39A",
+   "246"
+  ],
+  "cases": [
+   "maneka-gandhi",
+   "hussainara-khatoon"
+  ],
+  "otherCases": [
+   {
+    "name": "Lalita Kumari v. Government of Uttar Pradesh",
+    "year": 2013,
+    "note": "Held that police must register an FIR when information discloses a cognizable offence, allowing only limited preliminary enquiries."
+   },
+   {
+    "name": "D.K. Basu v. State of West Bengal",
+    "year": 1997,
+    "note": "Laid down arrest safeguards (memo of arrest, informing family, medical checks) later written into the criminal procedure code."
+   },
+   {
+    "name": "Arnesh Kumar v. State of Bihar",
+    "year": 2014,
+    "note": "Told police not to arrest automatically for offences punishable up to 7 years; the notice-of-appearance procedure now sits in the BNSS."
+   }
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "text": "Came into force on 1 July 2024, replacing the CrPC, 1973."
+   },
+   {
+    "year": 2024,
+    "text": "Supreme Court directs jail authorities to apply s. 479 to undertrials detained before the BNSS began."
+   }
+  ],
+  "scenarios": [
+   "fir-not-registered",
+   "arrested-not-told-why",
+   "held-more-than-24-hours",
+   "woman-arrest",
+   "undertrial-long-time",
+   "custodial-violence"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty",
+   "judiciary"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496550"
+   },
+   {
+    "t": "PRS: The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "u": "https://prsindia.org/billtrack/the-bharatiya-nagarik-suraksha-sanhita-2023"
+   },
+   {
+    "t": "Tribune: s. 479 BNSS applies retrospectively to undertrials",
+    "u": "https://www.tribuneindia.com/news/india/sec-479-of-bnss-will-apply-retrospectively-to-undertrials-centre"
+   }
+  ]
+ },
+ {
+  "id": "bsa-2023",
+  "short": "BSA",
+  "title": "The Bharatiya Sakshya Adhiniyam, 2023",
+  "year": 2023,
+  "no": "47",
+  "u": "9e461245-2c13-4171-9d9d-267425c01e1d",
+  "status": "In force since 1 July 2024; replaced the Indian Evidence Act, 1872.",
+  "summary": "The law on what counts as evidence in court and how facts are proved, in both civil and criminal cases. It keeps the structure of the 1872 Evidence Act but gives electronic and digital records a fuller place.",
+  "why": "Fair trial is part of the right to life and liberty (Article 21), and the rule that no one can be forced to be a witness against themselves (Article 20(3)) is protected through evidence rules such as the bar on confessions to police.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "12"
+   ],
+   "a": [
+    "246"
+   ],
+   "how": "inferred",
+   "text": "'Evidence and oaths' is entry 12 of the Concurrent List."
+  },
+  "points": [
+   "Electronic and digital records, such as emails, server logs and messages on phones, are treated as documents and can be primary evidence.",
+   "Anyone relying on an electronic record must file a certificate in a set form in the Schedule, signed by the person in charge of the device and an expert (s. 63).",
+   "A confession made to a police officer cannot be proved against an accused (s. 23); one made in police custody counts only if made before a Magistrate.",
+   "Widens 'secondary evidence' to include oral and written admissions and the evidence of a skilled person who has examined documents (s. 58).",
+   "Most rules on burden of proof, presumptions and witnesses carry over from the 1872 Act with new numbers."
+  ],
+  "articles": [
+   "20",
+   "21",
+   "246"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Selvi v. State of Karnataka",
+    "year": 2010,
+    "note": "Held that forced narco-analysis, polygraph and brain-mapping tests violate the right against self-incrimination and personal liberty."
+   },
+   {
+    "name": "Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal",
+    "year": 2020,
+    "note": "Held that a certificate is mandatory before electronic records can be admitted, a rule the BSA keeps."
+   }
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "text": "Came into force on 1 July 2024, replacing the Indian Evidence Act, 1872."
+   }
+  ],
+  "scenarios": [
+   "forced-to-confess"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty",
+   "judiciary"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496549"
+   },
+   {
+    "t": "PRS: The Bharatiya Sakshya Adhiniyam, 2023",
+    "u": "https://prsindia.org/billtrack/the-bharatiya-sakshya-bill-2023"
+   }
+  ]
+ },
+ {
+  "id": "phra-1993",
+  "short": "Human Rights Act",
+  "title": "The Protection of Human Rights Act, 1993",
+  "year": 1993,
+  "no": "10",
+  "u": "d6e9c3c9-5ac2-413f-90a9-0f49c462c648",
+  "status": "In force (Act 10 of 1994, replacing a 1993 Ordinance). Amended 2006 and 2019. In 2025 a committee of GANHRI, the global network of human rights bodies, recommended downgrading the NHRC's 'A' status, citing independence concerns; a final decision is scheduled for the committee's November 2026 session, and no outcome had been reported as of 17 November 2026.",
+  "summary": "Sets up the National Human Rights Commission (NHRC) and State Human Rights Commissions to look into complaints that public servants violated human rights or failed to prevent violations. The commissions investigate and recommend action; they cannot enforce their own orders.",
+  "why": "It gives people a low-cost body to go to when the State itself violates fundamental rights such as life and liberty (Article 21), alongside the courts under Articles 32 and 226.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "13",
+    "14"
+   ],
+   "a": [
+    "253",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "The Act protects rights in the Constitution and in international covenants India has joined, so it draws on Parliament's power to implement treaties (Article 253, Union List entries 13-14) as well as criminal law and procedure."
+  },
+  "points": [
+   "Sets up the NHRC (s. 3); since 2019 it can be chaired by a former Chief Justice of India or a former Supreme Court judge.",
+   "Chairpersons of national commissions for SCs, STs, women, minorities, backward classes, children and persons with disabilities are also members.",
+   "Can inquire into a violation by a public servant, or negligence in preventing one, on a complaint or on its own (s. 12).",
+   "After an inquiry, it can recommend compensation, prosecution or other action and approach the Supreme Court or a High Court (s. 18).",
+   "For the armed forces, it can only seek a report from the Central Government and make recommendations (s. 19).",
+   "States may set up State Human Rights Commissions (s. 21) and Human Rights Courts in districts (s. 30).",
+   "It will not take up a matter more than one year after the alleged violation (s. 36(2))."
+  ],
+  "articles": [
+   "21",
+   "32",
+   "226",
+   "253"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "NHRC v. State of Arunachal Pradesh",
+    "year": 1996,
+    "note": "On a petition by the NHRC, the Supreme Court protected Chakma refugees from forced eviction, holding Article 21 protects non-citizens too."
+   }
+  ],
+  "history": [
+   {
+    "year": 2006,
+    "text": "Amended to strengthen State commissions and allow transfer of complaints between commissions."
+   },
+   {
+    "year": 2019,
+    "text": "Amended to widen who can chair the NHRC and SHRCs, cut terms to three years and add more national commission chairs as members."
+   },
+   {
+    "year": 2025,
+    "text": "GANHRI's accreditation committee recommends a downgrade of the NHRC from 'A' to 'B'; final decision scheduled for November 2026."
+   }
+  ],
+  "scenarios": [
+   "rights-violated-where-to-go",
+   "custodial-violence"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496553"
+   },
+   {
+    "t": "NHRC India",
+    "u": "https://nhrc.nic.in/"
+   },
+   {
+    "t": "Human Rights Watch: submission to GANHRI on NHRC accreditation (2026)",
+    "u": "https://www.hrw.org/news/2026/10/01/joint-submission-to-ganhri-regarding-review-of-the-accreditation-status-of-the"
+   }
+  ]
+ },
+ {
+  "id": "lsaa-1987",
+  "short": "Legal Services Act",
+  "title": "The Legal Services Authorities Act, 1987",
+  "year": 1987,
+  "no": "39",
+  "u": "a742f03e-3129-4b8d-8dda-af2a36190b18",
+  "status": "In force since 9 November 1995. Amended 1994 and 2002 (Permanent Lok Adalats).",
+  "summary": "Creates a nationwide network of legal services authorities that give free lawyers and legal advice to people who cannot afford them, and runs Lok Adalats (people's courts) that settle disputes by agreement.",
+  "why": "It carries out Article 39A, which asks the State to provide free legal aid so that no one is denied justice because of poverty, and backs the Supreme Court's view that free legal aid is part of a fair trial under Article 21.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "11A"
+   ],
+   "a": [
+    "39A",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "'Administration of justice' is entry 11A of the Concurrent List; the Act gives effect to Article 39A."
+  },
+  "points": [
+   "Sets up the National Legal Services Authority (NALSA) (s. 3), State authorities (s. 6), District authorities (s. 9) and Taluk committees (s. 11A).",
+   "Free legal services are available to women, children, SC/ST members, persons with disabilities, victims of trafficking or disasters, industrial workmen, people in custody, and those below an income limit (s. 12).",
+   "Lok Adalats settle cases by compromise, including cases pending in court (s. 19).",
+   "A Lok Adalat award counts as a court decree and is final; no appeal lies against it (s. 21).",
+   "Permanent Lok Adalats handle disputes about public utility services such as transport, post and electricity, and can decide if talks fail (s. 22B onward).",
+   "NALSA also runs schemes such as Legal Aid Defence Counsel offices for criminal cases."
+  ],
+  "articles": [
+   "39A",
+   "21",
+   "14",
+   "22"
+  ],
+  "cases": [
+   "hussainara-khatoon"
+  ],
+  "otherCases": [
+   {
+    "name": "Khatri v. State of Bihar",
+    "year": 1981,
+    "note": "Held that the State must provide free legal aid to an accused who cannot afford a lawyer, and that the magistrate must tell them of this right."
+   },
+   {
+    "name": "Suk Das v. Union Territory of Arunachal Pradesh",
+    "year": 1986,
+    "note": "Set aside a conviction because the accused was not given free legal aid, even though he had not asked for it."
+   }
+  ],
+  "history": [
+   {
+    "year": 1995,
+    "text": "Act brought into force; NALSA constituted."
+   },
+   {
+    "year": 2002,
+    "text": "Amended to create Permanent Lok Adalats for public utility services."
+   }
+  ],
+  "scenarios": [
+   "cant-afford-lawyer",
+   "undertrial-long-time",
+   "rights-violated-where-to-go"
+  ],
+  "themes": [
+   "rights",
+   "dpsp",
+   "judiciary"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496492"
+   },
+   {
+    "t": "NALSA: National Legal Services Authority",
+    "u": "https://nalsa.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "pcr-1955",
+  "short": "Civil Rights Act",
+  "title": "The Protection of Civil Rights Act, 1955",
+  "year": 1955,
+  "no": "22",
+  "u": "49c97aa1-20b3-4883-b39a-55283b85909b",
+  "status": "In force. Originally the Untouchability (Offences) Act, 1955; renamed and strengthened in 1976.",
+  "summary": "Makes it a crime to practise 'untouchability' - for example to stop someone entering a temple, using a well, shop, hotel or hospital, or to insult them, because of their caste. It applies to everyone, not only public officials.",
+  "why": "Article 17 abolishes untouchability and says enforcing any disability from it is an offence 'punishable in accordance with law'; this Act is that law. Article 35 reserves this power to Parliament.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1"
+   ],
+   "a": [
+    "17",
+    "35"
+   ],
+   "how": "inferred",
+   "text": "Article 35 gives Parliament power to prescribe punishment for offences under Part III, such as untouchability under Article 17."
+  },
+  "points": [
+   "Punishes stopping anyone, on the ground of untouchability, from entering a place of worship or worshipping there (s. 3).",
+   "Punishes denying access to shops, restaurants, hotels, wells, roads, cremation grounds or other public places, or to any occupation (s. 4).",
+   "Punishes refusing admission to hospitals, dispensaries, schools or hostels (s. 5) and refusing to sell goods or give services (s. 6).",
+   "Punishes insulting or humiliating a person on the ground of untouchability (s. 7).",
+   "Courts can presume that an act was done on the ground of untouchability where the victim is from a Scheduled Caste (s. 12).",
+   "Offences are cognizable, so police can act without a warrant (s. 15), and States must take steps such as legal aid and special courts (s. 15A)."
+  ],
+  "articles": [
+   "17",
+   "15",
+   "35",
+   "25"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "State of Karnataka v. Appa Balu Ingale",
+    "year": 1992,
+    "note": "Restored convictions under the Act for stopping Dalits from using a village well, stressing courts must enforce it firmly."
+   }
+  ],
+  "history": [
+   {
+    "year": 1976,
+    "text": "Renamed from the Untouchability (Offences) Act and amended with tougher penalties and State duties."
+   }
+  ],
+  "scenarios": [
+   "denied-entry-caste-religion"
+  ],
+  "themes": [
+   "equality",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496522"
+   },
+   {
+    "t": "Ministry of Social Justice: PCR and PoA Acts",
+    "u": "https://socialjustice.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "sc-st-atrocities-1989",
+  "short": "SC/ST Atrocities Act",
+  "title": "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989",
+  "year": 1989,
+  "no": "33",
+  "u": "f9c8fb04-363a-4779-b628-0d9f9bb997e0",
+  "status": "In force. Amended 2015 (more offences, exclusive special courts, victims' rights) and 2018 (s. 18A, after the Supreme Court's 2018 Mahajan ruling). In 2024 the Supreme Court held the bar on anticipatory bail does not apply where no prima facie case is made out.",
+  "summary": "Punishes a long list of crimes against members of Scheduled Castes and Scheduled Tribes by people outside those groups, such as humiliation, social boycott, land grabbing and violence. It sets up special courts and gives victims rights to relief and protection.",
+  "why": "It backs the abolition of untouchability (Article 17), equality (Article 14), and the State's duty to protect SCs and STs from injustice and exploitation (Article 46).",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1",
+    "2"
+   ],
+   "a": [
+    "17",
+    "46"
+   ],
+   "how": "inferred",
+   "text": "Criminal law and procedure are entries 1 and 2 of the Concurrent List."
+  },
+  "points": [
+   "Lists many 'atrocities' against SC/ST members, from forcing them to eat inedible substances and parading them to wrongfully taking their land, blocking their vote and intentionally insulting them in public view (s. 3).",
+   "Public servants who wilfully neglect their duties under the Act can be punished (s. 4).",
+   "Exclusive Special Courts and Special Public Prosecutors try these cases, with a target of completing trial within two months of the charge sheet (s. 14).",
+   "Victims and witnesses have rights to protection, travel and maintenance costs, and to be heard at bail and other hearings (s. 15A).",
+   "Anticipatory bail is barred (s. 18), and no preliminary enquiry or prior approval is needed before an FIR or arrest (s. 18A).",
+   "Rules made under the Act fix money relief and rehabilitation for victims."
+  ],
+  "articles": [
+   "17",
+   "14",
+   "15",
+   "46",
+   "21"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Subhash Kashinath Mahajan v. State of Maharashtra",
+    "year": 2018,
+    "note": "Required preliminary enquiries and approval before arrests; Parliament reversed this with s. 18A and the Court recalled the directions in 2019."
+   },
+   {
+    "name": "Prathvi Raj Chauhan v. Union of India",
+    "year": 2020,
+    "note": "Upheld s. 18A, while saying courts can still quash cases where no prima facie offence is shown."
+   },
+   {
+    "name": "Shajan Skaria v. State of Kerala",
+    "year": 2024,
+    "note": "Held the s. 18 bar on anticipatory bail is not absolute where the complaint does not prima facie make out an offence under the Act."
+   }
+  ],
+  "history": [
+   {
+    "year": 2015,
+    "text": "Major amendment adding new offences, exclusive special courts and a chapter on victims' and witnesses' rights."
+   },
+   {
+    "year": 2018,
+    "text": "s. 18A added to override the Supreme Court's Mahajan directions."
+   }
+  ],
+  "scenarios": [
+   "denied-entry-caste-religion",
+   "rights-violated-where-to-go"
+  ],
+  "themes": [
+   "equality",
+   "rights",
+   "reservation"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496156"
+   },
+   {
+    "t": "Supreme Court: Shajan Skaria v. State of Kerala (2024)",
+    "u": "https://api.sci.gov.in/supremecourt/2023/26015/26015_2023_10_1501_54999_Judgement_23-Aug-2024.pdf"
+   }
+  ]
+ },
+ {
+  "id": "pwdva-2005",
+  "short": "Domestic Violence Act",
+  "title": "The Protection of Women from Domestic Violence Act, 2005",
+  "year": 2005,
+  "no": "43",
+  "u": "4311e86f-7d98-40b6-8a80-2195278207cb",
+  "status": "In force since 26 October 2006. No major amendment; in 2016 the Supreme Court struck the words 'adult male' from the definition of who can be a respondent.",
+  "summary": "Gives women quick civil remedies against violence at home - physical, sexual, verbal, emotional or economic - by a husband, live-in partner or relatives. A Magistrate can order protection, the right to stay in the home, money and custody.",
+  "why": "It makes equality (Articles 14 and 15) and the right to live with dignity (Article 21) real inside the family, where the criminal law alone often failed women.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5",
+    "1"
+   ],
+   "a": [
+    "14",
+    "15",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Family relations and criminal law are Concurrent List subjects (entries 5 and 1)."
+  },
+  "points": [
+   "'Domestic violence' covers physical, sexual, verbal and emotional, and economic abuse, including dowry harassment (s. 3).",
+   "Protects women in a 'domestic relationship': wives, women in a relationship in the nature of marriage, mothers, sisters, daughters and others in a shared household.",
+   "Protection Officers and service providers help women file and pursue cases (s. 8).",
+   "A woman can apply to a Magistrate for relief (s. 12), who should try to dispose of the case within 60 days.",
+   "Every woman has a right to reside in the shared household, whether or not she owns it (s. 17).",
+   "The Magistrate can grant protection orders (s. 18), residence orders (s. 19), monetary relief (s. 20), custody (s. 21) and compensation (s. 22).",
+   "Breaking a protection order is a criminal offence (s. 31)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "21"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Hiral P. Harsora v. Kusum Narottamdas Harsora",
+    "year": 2016,
+    "note": "Struck down 'adult male' from the definition of respondent, so women and minors can also be proceeded against."
+   },
+   {
+    "name": "Satish Chander Ahuja v. Sneha Ahuja",
+    "year": 2020,
+    "note": "Held that a 'shared household' can include an in-laws' house where the woman lived, even if her husband has no share in it."
+   },
+   {
+    "name": "Prabha Tyagi v. Kamlesh Devi",
+    "year": 2022,
+    "note": "Held a woman can claim the right to reside in a shared household even if she did not actually live there."
+   }
+  ],
+  "history": [
+   {
+    "year": 2006,
+    "text": "Act and Rules brought into force."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "rights",
+   "equality",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496007"
+   },
+   {
+    "t": "Ministry of Women and Child Development",
+    "u": "https://wcd.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "posh-2013",
+  "short": "POSH Act",
+  "title": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+  "year": 2013,
+  "no": "14",
+  "u": "6497706b-d8a5-4486-a968-9975498de966",
+  "status": "In force since 9 December 2013. In 2023 the Supreme Court ordered governments and bodies to set up complaint committees; in 2025 it declined to disturb a Kerala High Court ruling that political parties are not 'workplaces' under the Act.",
+  "summary": "Requires every workplace to prevent sexual harassment of women and to have a committee to hear complaints. It covers offices, factories, hospitals, homes where domestic workers are employed, and even places visited for work.",
+  "why": "It turned the Supreme Court's 1997 Vishaka guidelines into law, recognising that sexual harassment violates equality (Articles 14 and 15), the right to work in any profession (Article 19(1)(g)) and the right to dignity (Article 21).",
+  "basis": {
+   "l": "I",
+   "e": [
+    "13",
+    "14"
+   ],
+   "a": [
+    "253",
+    "14",
+    "15",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Its preamble refers to India's ratification of CEDAW, linking it to Parliament's treaty-implementing power (Article 253); welfare of labour is also on the Concurrent List."
+  },
+  "points": [
+   "Defines sexual harassment widely, including unwelcome physical contact, demands for sexual favours, sexual remarks and showing pornography (s. 2(n)).",
+   "Every employer with 10 or more workers must set up an Internal Committee headed by a senior woman, with an outside member (s. 4).",
+   "A Local Committee in every district hears complaints from smaller workplaces and domestic workers (s. 6).",
+   "A complaint should be made within three months of the incident, extendable by three months (s. 9).",
+   "The committee must finish its inquiry within 90 days (s. 11); settlement through conciliation is possible, but not by paying money (s. 10).",
+   "Employers must provide a safe workplace and run awareness programmes (s. 19); breaking the Act can cost up to Rs 50,000 (s. 26).",
+   "The identity of the woman and the proceedings are confidential (s. 16)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "19",
+   "21",
+   "253"
+  ],
+  "cases": [
+   "vishaka"
+  ],
+  "otherCases": [
+   {
+    "name": "Aureliano Fernandes v. State of Goa",
+    "year": 2023,
+    "note": "Found serious gaps in compliance and directed governments and public bodies to constitute committees and publish details."
+   },
+   {
+    "name": "Yogamaya M.G. v. State of Kerala",
+    "year": 2025,
+    "note": "Supreme Court dismissed an appeal against a Kerala High Court ruling that political parties need not set up committees, as there is no employer-employee relationship."
+   }
+  ],
+  "history": [
+   {
+    "year": 2013,
+    "text": "Enacted, replacing the Vishaka guidelines of 1997."
+   }
+  ],
+  "scenarios": [
+   "harassment-at-work"
+  ],
+  "themes": [
+   "rights",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496008"
+   },
+   {
+    "t": "SCC Online: Supreme Court on POSH and political parties (2025)",
+    "u": "https://www.scconline.com/blog/post/2025/09/17/supreme-court-kerala-hc-political-parties-not-workplace-posh-act-2013/"
+   }
+  ]
+ },
+ {
+  "id": "pocso-2012",
+  "short": "POCSO Act",
+  "title": "The Protection of Children from Sexual Offences Act, 2012",
+  "year": 2012,
+  "no": "32",
+  "u": "60dad1b9-bbf1-4310-8fa1-62643beab7a6",
+  "status": "In force since 14 November 2012. Amended 2019 (higher punishments, including death for aggravated penetrative sexual assault). In January 2026 the Supreme Court urged the Union to consider a 'Romeo-Juliet' exception for consensual relationships between adolescents close in age; the government has defended 18 as the age of consent.",
+  "summary": "A special, gender-neutral law against sexual abuse of anyone under 18. It defines offences, requires abuse to be reported, and sets child-friendly procedures and special courts.",
+  "why": "Article 15(3) lets the State make special laws for children, and Article 39(f) asks it to protect childhood from exploitation; the Act also implements India's commitments under the UN Convention on the Rights of the Child.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1",
+    "2"
+   ],
+   "a": [
+    "15",
+    "39",
+    "253"
+   ],
+   "how": "inferred",
+   "text": "Criminal law and procedure (Concurrent List entries 1-2), with its preamble citing Article 15(3) and the UN child rights convention."
+  },
+  "points": [
+   "A 'child' is anyone under 18, and the law protects boys and girls alike (s. 2(1)(d)).",
+   "Defines penetrative sexual assault, sexual assault, sexual harassment and use of children for pornography, with higher punishment when the offender is in a position of trust or authority (ss. 3-15).",
+   "Since 2019, aggravated penetrative sexual assault can be punished with death (s. 6).",
+   "Anyone who knows of an offence must report it to police; failing to report is an offence (ss. 19, 21).",
+   "The child's statement is recorded in a child-friendly way, and the media may not reveal the child's identity (ss. 23, 24).",
+   "Special Courts try cases and should complete trials within a year (ss. 28, 35).",
+   "Courts presume the accused committed the offence unless proved otherwise (s. 29)."
+  ],
+  "articles": [
+   "15",
+   "21",
+   "39",
+   "253"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Attorney General for India v. Satish",
+    "year": 2021,
+    "note": "Overturned a 'skin-to-skin contact' reading, holding that sexual intent, not skin contact, is what matters for sexual assault."
+   },
+   {
+    "name": "Just Rights for Children Alliance v. S. Harish",
+    "year": 2024,
+    "note": "Held that viewing or storing child sexual abuse material can be an offence under POCSO and urged use of that term instead of 'child pornography'."
+   },
+   {
+    "name": "State of Uttar Pradesh v. Anurudh",
+    "year": 2026,
+    "note": "Urged the Union to consider a 'Romeo-Juliet' clause so that close-in-age consensual adolescent relationships are not prosecuted as abuse."
+   }
+  ],
+  "history": [
+   {
+    "year": 2019,
+    "text": "Amended to raise punishments, add death penalty for aggravated penetrative sexual assault and expand child pornography offences."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "rights",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496004"
+   },
+   {
+    "t": "LiveLaw: age, consent and criminalisation under POCSO",
+    "u": "https://www.livelaw.in/articles/revisiting-age-consent-criminalisation-pocso-act2012-536248"
+   }
+  ]
+ },
+ {
+  "id": "jj-2015",
+  "short": "Juvenile Justice Act",
+  "title": "The Juvenile Justice (Care and Protection of Children) Act, 2015",
+  "year": 2015,
+  "no": "2",
+  "u": "bfa75673-9ac9-4ce8-b5cf-836472c94203",
+  "status": "In force since 15 January 2016 (Act 2 of 2016). Amended 2021, giving District Magistrates power to issue adoption orders and reclassifying some offences against children.",
+  "summary": "Deals with two groups of children: those accused of crimes and those needing care and protection, such as orphaned, abandoned or abused children. It sets up Juvenile Justice Boards, Child Welfare Committees and the legal framework for adoption.",
+  "why": "It carries out Article 15(3), which allows special laws for children, and Directive Principles such as Article 39(e)-(f) and Article 47, under which childhood must be protected and children given chances to grow in dignity.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5",
+    "1",
+    "2"
+   ],
+   "a": [
+    "15",
+    "39",
+    "253"
+   ],
+   "how": "inferred",
+   "text": "'Infants and minors' and adoption are Concurrent List entry 5; the Act's preamble also cites the UN Convention on the Rights of the Child."
+  },
+  "points": [
+   "Children accused of crimes go to a Juvenile Justice Board, not an ordinary court (s. 4).",
+   "A 16-18 year old accused of a 'heinous' offence (minimum 7 years' punishment) can, after a preliminary assessment, be tried as an adult by a Children's Court (s. 15).",
+   "No child can be sentenced to death or life imprisonment without the possibility of release (s. 21).",
+   "Child Welfare Committees decide on care for children in need of protection (s. 27).",
+   "Sets the legal process for adoption, overseen by CARA (s. 68); since 2021 District Magistrates issue adoption orders (s. 61).",
+   "Punishes cruelty to children (s. 75), using them for begging (s. 76) and exploiting child employees (s. 79)."
+  ],
+  "articles": [
+   "15",
+   "39",
+   "47",
+   "21",
+   "253"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Shilpa Mittal v. State (NCT of Delhi)",
+    "year": 2020,
+    "note": "Held that offences without a minimum 7-year sentence are not 'heinous', prompting the 2021 amendment."
+   }
+  ],
+  "history": [
+   {
+    "year": 2016,
+    "text": "Replaced the Juvenile Justice Act, 2000, allowing 16-18 year olds to be tried as adults for heinous offences."
+   },
+   {
+    "year": 2021,
+    "text": "Amended: District Magistrates to issue adoption orders and supervise child care institutions; some offences reclassified."
+   }
+  ],
+  "scenarios": [
+   "child-labour"
+  ],
+  "themes": [
+   "rights",
+   "dpsp"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496000"
+   },
+   {
+    "t": "Central Adoption Resource Authority",
+    "u": "https://cara.wcd.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "rpwd-2016",
+  "short": "Disability Rights Act",
+  "title": "The Rights of Persons with Disabilities Act, 2016",
+  "year": 2016,
+  "no": "49",
+  "u": "a2ccc006-552f-4598-886f-217d79088b9d",
+  "status": "In force since 19 April 2017. In November 2024 the Supreme Court held Rule 15 of the 2017 Rules ultra vires for making accessibility standards optional and asked the Centre to frame mandatory standards; draft amended rules were released in 2026.",
+  "summary": "Guarantees equality and non-discrimination for persons with disabilities and covers 21 kinds of disability. It reserves seats in education and government jobs, requires buildings and services to be accessible, and punishes abuse.",
+  "why": "It gives effect to the UN Convention on the Rights of Persons with Disabilities and to equality (Article 14), non-discrimination (Article 15) and life with dignity (Article 21) for disabled people, as well as Article 41.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "13",
+    "14"
+   ],
+   "a": [
+    "253",
+    "41"
+   ],
+   "how": "inferred",
+   "text": "'Relief of the disabled' is a State subject, so Parliament relied on its power to implement the UN disability convention (Article 253)."
+  },
+  "points": [
+   "Recognises 21 specified disabilities; a 'benchmark disability' is one of at least 40%.",
+   "Government must ensure persons with disabilities enjoy equality and are not discriminated against (s. 3).",
+   "Children with benchmark disabilities have a right to free education from 6 to 18 (s. 31).",
+   "At least 5% of seats in government and aided higher education institutions (s. 32) and 4% of government posts (s. 34) are reserved.",
+   "The government must set accessibility standards for buildings, transport and information technology (s. 40), with deadlines for compliance (ss. 44-46).",
+   "A Chief Commissioner (s. 74) and State Commissioners (s. 79) hear complaints; special courts try offences (s. 84).",
+   "Atrocities such as insulting, assaulting or denying food to a disabled person are punishable (s. 92)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "16",
+   "21",
+   "41",
+   "253"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Vikash Kumar v. UPSC",
+    "year": 2021,
+    "note": "Held reasonable accommodation, such as a scribe in exams, is a right under the Act, not limited to benchmark disabilities."
+   },
+   {
+    "name": "Rajive Raturi v. Union of India",
+    "year": 2024,
+    "note": "Held accessibility rules must set mandatory minimum standards and struck down Rule 15 as beyond the Act."
+   },
+   {
+    "name": "Omkar Ramchandra Gond v. Union of India",
+    "year": 2024,
+    "note": "Held a benchmark disability alone cannot bar a candidate from medical education without assessing actual ability."
+   }
+  ],
+  "history": [
+   {
+    "year": 2016,
+    "text": "Replaced the Persons with Disabilities Act, 1995, expanding recognised disabilities from 7 to 21."
+   },
+   {
+    "year": 2024,
+    "text": "Supreme Court orders mandatory accessibility standards in Rajive Raturi."
+   }
+  ],
+  "scenarios": [
+   "disability-access",
+   "government-job-discrimination"
+  ],
+  "themes": [
+   "rights",
+   "equality",
+   "reservation"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496164"
+   },
+   {
+    "t": "Verdictum: Rajive Raturi v. Union of India (2024)",
+    "u": "https://verdictum.in/court-updates/supreme-court/rajive-raturi-v-union-of-india-2024-insc-858-rule-15-rpwd-rules-ultra-vires-the-legislative-intent-of-rpwd-act-1557945"
+   }
+  ]
+ },
+ {
+  "id": "transgender-2019",
+  "short": "Transgender Persons Act",
+  "title": "The Transgender Persons (Protection of Rights) Act, 2019",
+  "year": 2019,
+  "no": "40",
+  "u": "de09ad4f-ff21-4ac0-90b3-2b6aa0f06731",
+  "status": "In force since 10 January 2020. Substantially amended by the Transgender Persons (Protection of Rights) Amendment Act, 2026 (assent 30 March 2026; in force from 25 May 2026), which narrowed the definition of 'transgender person' and replaced self-identification with certification after a medical board's recommendation. Challenges to the 2026 amendment are pending in the Supreme Court, which declined an interim stay.",
+  "summary": "Gives legal recognition to transgender persons, bars discrimination against them in education, jobs, healthcare and public services, and sets up a certificate process for identity. Its 2026 amendment changed who counts as transgender and how identity is certified.",
+  "why": "It was Parliament's response to the Supreme Court's 2014 NALSA ruling, which held that transgender persons are protected by equality (Article 14), non-discrimination (Articles 15-16), expression (Article 19) and dignity (Article 21). Whether the 2026 changes fit those rights is now before the Court.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "23"
+   ],
+   "a": [
+    "14",
+    "15",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "The Act does not name its source of power; it draws on Parliament's power over social security and welfare (Concurrent List entry 23) and its duty to secure fundamental rights."
+  },
+  "points": [
+   "Bars discrimination against transgender persons in education, employment, healthcare, public services, property and movement (s. 3).",
+   "A District Magistrate issues a certificate of identity (s. 6); after the 2026 amendment this is done on a medical board's recommendation rather than on the person's self-declared identity.",
+   "The 2026 amendment replaced the broad definition with a list of groups, such as kinner, hijra, aravani and jogta communities and persons with intersex variations, and dropped trans men, trans women and genderqueer persons from the list.",
+   "A transgender child has the right to live with their family (s. 12).",
+   "A National Council for Transgender Persons advises the government (s. 16).",
+   "Offences such as forced labour, denial of access to public places and abuse were punishable with up to two years (s. 18); the 2026 amendment added heavier offences for forcing someone into a transgender identity.",
+   "Supporters say the 2026 changes prevent misuse; critics say removing self-identification goes against the NALSA ruling."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "16",
+   "19",
+   "21"
+  ],
+  "cases": [
+   "nalsa",
+   "navtej-johar",
+   "supriyo-chakraborty"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2020,
+    "text": "Act and Rules come into force."
+   },
+   {
+    "year": 2026,
+    "text": "Amendment Act narrows the definition and replaces self-identification with medical-board-based certification; challenged in the Supreme Court."
+   }
+  ],
+  "scenarios": [
+   "transgender-recognition"
+  ],
+  "themes": [
+   "rights",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496162"
+   },
+   {
+    "t": "PRS: Transgender Persons (Protection of Rights) Amendment Bill, 2026",
+    "u": "https://prsindia.org/billtrack/the-transgender-persons-protection-of-rights-amendment-bill-2026"
+   },
+   {
+    "t": "Supreme Court Observer: challenge to the 2026 Amendment Act",
+    "u": "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+   }
+  ]
+ },
+ {
+  "id": "senior-citizens-2007",
+  "short": "Senior Citizens Act",
+  "title": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+  "year": 2007,
+  "no": "56",
+  "u": "2cc52f43-b784-447c-b84e-38cebfda552e",
+  "status": "In force. A 2019 amending Bill lapsed with the 17th Lok Sabha in 2024. In 2025 the Supreme Court confirmed tribunals can cancel property gifts and order eviction where children fail to look after parents, though eviction is not automatic.",
+  "summary": "Makes adult children and relatives legally responsible for maintaining parents and senior citizens (60+). Quick, low-cost tribunals hear claims, and a gift of property can be cancelled if the child fails to care for the parent.",
+  "why": "It gives effect to Article 41, which asks the State to provide public help in old age, and to the right to live with dignity under Article 21.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5",
+    "23",
+    "24"
+   ],
+   "a": [
+    "41",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Family obligations and social security fall in the Concurrent List (entries 5, 23 and 24)."
+  },
+  "points": [
+   "Children and grandchildren must maintain parents; childless seniors can claim from relatives who will inherit their property (s. 4).",
+   "Maintenance Tribunals decide claims, and lawyers are not allowed to appear before them (ss. 7, 17).",
+   "Monthly maintenance can be ordered up to Rs 10,000 (s. 9).",
+   "If a senior gifts property on condition of being cared for and the receiver fails, the gift can be declared void (s. 23).",
+   "Abandoning a senior citizen is punishable with up to three months in jail or a fine (s. 24).",
+   "States should run old-age homes and arrange medical care and protection of life and property of seniors (ss. 19-22)."
+  ],
+  "articles": [
+   "41",
+   "21",
+   "46"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "S. Vanitha v. Deputy Commissioner, Bengaluru",
+    "year": 2020,
+    "note": "Held the Act cannot be used to defeat a woman's right to residence under the Domestic Violence Act."
+   },
+   {
+    "name": "Urmila Dixit v. Sunil Sharan Dixit",
+    "year": 2025,
+    "note": "Called s. 23 a beneficial provision, cancelled a gift deed and restored possession to the elderly mother."
+   },
+   {
+    "name": "Samtola Devi v. State of Uttar Pradesh",
+    "year": 2025,
+    "note": "Held tribunals may order eviction but need not do so in every case."
+   }
+  ],
+  "history": [
+   {
+    "year": 2019,
+    "text": "Amendment Bill introduced to widen the definition of children and remove the Rs 10,000 cap; it lapsed in 2024."
+   }
+  ],
+  "scenarios": [
+   "elderly-parents"
+  ],
+  "themes": [
+   "rights",
+   "dpsp"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496161"
+   },
+   {
+    "t": "Verdictum: Samtola Devi v. State of UP (2025)",
+    "u": "https://www.verdictum.in/court-updates/supreme-court/samtola-devi-v-state-of-uttar-pradesh-2025-insc-404-eviction-order-senior-citizens-act-1572602"
+   }
+  ]
+ },
+ {
+  "id": "bonded-labour-1976",
+  "short": "Bonded Labour Act",
+  "title": "The Bonded Labour System (Abolition) Act, 1976",
+  "year": 1976,
+  "no": "19",
+  "u": "dab8a0da-aa59-4432-a475-039a5fc6cb14",
+  "status": "In force. It was not merged into the four Labour Codes that took effect on 21 November 2025.",
+  "summary": "Abolishes bonded labour - work forced on a person to repay a debt or advance. It frees every bonded labourer, cancels the debt, and punishes anyone who forces or keeps people in bondage.",
+  "why": "Article 23 bans forced labour and says breaking the ban is an offence punishable by law; this Act is that law. Article 35 gives Parliament power to make it.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "24"
+   ],
+   "a": [
+    "23",
+    "35"
+   ],
+   "how": "inferred",
+   "text": "Article 35 lets Parliament punish offences under Part III such as forced labour (Article 23); welfare of labour is also Concurrent List entry 24."
+  },
+  "points": [
+   "Abolishes the bonded labour system and frees every bonded labourer from any obligation to work (s. 4).",
+   "Any custom or agreement creating bonded labour is void (s. 5).",
+   "Every bonded debt is extinguished, and no court can enforce it (s. 6).",
+   "Property seized from a bonded labourer must be returned (s. 7).",
+   "District Magistrates must enforce the Act, helped by Vigilance Committees at district and sub-division level (s. 13).",
+   "Forcing someone into bonded labour is punishable with up to three years' jail and a fine (s. 16); Executive Magistrates can try these cases (s. 21)."
+  ],
+  "articles": [
+   "23",
+   "35",
+   "21",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "People's Union for Democratic Rights v. Union of India",
+    "year": 1982,
+    "note": "Held that paying less than minimum wage can amount to 'forced labour' under Article 23."
+   },
+   {
+    "name": "Bandhua Mukti Morcha v. Union of India",
+    "year": 1984,
+    "note": "Ordered States to identify, release and rehabilitate bonded labourers in quarries, using public interest litigation."
+   }
+  ],
+  "history": [
+   {
+    "year": 1976,
+    "text": "Replaced an Ordinance of 1975 abolishing bonded labour nationwide."
+   }
+  ],
+  "scenarios": [
+   "forced-labour"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496704"
+   },
+   {
+    "t": "Ministry of Labour and Employment",
+    "u": "https://labour.gov.in/"
+   },
+   {
+    "t": "Bar & Bench: laws outside the new Labour Codes",
+    "u": "https://www.barandbench.com/law-firms/view-point/indias-new-labour-codes-which-laws-remain-outside-the-consolidation"
+   }
+  ]
+ },
+ {
+  "id": "child-labour-1986",
+  "short": "Child Labour Act",
+  "title": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986",
+  "year": 1986,
+  "no": "61",
+  "u": "1fe940f9-b6ed-4d97-871c-587007b16632",
+  "status": "In force. Renamed and recast in 2016 (formerly the Child Labour (Prohibition and Regulation) Act). It was not merged into the Labour Codes that took effect on 21 November 2025.",
+  "summary": "Bans employing children under 14 in any work, with narrow exceptions, and bans adolescents aged 14-18 from hazardous jobs. Employers face jail and fines, and a fund supports rescued children.",
+  "why": "Article 24 bars children under 14 from factories, mines and hazardous work; the 2016 changes extended the ban to all work so children can attend school under the right to education (Article 21A).",
+  "basis": {
+   "l": "III",
+   "e": [
+    "24"
+   ],
+   "a": [
+    "24",
+    "21A",
+    "39"
+   ],
+   "how": "inferred",
+   "text": "Conditions of work and welfare of labour are entry 24 of the Concurrent List."
+  },
+  "points": [
+   "No child under 14 may be employed in any occupation or process (s. 3).",
+   "Exceptions: helping one's family or family business after school hours, and working as an artist in films, TV or sports, as long as schooling is not affected.",
+   "Adolescents aged 14-18 cannot work in listed hazardous occupations (s. 3A).",
+   "Employers face 6 months to 2 years in jail and/or a fine of Rs 20,000 to 50,000 (s. 14).",
+   "Offences are cognizable (s. 14A), and a Child and Adolescent Labour Rehabilitation Fund helps rescued children (s. 14B)."
+  ],
+  "articles": [
+   "24",
+   "21A",
+   "39",
+   "45"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "M.C. Mehta v. State of Tamil Nadu",
+    "year": 1996,
+    "note": "Ordered that children be removed from hazardous work, with employers paying compensation into a welfare fund for their education."
+   }
+  ],
+  "history": [
+   {
+    "year": 2016,
+    "text": "Amended and renamed: total ban on work by under-14s and ban on hazardous work for 14-18 year olds."
+   }
+  ],
+  "scenarios": [
+   "child-labour",
+   "school-admission"
+  ],
+  "themes": [
+   "rights",
+   "dpsp"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496711"
+   },
+   {
+    "t": "Ministry of Labour and Employment",
+    "u": "https://labour.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "dowry-1961",
+  "short": "Dowry Prohibition Act",
+  "title": "The Dowry Prohibition Act, 1961",
+  "year": 1961,
+  "no": "28",
+  "u": "8dc8e1b4-7147-45ea-9e82-5911aa3816d4",
+  "status": "In force. Strengthened in 1984 and 1986. Related crimes of dowry death and cruelty are now in the BNS (ss. 80 and 85).",
+  "summary": "Makes giving, taking or demanding dowry a crime. Dowry received must be passed on to the bride, and agreements to give dowry cannot be enforced.",
+  "why": "It protects women's equality and dignity (Articles 14, 15 and 21) and supports the fundamental duty to renounce practices that insult women (Article 51A(e)).",
+  "basis": {
+   "l": "III",
+   "e": [
+    "1",
+    "5"
+   ],
+   "a": [
+    "14",
+    "15",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Criminal law and marriage are Concurrent List entries 1 and 5."
+  },
+  "points": [
+   "Dowry means property or valuable security given in connection with a marriage; customary gifts given voluntarily and listed are not dowry (s. 2).",
+   "Giving or taking dowry is punishable with at least 5 years' jail and a fine of at least Rs 15,000 or the value of the dowry (s. 3).",
+   "Demanding dowry is punishable with 6 months to 2 years in jail (s. 4).",
+   "Any agreement to give or take dowry is void (s. 5).",
+   "Dowry received by anyone other than the bride must be transferred to her (s. 6).",
+   "The accused has to prove they did not take or abet dowry (s. 8A); States may appoint Dowry Prohibition Officers (s. 8B)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "21",
+   "51A"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Arnesh Kumar v. State of Bihar",
+    "year": 2014,
+    "note": "Held that arrests in cruelty and dowry-demand cases must not be automatic, and police must record reasons."
+   },
+   {
+    "name": "Satbir Singh v. State of Haryana",
+    "year": 2021,
+    "note": "Explained how courts should read 'soon before her death' in dowry death cases, warning against a rigid reading."
+   }
+  ],
+  "history": [
+   {
+    "year": 1984,
+    "text": "Amended to make offences harsher and cover dowry given 'in connection with' marriage."
+   },
+   {
+    "year": 1986,
+    "text": "Further amended: minimum punishment of 5 years, burden of proof on the accused, Dowry Prohibition Officers."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "rights",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496002"
+   },
+   {
+    "t": "Ministry of Women and Child Development",
+    "u": "https://wcd.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "child-marriage-2006",
+  "short": "Child Marriage Act",
+  "title": "The Prohibition of Child Marriage Act, 2006",
+  "year": 2006,
+  "no": "6",
+  "u": "81cb6494-1a0a-4c88-95ec-baf6cb43a9f5",
+  "status": "In force since 1 November 2007 (Act 6 of 2007). A 2021 Bill to raise women's minimum age to 21 lapsed in 2024. In October 2024 the Supreme Court issued guidelines on enforcement but left to Parliament whether the Act overrides personal laws.",
+  "summary": "Sets the minimum age for marriage at 21 for men and 18 for women, lets a person married as a child cancel the marriage, and punishes adults who arrange or perform child marriages.",
+  "why": "Child marriage harms children's rights to life, health, education and choice (Articles 21 and 21A); the Act reflects Article 15(3) on special laws for children.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5",
+    "1"
+   ],
+   "a": [
+    "15",
+    "21",
+    "39"
+   ],
+   "how": "inferred",
+   "text": "Marriage, infants and minors, and criminal law are Concurrent List entries 5 and 1."
+  },
+  "points": [
+   "A 'child' means a male under 21 or a female under 18 (s. 2(a)).",
+   "A child marriage is voidable: the person married as a child can ask a court to annul it up to two years after becoming an adult (s. 3).",
+   "The court can order maintenance and residence for the girl and decide custody; children of such marriages are legitimate (ss. 4-6).",
+   "A marriage is void if the child was taken by force, deceit or trafficking (s. 12).",
+   "An adult man who marries a child can get up to 2 years' rigorous imprisonment and a fine of up to Rs 1 lakh; those who perform or promote it face the same (ss. 9-11).",
+   "Courts can issue injunctions to stop a child marriage (s. 13); Child Marriage Prohibition Officers act to prevent them (s. 16)."
+  ],
+  "articles": [
+   "15",
+   "21",
+   "21A",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Independent Thought v. Union of India",
+    "year": 2017,
+    "note": "Held that sex with a wife aged 15-18 is rape, reading down the then marital rape exception."
+   },
+   {
+    "name": "Society for Enlightenment and Voluntary Action v. Union of India",
+    "year": 2024,
+    "note": "Issued prevention-focused guidelines and said the Act cannot be weakened by personal law traditions, while leaving the override question to Parliament."
+   }
+  ],
+  "history": [
+   {
+    "year": 2007,
+    "text": "Came into force, replacing the Child Marriage Restraint Act, 1929."
+   },
+   {
+    "year": 2021,
+    "text": "Bill to raise women's marriage age to 21 introduced; it lapsed in 2024."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "rights",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496001"
+   },
+   {
+    "t": "LiveLaw: SC refrains from deciding if the Act overrides personal laws (2024)",
+    "u": "https://livelaw.in/amp/top-stories/bill-pending-in-parliament-supreme-court-refrains-from-deciding-if-prohibition-of-child-marriage-act-overrides-personal-laws-272831"
+   }
+  ]
+ },
+ {
+  "id": "special-marriage-1954",
+  "short": "Special Marriage Act",
+  "title": "The Special Marriage Act, 1954",
+  "year": 1954,
+  "no": "43",
+  "u": "6b55de27-1d75-4e3d-9613-7d189ab6091e",
+  "status": "In force. In 2023 the Supreme Court declined to read it to include same-sex couples, leaving that to Parliament.",
+  "summary": "Lets any two people in India marry in a civil ceremony before a Marriage Officer, whatever their religion, without converting. It also allows existing religious marriages to be registered under it.",
+  "why": "It supports freedom to choose a partner (Article 21) and freedom of religion (Article 25), giving a secular route to marriage for inter-faith couples and anyone who prefers it.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5"
+   ],
+   "a": [
+    "21",
+    "25",
+    "44"
+   ],
+   "how": "inferred",
+   "text": "Marriage and divorce are Concurrent List entry 5."
+  },
+  "points": [
+   "Both parties must be unmarried, of sound mind, outside prohibited relationships, and at least 21 (man) and 18 (woman) (s. 4).",
+   "The couple gives 30 days' notice to the Marriage Officer, which is displayed publicly (ss. 5-6); critics say this exposes couples to harassment.",
+   "Anyone can object within 30 days on legal grounds (s. 7).",
+   "The marriage is solemnised before the Marriage Officer and three witnesses (ss. 11-12).",
+   "A marriage already performed in another form can be registered under the Act (s. 15).",
+   "Provides for divorce on grounds such as cruelty and desertion (s. 27) and by mutual consent (s. 28).",
+   "Succession is generally governed by the Indian Succession Act (s. 21), but not if both spouses are Hindu, Buddhist, Sikh or Jain (s. 21A)."
+  ],
+  "articles": [
+   "21",
+   "25",
+   "14",
+   "44"
+  ],
+  "cases": [
+   "supriyo-chakraborty",
+   "puttaswamy-privacy"
+  ],
+  "otherCases": [
+   {
+    "name": "Safiya Sultana v. State of Uttar Pradesh (Allahabad High Court)",
+    "year": 2021,
+    "note": "Held that publishing the 30-day notice should be optional, at the couple's request, to protect privacy."
+   }
+  ],
+  "history": [
+   {
+    "year": 1954,
+    "text": "Replaced the Special Marriage Act, 1872, which required people to renounce religion."
+   }
+  ],
+  "scenarios": [
+   "marriage-choice"
+  ],
+  "themes": [
+   "rights",
+   "religion",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496400"
+   },
+   {
+    "t": "Supreme Court Observer: marriage equality case",
+    "u": "https://www.scobserver.in/"
+   }
+  ]
+ },
+ {
+  "id": "hindu-marriage-1955",
+  "short": "Hindu Marriage Act",
+  "title": "The Hindu Marriage Act, 1955",
+  "year": 1955,
+  "no": "25",
+  "u": "33e4083a-e967-4091-b91f-915b4d3f95a8",
+  "status": "In force. Major changes in 1976 (divorce by mutual consent and wider grounds). Courts have since allowed the waiting period for mutual-consent divorce to be waived.",
+  "summary": "Codifies the law of marriage and divorce for Hindus, Buddhists, Jains and Sikhs. It makes marriage monogamous, sets minimum ages, and provides for divorce, separation and maintenance.",
+  "why": "It was a key step in reforming personal law towards equality between men and women (Articles 14 and 15), using the State's power under Article 25(2)(b) to carry out social reform.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5"
+   ],
+   "a": [
+    "14",
+    "15",
+    "25"
+   ],
+   "how": "inferred",
+   "text": "Marriage and divorce, and matters governed by personal law, are Concurrent List entry 5."
+  },
+  "points": [
+   "Applies to Hindus, Buddhists, Jains and Sikhs, but not to Scheduled Tribes unless notified (s. 2).",
+   "A valid marriage needs: no living spouse, sound mind, the groom at least 21 and the bride at least 18, and the parties outside prohibited relationships (s. 5).",
+   "Can be performed by customary rites such as saptapadi (s. 7); States may make registration compulsory (s. 8).",
+   "A bigamous marriage is void (s. 11) and certain marriages are voidable (s. 12).",
+   "Divorce on grounds such as cruelty, desertion for two years, conversion and mental disorder (s. 13), and by mutual consent (s. 13B).",
+   "Courts can order interim maintenance and litigation costs (s. 24) and permanent alimony (s. 25) to either spouse."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "25",
+   "44",
+   "21"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Sarla Mudgal v. Union of India",
+    "year": 1995,
+    "note": "Held a Hindu husband cannot escape monogamy by converting to Islam and remarrying without dissolving the first marriage."
+   },
+   {
+    "name": "Amardeep Singh v. Harveen Kaur",
+    "year": 2017,
+    "note": "Held the six-month waiting period for mutual-consent divorce can be waived in suitable cases."
+   },
+   {
+    "name": "Shilpa Sailesh v. Varun Sreenivasan",
+    "year": 2023,
+    "note": "Held the Supreme Court can dissolve a marriage for irretrievable breakdown under Article 142."
+   }
+  ],
+  "history": [
+   {
+    "year": 1976,
+    "text": "Marriage Laws (Amendment) Act adds divorce by mutual consent and widens grounds."
+   },
+   {
+    "year": 1978,
+    "text": "Minimum ages raised to 21 for men and 18 for women."
+   }
+  ],
+  "scenarios": [
+   "marriage-choice"
+  ],
+  "themes": [
+   "religion",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496388"
+   },
+   {
+    "t": "Ministry of Law and Justice: Legislative Department",
+    "u": "https://legislative.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "hindu-succession-1956",
+  "short": "Hindu Succession Act",
+  "title": "The Hindu Succession Act, 1956",
+  "year": 1956,
+  "no": "30",
+  "u": "3371dabc-b1ab-4bb1-874d-0411dd1c44bd",
+  "status": "In force. Amended 2005 to make daughters equal coparceners in joint family property. Challenges to s. 15 (how a Hindu woman's property passes if she dies without a will) are pending in the Supreme Court; in 2025 it urged Hindu women to make wills and sent some disputes to mediation.",
+  "summary": "Sets out who inherits property when a Hindu, Buddhist, Jain or Sikh dies without a will. It made women full owners of their property and, since 2005, gives daughters the same rights as sons in joint family property.",
+  "why": "It moves personal law towards equality between men and women (Articles 14 and 15), though some of its rules are still argued to be unequal.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5"
+   ],
+   "a": [
+    "14",
+    "15"
+   ],
+   "how": "inferred",
+   "text": "Wills, intestacy and succession, joint family and partition are Concurrent List entry 5."
+  },
+  "points": [
+   "Since 2005, a daughter is a coparcener by birth in a joint Hindu family, with the same rights and liabilities as a son (s. 6).",
+   "When a man dies without a will, his property goes first to Class I heirs - including his widow, children and mother - in equal shares (s. 8).",
+   "Any property held by a Hindu woman is her absolute property (s. 14).",
+   "If a woman dies without a will, her property generally goes first to her children and husband, then to her husband's heirs before her own parents (s. 15).",
+   "A Hindu can make a will of their property, including an interest in joint family property (s. 30).",
+   "A person who commits murder cannot inherit from the victim (s. 25)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "44"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "V. Tulasamma v. Sesha Reddy",
+    "year": 1977,
+    "note": "Read s. 14(1) widely, so property given to a woman for maintenance becomes her full property."
+   },
+   {
+    "name": "Vineeta Sharma v. Rakesh Sharma",
+    "year": 2020,
+    "note": "Held daughters are coparceners by birth even if the father died before the 2005 amendment."
+   }
+  ],
+  "history": [
+   {
+    "year": 2005,
+    "text": "Amendment makes daughters coparceners and removes the bar on daughters seeking partition of a family dwelling house."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "equality",
+   "religion",
+   "property"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496402"
+   },
+   {
+    "t": "Supreme Court Observer: challenge to Section 15",
+    "u": "https://www.scobserver.in/cases/constitutionality-of-section-15-of-the-hindu-succession-act-kamal-anant-khopkar-v-union-of-india/"
+   }
+  ]
+ },
+ {
+  "id": "triple-talaq-2019",
+  "short": "Triple Talaq Act",
+  "title": "The Muslim Women (Protection of Rights on Marriage) Act, 2019",
+  "year": 2019,
+  "no": "20",
+  "u": "1f82ee21-741f-4a57-94ef-b26040d515b9",
+  "status": "In force, with effect from 19 September 2018 (it replaced earlier Ordinances). Petitions challenging the criminal penalty are pending in the Supreme Court; in January 2025 the Court asked the Centre for data on cases filed.",
+  "summary": "Makes instant triple talaq (talaq-e-biddat) - a husband divorcing his wife by saying 'talaq' three times at once - void and a crime. The wife can claim an allowance and custody of minor children.",
+  "why": "It followed the Supreme Court's 2017 Shayara Bano ruling that instant triple talaq is unconstitutional. The government says criminal penalties protect women's equality and dignity (Articles 14, 15 and 21); critics argue criminalising a marriage dispute goes too far.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5",
+    "1"
+   ],
+   "a": [
+    "14",
+    "15",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Marriage and divorce, and criminal law, are Concurrent List entries 5 and 1."
+  },
+  "points": [
+   "Any pronouncement of talaq-e-biddat, spoken, written or electronic, is void and illegal (s. 3).",
+   "A husband who pronounces it can be jailed for up to three years and fined (s. 4).",
+   "The wife is entitled to a subsistence allowance for herself and dependent children, fixed by a Magistrate (s. 5).",
+   "She is entitled to custody of her minor children (s. 6).",
+   "The offence is cognizable only if reported by the wife or her relatives, can be compounded at her request, and bail is given only after hearing her (s. 7)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "21",
+   "25"
+  ],
+  "cases": [
+   "shayara-bano"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2019,
+    "text": "Enacted, replacing Ordinances of 2018 and 2019; effective from 19 September 2018."
+   },
+   {
+    "year": 2025,
+    "text": "Supreme Court hears challenges and seeks data on FIRs and charge sheets under the Act."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "religion",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496444"
+   },
+   {
+    "t": "Supreme Court Observer: Criminalisation of Triple Talaq",
+    "u": "https://www.scobserver.in/court-case/constitutionality-of-triple-talaq-act"
+   }
+  ]
+ },
+ {
+  "id": "shariat-1937",
+  "short": "Shariat Act",
+  "title": "The Muslim Personal Law (Shariat) Application Act, 1937",
+  "year": 1937,
+  "no": "26",
+  "u": "9c388017-67da-411c-8469-06695d3a260e",
+  "status": "In force; a pre-Constitution law continued by Article 372. In Uttarakhand, the state's Uniform Civil Code (2024) now governs most of these matters for residents other than Scheduled Tribes. A petition asking whether Muslims can opt out and be governed by the Indian Succession Act (Safiya P.M.) is pending in the Supreme Court.",
+  "summary": "Says that, for Muslims, questions of marriage, divorce, maintenance, dower, inheritance, guardianship, gifts and wakfs are decided by Muslim personal law (Shariat) rather than local customs.",
+  "why": "It shows how personal laws sit alongside the Constitution: Article 25 protects religious freedom, Article 44 asks the State to work towards a uniform civil code, and courts test personal law rules against equality (Article 14).",
+  "basis": {
+   "l": "III",
+   "e": [
+    "5"
+   ],
+   "a": [
+    "372",
+    "25",
+    "44"
+   ],
+   "how": "inferred",
+   "text": "Enacted before 1950 and continued by Article 372; its subject matter now falls under Concurrent List entry 5."
+  },
+  "points": [
+   "In matters of intestate succession, women's special property, marriage, dissolution of marriage (including talaq, khula and mubaraat), maintenance, dower, guardianship, gifts, trusts and wakfs, Muslim personal law applies, overriding custom (s. 2).",
+   "For adoption, wills and legacies, the Shariat applies only to a Muslim who makes a declaration before the prescribed authority (s. 3).",
+   "Under these rules a daughter usually inherits half the share of a son; this is challenged as unequal in pending cases.",
+   "It is supplemented by the Dissolution of Muslim Marriages Act, 1939 and, for instant triple talaq, the 2019 Act."
+  ],
+  "articles": [
+   "25",
+   "26",
+   "44",
+   "14",
+   "372"
+  ],
+  "cases": [
+   "shayara-bano",
+   "shah-bano"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2017,
+    "text": "Supreme Court in Shayara Bano holds instant triple talaq invalid."
+   },
+   {
+    "year": 2025,
+    "text": "Supreme Court seeks the Centre's response in Safiya P.M. on opting out of Shariat succession; Uttarakhand UCC comes into force."
+   }
+  ],
+  "scenarios": [
+   "practise-or-change-religion"
+  ],
+  "themes": [
+   "religion",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/496439"
+   },
+   {
+    "t": "LiveLaw: SC seeks Union's response on plea to be governed by Indian Succession Act",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-seeks-unions-response-on-non-believer-muslims-plea-to-be-governed-by-indian-succession-act-instead-of-shariat-law-282235"
+   }
+  ]
+ },
+ {
+  "id": "mental-healthcare-2017",
+  "short": "Mental Healthcare Act",
+  "title": "The Mental Healthcare Act, 2017",
+  "year": 2017,
+  "no": "10",
+  "u": "63a1a7f4-fc92-49c3-808b-6f0bc3ede89c",
+  "status": "In force since 29 May 2018; replaced the Mental Health Act, 1987. In 2025 the Supreme Court issued binding guidelines on student mental health (Sukdeb Saha), building on the right to mental healthcare.",
+  "summary": "Gives every person a legal right to affordable mental healthcare from government services and protects the rights of people with mental illness, including to make advance directives about their own treatment. It also stops treating attempted suicide as a crime.",
+  "why": "It makes the right to health and dignity under Article 21 concrete for people with mental illness, and implements the UN Convention on the Rights of Persons with Disabilities.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "16"
+   ],
+   "a": [
+    "21",
+    "47",
+    "253"
+   ],
+   "how": "inferred",
+   "text": "'Lunacy and mental deficiency' is Concurrent List entry 16; the Act also cites the UN disability convention."
+  },
+  "points": [
+   "Every person has a right to access mental healthcare from government-run or funded services, free for those below the poverty line (s. 18).",
+   "Adults can write an advance directive saying how they want to be treated (s. 5) and name a nominated representative (s. 14).",
+   "People with mental illness have rights to dignity, confidentiality and protection from cruel treatment (ss. 20-23); insurers must cover mental illness like physical illness (s. 21(4)).",
+   "Electro-convulsive therapy without anaesthesia, and for minors, is banned (s. 95).",
+   "Central and State Mental Health Authorities regulate services (ss. 33, 45), and Mental Health Review Boards protect patients' rights (s. 73).",
+   "A person who attempts suicide is presumed to be under severe stress and is not to be tried or punished (s. 115); the BNS also dropped attempted suicide as a general offence."
+  ],
+  "articles": [
+   "21",
+   "47",
+   "41",
+   "253"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Sukdeb Saha v. State of Andhra Pradesh",
+    "year": 2025,
+    "note": "Treated mental health as part of Article 21 and issued binding guidelines for schools, colleges and coaching centres."
+   }
+  ],
+  "history": [
+   {
+    "year": 2018,
+    "text": "Came into force, replacing the Mental Health Act, 1987."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "rights",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/handle/123456789/495991"
+   },
+   {
+    "t": "Verdictum: Sukdeb Saha v. State of Andhra Pradesh (2025)",
+    "u": "https://www.verdictum.in/court-updates/supreme-court/sukdeb-saha-v-the-state-of-andhra-pradesh-2025-insc-893-mental-health-policy-educational-institutions-1586163"
+   }
+  ]
+ }
+]

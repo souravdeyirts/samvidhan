@@ -1,0 +1,1873 @@
+[
+ {
+  "id": "rti-2005",
+  "short": "RTI Act",
+  "title": "The Right to Information Act, 2005",
+  "year": 2005,
+  "no": "22",
+  "u": "37520cf3-5c3f-4c0b-aa4a-5985e6f522bf",
+  "status": "In force. Amended in 2019 (the Central Government now sets the tenure and pay of Information Commissioners). Section 44(3) of the Digital Personal Data Protection Act, 2023, which rewrites the personal-information exemption in s. 8(1)(j), was brought into force in November 2025; challenges to it are pending in the Supreme Court.",
+  "summary": "The RTI Act lets any citizen ask a public authority for information it holds, and requires an answer within a fixed time, usually 30 days. It sets up Information Commissions at the Centre and in the States to hear appeals and penalise officers who refuse without good reason.",
+  "why": "The Supreme Court has held that the right to know is part of freedom of speech and expression under Article 19(1)(a). The RTI Act turns that idea into a working procedure that ordinary people can use to hold government to account.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "97"
+   ],
+   "a": [
+    "19"
+   ],
+   "how": "inferred",
+   "text": "Access to government information is not named in any List, so Parliament relies on its residuary power, while the Act gives effect to the free-speech right in Article 19(1)(a)."
+  },
+  "points": [
+   "Any citizen can apply in writing or electronically, without giving a reason for wanting the information (s. 6).",
+   "The officer must reply within 30 days, or within 48 hours where the information concerns someone's life or liberty (s. 7).",
+   "Every public authority must publish key facts about its work on its own, without being asked (s. 4).",
+   "Some information is exempt, such as matters affecting national security, cabinet papers before a decision is taken, and personal information (s. 8).",
+   "If a request is refused or ignored, the applicant can file a first appeal inside the department and then a second appeal to the Information Commission (s. 19).",
+   "The Commission can fine an officer up to Rs 25,000 for refusing or delaying information without reasonable cause (s. 20).",
+   "Since November 2025, the rewritten personal-information exemption no longer contains its own public-interest test; critics argue this weakens RTI, while the government says it protects privacy."
+  ],
+  "articles": [
+   "19",
+   "21",
+   "14"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "CBSE v. Aditya Bandopadhyay",
+    "year": 2011,
+    "note": "Held that students can see their evaluated answer sheets under the RTI Act."
+   },
+   {
+    "name": "CPIO, Supreme Court of India v. Subhash Chandra Agarwal",
+    "year": 2019,
+    "note": "Held that the office of the Chief Justice of India is a public authority under the RTI Act, while balancing privacy and judicial independence."
+   }
+  ],
+  "history": [
+   {
+    "year": 2005,
+    "text": "Act passed; fully in force from October 2005."
+   },
+   {
+    "year": 2019,
+    "text": "Amendment lets the Central Government fix the term, salary and conditions of Information Commissioners."
+   },
+   {
+    "year": 2025,
+    "text": "Section 44(3) of the DPDP Act, 2023 brought into force, replacing the personal-information exemption in s. 8(1)(j)."
+   },
+   {
+    "year": 2026,
+    "text": "Supreme Court takes up challenges to the DPDP Act's change to the RTI Act."
+   }
+  ],
+  "scenarios": [
+   "government-information"
+  ],
+  "themes": [
+   "rights",
+   "free-speech"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496169"
+   },
+   {
+    "t": "RTI Online portal (Government of India)",
+    "u": "https://rtionline.gov.in/"
+   },
+   {
+    "t": "ThePrint: larger bench to hear challenge to DPDP amendment of RTI",
+    "u": "https://theprint.in/judiciary/larger-sc-bench-to-hear-challenge-to-dpdp-amendment-that-blunts-rtis-public-interest-shield/2856118"
+   }
+  ]
+ },
+ {
+  "id": "rte-2009",
+  "short": "RTE Act",
+  "title": "The Right of Children to Free and Compulsory Education Act, 2009",
+  "year": 2009,
+  "no": "35",
+  "u": "f56d1ae7-9bbb-40cd-95ab-193eb5a5daaa",
+  "status": "In force since 1 April 2010. Amended 2012 and 2019 (the 2019 change lets schools hold back students who fail exams in Classes 5 and 8). In September 2025 the Supreme Court made the Teacher Eligibility Test compulsory for teachers in non-minority schools and asked for a larger bench to reconsider whether minority schools should stay outside the Act.",
+  "summary": "The RTE Act makes it the government's duty to provide free education to every child aged 6 to 14 in a neighbourhood school. It sets minimum standards for schools and teachers, and requires private unaided schools to reserve a quarter of entry-level seats for children from disadvantaged groups.",
+  "why": "Article 21A, added in 2002, makes free and compulsory education for children aged 6 to 14 a fundamental right, in the manner the State decides by law. The RTE Act is that law, so it is how the right actually reaches children.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "25"
+   ],
+   "a": [
+    "21A"
+   ],
+   "how": "stated",
+   "text": "Article 21A asks the State to make a law on free and compulsory education, and education is on the Concurrent List (entry 25)."
+  },
+  "points": [
+   "Every child aged 6 to 14 has a right to free and compulsory education in a neighbourhood school until elementary education is complete (s. 3).",
+   "No child can be charged fees or costs that prevent them from completing elementary education.",
+   "Private unaided schools must admit at least 25% of their entry-class intake from weaker and disadvantaged groups, with the government paying the cost (s. 12(1)(c)).",
+   "No capitation fee and no screening test of the child or parents for admission.",
+   "Physical punishment and mental harassment of children are banned.",
+   "Schools must meet norms on teachers, classrooms, toilets and drinking water, and teachers must hold prescribed qualifications.",
+   "After the 2019 amendment, governments may decide to hold back children who fail exams in Classes 5 and 8 after a chance to re-sit."
+  ],
+  "articles": [
+   "21A",
+   "45",
+   "51A",
+   "30",
+   "15"
+  ],
+  "cases": [
+   "unni-krishnan"
+  ],
+  "otherCases": [
+   {
+    "name": "Society for Unaided Private Schools of Rajasthan v. Union of India",
+    "year": 2012,
+    "note": "Upheld the 25% quota in private unaided schools, except unaided minority schools."
+   },
+   {
+    "name": "Pramati Educational and Cultural Trust v. Union of India",
+    "year": 2014,
+    "note": "A Constitution Bench held that the Act does not apply to minority schools, aided or unaided."
+   },
+   {
+    "name": "Anjuman Ishaat-e-Taleem Trust v. State of Maharashtra",
+    "year": 2025,
+    "note": "Made the Teacher Eligibility Test compulsory for teachers in non-minority schools and doubted Pramati, sending the question to a larger bench."
+   }
+  ],
+  "history": [
+   {
+    "year": 2010,
+    "text": "Act and Article 21A come into force on 1 April 2010."
+   },
+   {
+    "year": 2012,
+    "text": "Amendment covers children with disabilities and keeps madrasas and Vedic pathshalas outside the Act."
+   },
+   {
+    "year": 2019,
+    "text": "Amendment lets governments end the 'no-detention' rule for Classes 5 and 8."
+   },
+   {
+    "year": 2025,
+    "text": "Supreme Court rules on teacher eligibility and refers the minority-school exemption to a larger bench."
+   }
+  ],
+  "scenarios": [
+   "school-admission",
+   "minority-school"
+  ],
+  "themes": [
+   "rights",
+   "dpsp",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496774"
+   },
+   {
+    "t": "Supreme Court Observer: TET ruling (2025)",
+    "u": "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/teachers-eligibility-test-mandatory-to-continue-in-service-anjuman-ishaat-e-taleem-trust-v-state-of-maharastra-and-ors-teachers-eligibility-test-right-to-education-act/"
+   }
+  ]
+ },
+ {
+  "id": "nfsa-2013",
+  "short": "Food Security Act",
+  "title": "The National Food Security Act, 2013",
+  "year": 2013,
+  "no": "20",
+  "u": "07a82769-c081-42db-8639-e604ff7ab28b",
+  "status": "In force. Since January 2023 the grain given under this Act has been free under the PM Garib Kalyan Anna Yojana; the Union Cabinet extended free grain for about 81 crore people until December 2028.",
+  "summary": "The Act gives a legal right to cheap food grain to up to 75% of rural and 50% of urban people through ration shops. It also gives meals and maternity support to pregnant women and children, and sets up a complaints system.",
+  "why": "Article 47 asks the State to raise nutrition and the standard of living, and the Supreme Court has read the right to food into the right to life under Article 21. This Act turns those goals into enforceable entitlements.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "20",
+    "33"
+   ],
+   "a": [
+    "47",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Parliament relies on the Concurrent List entries on economic and social planning and on supply and distribution of foodstuffs."
+  },
+  "points": [
+   "Each eligible person gets 5 kg of rice, wheat or coarse grain a month; the poorest (Antyodaya) households get 35 kg per household (s. 3).",
+   "Coverage is up to 75% of the rural and 50% of the urban population; states identify the households.",
+   "Pregnant women and breastfeeding mothers get free meals and maternity benefit of at least Rs 6,000.",
+   "Children aged 6 months to 14 years get free meals through anganwadis and school mid-day meals.",
+   "The eldest woman of a household (18 or above) is treated as head of the household for the ration card.",
+   "If grain is not supplied, people are entitled to a food security allowance from the state government.",
+   "Each state must set up a grievance system and a State Food Commission."
+  ],
+  "articles": [
+   "47",
+   "21",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Swaraj Abhiyan v. Union of India",
+    "year": 2016,
+    "note": "Directed drought-hit states to implement the Act fully, including grievance bodies and food commissions."
+   }
+  ],
+  "history": [
+   {
+    "year": 2013,
+    "text": "Act passed, building on the Supreme Court's right-to-food orders in the PUCL case."
+   },
+   {
+    "year": 2023,
+    "text": "Grain under the Act made free under PM Garib Kalyan Anna Yojana."
+   },
+   {
+    "year": 2024,
+    "text": "Free grain extended for five years from 1 January 2024, until December 2028."
+   }
+  ],
+  "scenarios": [
+   "ration-food"
+  ],
+  "themes": [
+   "rights",
+   "dpsp",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496105"
+   },
+   {
+    "t": "Department of Food and Public Distribution",
+    "u": "https://dfpd.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "mgnrega-2005",
+  "short": "MGNREGA",
+  "title": "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+  "year": 2005,
+  "no": "42",
+  "u": null,
+  "status": "Repealed from 1 July 2026. Replaced by the Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 (VB-G RAM G Act, Act 36 of 2025), which raises the guarantee to 125 days a year. It is no longer in India Code's list of current Acts, so there is no link; existing job cards and ongoing works carry over to the new law.",
+  "summary": "MGNREGA promised every rural household up to 100 days of paid unskilled manual work a year, on demand. If work was not given within 15 days, the state had to pay an unemployment allowance. It was replaced in 2026 by the VB-G RAM G Act.",
+  "why": "Article 41 asks the State to secure the right to work, and Article 43 a living wage. MGNREGA was the first law to make work a legal entitlement for rural households, and its successor keeps a guarantee of work.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "23",
+    "20"
+   ],
+   "a": [
+    "41",
+    "43"
+   ],
+   "how": "inferred",
+   "text": "Employment and unemployment, and economic and social planning, are on the Concurrent List."
+  },
+  "points": [
+   "Any adult in a rural household could ask for unskilled manual work and had to get it within 15 days.",
+   "Up to 100 days of work per household per year.",
+   "If work was not provided in time, an unemployment allowance was payable.",
+   "Wages were to be paid within 15 days, with compensation for delay.",
+   "Works such as water conservation, ponds and rural roads were planned by gram sabhas and gram panchayats.",
+   "At least one-third of workers were to be women.",
+   "Regular social audits by the gram sabha were required."
+  ],
+  "articles": [
+   "41",
+   "43",
+   "21",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Swaraj Abhiyan v. Union of India",
+    "year": 2016,
+    "note": "Criticised delayed wage payments and directed compensation for delays and proper funding in drought-hit states."
+   }
+  ],
+  "history": [
+   {
+    "year": 2005,
+    "text": "National Rural Employment Guarantee Act passed."
+   },
+   {
+    "year": 2009,
+    "text": "Renamed after Mahatma Gandhi."
+   },
+   {
+    "year": 2025,
+    "text": "VB-G RAM G Act passed (assent 20 December 2025), raising the guarantee to 125 days."
+   },
+   {
+    "year": 2026,
+    "text": "New Act in force and MGNREGA repealed from 1 July 2026."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "dpsp",
+   "local-government"
+  ],
+  "sources": [
+   {
+    "t": "India Code: VB-G RAM G Act, 2025 (successor law)",
+    "u": "https://indiacode.gov.in/items/63b87434-40a1-4eaf-a44e-adcc29215670"
+   },
+   {
+    "t": "Ruralvoice: Government notifies VB-G RAM G Act from 1 July 2026",
+    "u": "https://eng.ruralvoice.in/government-notifies-vb-g-ram-g-act-to-be-implemented-from-1-july-2026"
+   },
+   {
+    "t": "Meghalaya government press release, 16 June 2026",
+    "u": "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_DIPR_16th_June_2026_English.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fra-2006",
+  "short": "Forest Rights Act",
+  "title": "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+  "year": 2006,
+  "no": "2",
+  "u": "1b9423ee-b983-427c-bdf5-d00d41dea094",
+  "status": "In force since 31 December 2007 (it is numbered Act 2 of 2007). A challenge to its validity (Wildlife First v. Union of India) has been pending in the Supreme Court since 2008; the Court's February 2019 order to evict people whose claims were rejected was put on hold the same month.",
+  "summary": "The Act recognises the rights of forest-dwelling Scheduled Tribes and other traditional forest dwellers to land they have lived on and farmed, and to forest produce and community forests. Parliament said it was correcting a 'historical injustice' of forest laws that treated these communities as encroachers.",
+  "why": "It protects the livelihood and dignity of tribal and forest communities, linked to Article 21, Article 46 (protecting weaker sections, especially Scheduled Tribes) and the special protection of Scheduled Areas under Article 244.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "17A"
+   ],
+   "a": [
+    "46",
+    "244"
+   ],
+   "how": "inferred",
+   "text": "Forests are on the Concurrent List (entry 17A), and the Act carries out the duty to protect Scheduled Tribes."
+  },
+  "points": [
+   "Recognises individual rights to forest land occupied and farmed before 13 December 2005, up to 4 hectares.",
+   "Recognises community rights to collect and sell minor forest produce such as bamboo and tendu leaves, and grazing and fishing rights.",
+   "Gives communities the right to protect and manage their community forest resources.",
+   "Other traditional forest dwellers must show three generations (75 years) of dependence on the forest to claim.",
+   "The gram sabha starts the process of deciding claims, followed by sub-divisional and district committees.",
+   "No one can be evicted from forest land until the recognition process is complete."
+  ],
+  "articles": [
+   "21",
+   "46",
+   "244",
+   "338A"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Orissa Mining Corporation v. Ministry of Environment and Forests (Niyamgiri)",
+    "year": 2013,
+    "note": "Held that gram sabhas must decide whether a mining project affects forest dwellers' religious and community rights."
+   }
+  ],
+  "history": [
+   {
+    "year": 2007,
+    "text": "Act notified and in force from 31 December 2007."
+   },
+   {
+    "year": 2012,
+    "text": "Rules amended to strengthen community and minor forest produce rights."
+   },
+   {
+    "year": 2019,
+    "text": "Supreme Court orders eviction of rejected claimants, then puts its own order on hold after protests."
+   }
+  ],
+  "scenarios": [
+   "forest-rights"
+  ],
+  "themes": [
+   "tribal-areas",
+   "rights",
+   "property"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/619306"
+   },
+   {
+    "t": "Ministry of Tribal Affairs",
+    "u": "https://tribal.nic.in/"
+   }
+  ]
+ },
+ {
+  "id": "pesa-1996",
+  "short": "PESA",
+  "title": "The Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996",
+  "year": 1996,
+  "no": "40",
+  "u": "e96c448d-cbaf-45ac-b984-408f82a0ca07",
+  "status": "In force. States with Fifth Schedule areas must bring their own panchayat laws in line with it; several states framed PESA rules only many years later.",
+  "summary": "PESA extends the panchayat system of Part IX of the Constitution to tribal Scheduled Areas, with changes that give the village gram sabha strong powers. Gram sabhas get a say over land, natural resources, local markets and development plans.",
+  "why": "Part IX does not apply to Scheduled Areas unless Parliament extends it under Article 243M. PESA does that while respecting tribal customs and self-government, carrying out the protections of the Fifth Schedule.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "243M",
+    "244"
+   ],
+   "how": "stated",
+   "text": "Article 243M(4)(b) lets Parliament extend Part IX to Scheduled Areas by law, with exceptions and changes."
+  },
+  "points": [
+   "State panchayat laws in Scheduled Areas must respect customary law, social and religious practices, and traditional management of community resources.",
+   "Every village has its own gram sabha, which must approve development plans and choose beneficiaries of schemes.",
+   "The gram sabha or panchayat must be consulted before land is acquired for development projects and before people are resettled.",
+   "Gram sabhas or panchayats get ownership of minor forest produce and powers over minor water bodies and village markets.",
+   "Their recommendation is needed before granting licences or leases for minor minerals.",
+   "Powers to prevent land alienation and to control money-lending to Scheduled Tribes.",
+   "Seats in panchayats are reserved for Scheduled Tribes in proportion to population, with at least half the seats and all chairperson posts at every level for them."
+  ],
+  "articles": [
+   "243M",
+   "244",
+   "243G",
+   "40"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Orissa Mining Corporation v. Ministry of Environment and Forests (Niyamgiri)",
+    "year": 2013,
+    "note": "Relied on the role of gram sabhas in Scheduled Areas to let villages decide on a bauxite mine."
+   }
+  ],
+  "history": [
+   {
+    "year": 1996,
+    "text": "Act passed after the Bhuria Committee report."
+   }
+  ],
+  "scenarios": [
+   "forest-rights"
+  ],
+  "themes": [
+   "tribal-areas",
+   "local-government"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496059"
+   },
+   {
+    "t": "Ministry of Panchayati Raj",
+    "u": "https://panchayat.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "larr-2013",
+  "short": "Land Acquisition Act (LARR)",
+  "title": "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+  "year": 2013,
+  "no": "30",
+  "u": "3de78b3e-dce3-447e-8ef4-eb09d4897a22",
+  "status": "In force since 1 January 2014; replaced the Land Acquisition Act, 1894. Ordinances in 2014-15 to dilute it lapsed. Several states have since passed their own amendments.",
+  "summary": "The Act sets out how government can compulsorily acquire private land for public purposes, and what owners and people who depend on the land must get. It requires higher compensation, a social impact study, consent for some projects, and rehabilitation for affected families.",
+  "why": "The right to property is no longer a fundamental right, but Article 300A says no one can be deprived of property except by authority of law. This Act is the main law that sets the fair procedure and compensation for taking land.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "42"
+   ],
+   "a": [
+    "300A"
+   ],
+   "how": "stated",
+   "text": "Acquisition and requisitioning of property is on the Concurrent List (entry 42)."
+  },
+  "points": [
+   "A Social Impact Assessment, with public hearings, must usually be done before acquisition.",
+   "Consent of 80% of affected landowners is needed for private projects, and 70% for public-private partnership projects.",
+   "Compensation in rural areas can be up to four times the market value, and up to two times in urban areas.",
+   "Rehabilitation and resettlement benefits apply to landowners and to families whose livelihood depends on the land, such as farm workers.",
+   "Irrigated multi-crop land can be acquired only in exceptional cases.",
+   "Land not used within five years can be returned to the owner or to a land bank.",
+   "Old acquisitions under the 1894 law could lapse if compensation was not paid and possession not taken (s. 24)."
+  ],
+  "articles": [
+   "300A",
+   "31A",
+   "21"
+  ],
+  "cases": [
+   "property-owners"
+  ],
+  "otherCases": [
+   {
+    "name": "Indore Development Authority v. Manoharlal",
+    "year": 2020,
+    "note": "A Constitution Bench explained when old acquisitions lapse under s. 24(2), holding that both non-payment and non-possession are needed."
+   }
+  ],
+  "history": [
+   {
+    "year": 2014,
+    "text": "Act comes into force on 1 January 2014."
+   },
+   {
+    "year": 2015,
+    "text": "Ordinances to drop consent and impact study for some projects lapse after the amending Bill stalls."
+   },
+   {
+    "year": 2020,
+    "text": "Supreme Court settles the meaning of the lapse provision in Indore Development Authority."
+   }
+  ],
+  "scenarios": [
+   "land-acquired",
+   "eviction-demolition"
+  ],
+  "themes": [
+   "property"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496066"
+   },
+   {
+    "t": "Department of Land Resources",
+    "u": "https://dolr.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "epa-1986",
+  "short": "Environment Protection Act",
+  "title": "The Environment (Protection) Act, 1986",
+  "year": 1986,
+  "no": "29",
+  "u": "10eea11f-bfda-41d0-b8dc-58176e704613",
+  "status": "In force. The Jan Vishwas Act, 2023 replaced jail for most violations with money penalties decided by an adjudicating officer, with appeal to the National Green Tribunal; these changes took effect from 1 April 2024, and penalty rules followed in 2024.",
+  "summary": "Passed after the Bhopal gas disaster, this umbrella law gives the Central Government wide powers to protect and improve the environment. Rules on pollution standards, hazardous waste, coastal zones and environmental clearance for projects are made under it.",
+  "why": "It carries out the State's duty under Article 48A to protect the environment and helps realise the right to a clean environment that the Supreme Court has read into Article 21. Parliament also passed it to implement decisions of the 1972 Stockholm conference.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "13",
+    "14"
+   ],
+   "a": [
+    "253",
+    "48A"
+   ],
+   "how": "stated",
+   "text": "The Act's preamble cites the 1972 Stockholm conference, so Parliament used Article 253 to implement international decisions."
+  },
+  "points": [
+   "The Central Government can take any measure it thinks necessary to protect the environment and control pollution (s. 3).",
+   "It can set standards for emissions and discharges, and restrict industries in certain areas.",
+   "It can give binding directions, including closing an industry or cutting off its power or water (s. 5).",
+   "The environmental impact assessment (EIA) and coastal regulation zone rules are made under this Act.",
+   "Since 2024, most violations attract penalties from Rs 10,000 up to Rs 15 lakh, fixed by an adjudicating officer, with appeal to the NGT.",
+   "Penalty money goes into an Environment Protection Fund."
+  ],
+  "articles": [
+   "48A",
+   "51A",
+   "21",
+   "253"
+  ],
+  "cases": [
+   "mc-mehta-oleum"
+  ],
+  "otherCases": [
+   {
+    "name": "Vellore Citizens' Welfare Forum v. Union of India",
+    "year": 1996,
+    "note": "Held that the 'polluter pays' and precautionary principles are part of Indian environmental law."
+   }
+  ],
+  "history": [
+   {
+    "year": 1986,
+    "text": "Act passed after the Bhopal gas leak."
+   },
+   {
+    "year": 2006,
+    "text": "Environmental Impact Assessment notification issued under the Act."
+   },
+   {
+    "year": 2023,
+    "text": "Jan Vishwas Act replaces most criminal penalties with money penalties (in force April 2024)."
+   },
+   {
+    "year": 2024,
+    "text": "Rules on holding inquiries and imposing penalties notified."
+   }
+  ],
+  "scenarios": [
+   "pollution"
+  ],
+  "themes": [
+   "dpsp",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496029"
+   },
+   {
+    "t": "Ministry of Environment, Forest and Climate Change",
+    "u": "https://moef.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "ngt-2010",
+  "short": "NGT Act",
+  "title": "The National Green Tribunal Act, 2010",
+  "year": 2010,
+  "no": "19",
+  "u": "b7437cdc-49cc-4bce-9e04-ba768521a2ec",
+  "status": "In force. From 2026 the NGT is among the tribunals overseen by a new National Tribunals Commission under the Tribunals Reforms Act, 2026.",
+  "summary": "The Act set up the National Green Tribunal, a specialised court for environmental cases, with judges and expert members. It hears civil cases about environmental laws, can order compensation and restoration, and must try to decide cases within six months.",
+  "why": "It gives people a quick, expert forum to enforce the right to a healthy environment under Article 21 and the duty in Article 48A. The Act's preamble links it to India's commitments at the 1992 Rio conference.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "13",
+    "14"
+   ],
+   "a": [
+    "253",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "The preamble cites the Rio conference and Article 21, so Parliament relied on Article 253 to carry out international commitments."
+  },
+  "points": [
+   "The Tribunal hears civil cases raising a substantial question about the environment under seven listed laws, including the Water, Air, Environment Protection and Forest Conservation Acts (s. 14).",
+   "It can order relief and compensation for victims of pollution and restoration of damaged property and environment (s. 15).",
+   "It hears appeals against orders made under those environmental laws (s. 16).",
+   "It must apply the principles of sustainable development, precaution and 'polluter pays' (s. 20).",
+   "It is not bound by the Code of Civil Procedure and follows natural justice.",
+   "Appeals from the NGT go directly to the Supreme Court.",
+   "The Wild Life (Protection) Act is not among the laws it covers."
+  ],
+  "articles": [
+   "21",
+   "48A",
+   "253",
+   "323B"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Municipal Corporation of Greater Mumbai v. Ankita Sinha",
+    "year": 2021,
+    "note": "Held that the NGT can take up environmental issues on its own (suo motu)."
+   }
+  ],
+  "history": [
+   {
+    "year": 2010,
+    "text": "NGT set up, replacing the National Environment Appellate Authority."
+   },
+   {
+    "year": 2026,
+    "text": "Tribunals Reforms Act, 2026 brings the NGT under a new National Tribunals Commission."
+   }
+  ],
+  "scenarios": [
+   "pollution",
+   "rights-violated-where-to-go"
+  ],
+  "themes": [
+   "judiciary",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496028"
+   },
+   {
+    "t": "National Green Tribunal",
+    "u": "https://www.greentribunal.gov.in/"
+   },
+   {
+    "t": "Bar & Bench: Tribunals Reforms Act, 2026 gets assent",
+    "u": "https://www.barandbench.com/news/tribunals-reforms-act-2026-gets-presidents-assent"
+   }
+  ]
+ },
+ {
+  "id": "wpa-1972",
+  "short": "Wild Life Act",
+  "title": "The Wild Life (Protection) Act, 1972",
+  "year": 1972,
+  "no": "53",
+  "u": "3df23bd4-5433-4baf-92e9-56b72f4f1008",
+  "status": "In force. Last major amendment in 2022, which cut the schedules of protected species to four and added provisions to implement CITES, the treaty on trade in endangered species.",
+  "summary": "The Act protects wild animals, birds and plants, bans hunting of listed species, and controls trade in wildlife and its parts. It provides for national parks, wildlife sanctuaries, tiger reserves and community and conservation reserves.",
+  "why": "It carries out Article 48A (State to protect forests and wildlife) and the citizen's duty in Article 51A(g) to have compassion for living creatures. Protection of wild animals and birds was moved to the Concurrent List in 1976.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "17B"
+   ],
+   "a": [
+    "252",
+    "48A"
+   ],
+   "how": "inferred",
+   "text": "First passed under Article 252 at the request of states; since 1976 wildlife protection has been on the Concurrent List (entry 17B)."
+  },
+  "points": [
+   "Hunting of wild animals listed in the schedules is banned, except in narrow cases such as danger to human life.",
+   "Species are listed in schedules with different levels of protection; the 2022 amendment reduced these to four.",
+   "Governments can declare wildlife sanctuaries and national parks, where most activities are restricted.",
+   "The National Tiger Conservation Authority oversees tiger reserves.",
+   "Trade in listed animals, trophies and their products is tightly controlled or banned.",
+   "Since 2022, the Act implements CITES, with permits for international trade in listed species.",
+   "Serious offences, such as those involving tigers or committed inside a park, carry jail terms."
+  ],
+  "articles": [
+   "48A",
+   "51A",
+   "21",
+   "252"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Centre for Environmental Law, WWF-India v. Union of India",
+    "year": 2013,
+    "note": "Ordered relocation of some Gir lions to Kuno, stressing a species-first approach to conservation."
+   }
+  ],
+  "history": [
+   {
+    "year": 1972,
+    "text": "Act passed."
+   },
+   {
+    "year": 1976,
+    "text": "42nd Amendment moves wildlife protection to the Concurrent List."
+   },
+   {
+    "year": 2006,
+    "text": "Amendment creates the National Tiger Conservation Authority."
+   },
+   {
+    "year": 2022,
+    "text": "Amendment rationalises schedules and implements CITES."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "dpsp",
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496026"
+   },
+   {
+    "t": "PRS: Wild Life (Protection) Amendment Bill, 2021",
+    "u": "https://prsindia.org/billtrack/the-wild-life-protection-amendment-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "forest-conservation-1980",
+  "short": "Van Adhiniyam (Forest Conservation Act)",
+  "title": "The Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980",
+  "year": 1980,
+  "no": "69",
+  "u": "8640f9b8-f333-4129-8177-3b9828eae091",
+  "status": "In force. Renamed and amended in 2023 (formerly the Forest (Conservation) Act, 1980). A challenge to the 2023 amendment is pending; by an interim order of February 2024 the Supreme Court told governments to keep using the wide 'dictionary meaning' of forest from the 1996 Godavarman case.",
+  "summary": "The Act stops state governments from de-reserving forests or using forest land for non-forest purposes, such as mines or dams, without prior approval of the Central Government. The 2023 amendment narrowed which land it covers and exempted some land, such as land near borders for security projects.",
+  "why": "It carries out the State's duty in Article 48A to protect forests and the citizen's duty in Article 51A(g), and supports the right to a clean environment under Article 21. Forests moved to the Concurrent List in 1976, allowing central control.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "17A"
+   ],
+   "a": [
+    "48A"
+   ],
+   "how": "inferred",
+   "text": "Forests are on the Concurrent List (entry 17A)."
+  },
+  "points": [
+   "States need prior Central Government approval to de-reserve a forest or divert forest land to non-forest use (s. 2).",
+   "Leasing forest land to private bodies and clearing naturally grown trees also need approval.",
+   "Diversion usually requires compensatory afforestation elsewhere.",
+   "After 2023, the Act applies to land notified as forest or recorded as forest in government records, with some exceptions (s. 1A).",
+   "The 2023 amendment exempts some land, such as strips beside roads and railways and land within 100 km of borders for strategic linear projects.",
+   "Zoos, safaris and eco-tourism were added as permitted forest uses in 2023; the Supreme Court has said new zoos or safaris on forest land outside protected areas need its approval."
+  ],
+  "articles": [
+   "48A",
+   "51A",
+   "21"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "T.N. Godavarman Thirumulpad v. Union of India",
+    "year": 1996,
+    "note": "Held that 'forest' covers all forests in the dictionary sense, whatever their ownership or legal status."
+   },
+   {
+    "name": "Ashok Kumar Sharma v. Union of India (interim order)",
+    "year": 2024,
+    "note": "Directed states to follow the Godavarman definition while the challenge to the 2023 amendment is heard."
+   }
+  ],
+  "history": [
+   {
+    "year": 1980,
+    "text": "Forest (Conservation) Act passed."
+   },
+   {
+    "year": 1988,
+    "text": "Amendment adds leasing and tree-clearing to activities needing approval."
+   },
+   {
+    "year": 2023,
+    "text": "Renamed Van (Sanrakshan Evam Samvardhan) Adhiniyam; scope narrowed and exemptions added."
+   },
+   {
+    "year": 2024,
+    "text": "Supreme Court interim order keeps the 1996 definition of forest in place."
+   }
+  ],
+  "scenarios": [
+   "forest-rights"
+  ],
+  "themes": [
+   "dpsp",
+   "federalism",
+   "tribal-areas"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496027"
+   },
+   {
+    "t": "Supreme Court order of 4 March 2025 in the challenge",
+    "u": "https://api.sci.gov.in/supremecourt/2023/40155/40155_2023_2_6_59890_Order_04-Mar-2025.pdf"
+   },
+   {
+    "t": "Down To Earth: States must follow Godavarman definition",
+    "u": "https://www.downtoearth.org.in/forests/forest-conservation-amendment-act-2023-states-uts-must-act-as-per-definition-in-tn-godavarman-judgement-says-sc-94543"
+   }
+  ]
+ },
+ {
+  "id": "water-act-1974",
+  "short": "Water Act",
+  "title": "The Water (Prevention and Control of Pollution) Act, 1974",
+  "year": 1974,
+  "no": "6",
+  "u": "16ffc39d-110a-4a34-91e9-f4e78d8cafa8",
+  "status": "In force. The Water Amendment Act, 2024 replaced jail with money penalties for many minor violations; it applied first to Himachal Pradesh, Rajasthan and the Union Territories, and other states, such as Uttar Pradesh and Odisha, have since adopted it by resolution.",
+  "summary": "The Act set up the Central and State Pollution Control Boards to prevent and control water pollution. Industries need a Board's consent before discharging waste into rivers, wells, sewers or land.",
+  "why": "Water is a State subject, so Parliament made this law under Article 252 after state legislatures asked it to. It protects the right to clean water read into Article 21 and the duty in Article 48A.",
+  "basis": {
+   "l": "II",
+   "e": [
+    "17"
+   ],
+   "a": [
+    "252"
+   ],
+   "how": "stated",
+   "text": "Water is on the State List, so Parliament acted under Article 252 after several state legislatures passed resolutions; other states adopt it the same way."
+  },
+  "points": [
+   "Sets up the Central Pollution Control Board and State Pollution Control Boards.",
+   "No one may knowingly let poisonous or polluting matter enter a stream, well or sewer beyond set standards.",
+   "New or existing outlets and discharges need the State Board's consent, with conditions.",
+   "Boards can take water samples, inspect premises and set effluent standards.",
+   "Boards can order closure of a polluting unit or stop its power or water supply.",
+   "After the 2024 amendment, many minor violations attract money penalties set by an adjudicating officer instead of jail."
+  ],
+  "articles": [
+   "252",
+   "48A",
+   "21",
+   "51A"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1974,
+    "text": "Act passed under Article 252."
+   },
+   {
+    "year": 1988,
+    "text": "Amendment gives Boards power to order closure and cut off utilities."
+   },
+   {
+    "year": 2024,
+    "text": "Amendment decriminalises minor offences; more states adopt it in 2025-26."
+   }
+  ],
+  "scenarios": [
+   "pollution"
+  ],
+  "themes": [
+   "federalism",
+   "dpsp"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496023"
+   },
+   {
+    "t": "Central Pollution Control Board",
+    "u": "https://cpcb.nic.in/"
+   },
+   {
+    "t": "Business Standard: first states to adopt the 2024 amendment",
+    "u": "https://business-standard.com/india-news/water-act-2024-hp-rajasthan-and-uts-first-to-decriminalise-small-offences-124021901131_1.html"
+   }
+  ]
+ },
+ {
+  "id": "cpa-2019",
+  "short": "Consumer Protection Act",
+  "title": "The Consumer Protection Act, 2019",
+  "year": 2019,
+  "no": "35",
+  "u": "1b6c1754-47b1-411e-9607-1712a9caf368",
+  "status": "In force since 20 July 2020; replaced the Consumer Protection Act, 1986. E-commerce rules made under it were amended in 2026. No government amendment to the Act itself had been passed by November 2026.",
+  "summary": "The Act protects buyers of goods and services against defective products, poor service, unfair trade practices and misleading ads. It sets up consumer commissions at district, state and national levels and a Central Consumer Protection Authority that can act against companies.",
+  "why": "It protects people in everyday dealings with sellers and service providers, supporting the directive principles in Articles 38 and 39 on a just social and economic order.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "7",
+    "8",
+    "33"
+   ],
+   "a": [
+    "39"
+   ],
+   "how": "inferred",
+   "text": "Parliament relies on Concurrent List entries on contracts, actionable wrongs and trade in goods."
+  },
+  "points": [
+   "Consumers have rights to safety, information, choice, being heard, redress and consumer awareness.",
+   "Complaints go to District, State or National Consumer Commissions depending on the value of the goods or services.",
+   "Complaints can be filed online and where the consumer lives or works.",
+   "The Central Consumer Protection Authority can order recalls, refunds and penalties for misleading ads.",
+   "Celebrities who endorse misleading ads can be fined.",
+   "Manufacturers and sellers are liable for harm caused by defective products (product liability).",
+   "Online sellers and e-commerce platforms are covered."
+  ],
+  "articles": [
+   "39",
+   "38",
+   "21"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Bar of Indian Lawyers v. D.K. Gandhi",
+    "year": 2024,
+    "note": "Held that services of lawyers do not come under consumer protection law."
+   }
+  ],
+  "history": [
+   {
+    "year": 1986,
+    "text": "First Consumer Protection Act passed."
+   },
+   {
+    "year": 2019,
+    "text": "New Act replaces the 1986 law."
+   },
+   {
+    "year": 2020,
+    "text": "Act in force; e-commerce rules notified."
+   },
+   {
+    "year": 2026,
+    "text": "Amended e-commerce rules notified."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "dpsp"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496115"
+   },
+   {
+    "t": "e-Daakhil: online consumer complaints",
+    "u": "https://edaakhil.nic.in/"
+   }
+  ]
+ },
+ {
+  "id": "code-on-wages-2019",
+  "short": "Wages Code",
+  "title": "The Code on Wages, 2019",
+  "year": 2019,
+  "no": "29",
+  "u": "77a51a9b-c4c0-455c-809c-13d2efb3c8e5",
+  "status": "In force from 21 November 2025, when the Centre brought all four labour codes into operation. Central rules have been notified; states make their own rules for workers within their control.",
+  "summary": "The Code combines four older laws on wages: the Payment of Wages Act, the Minimum Wages Act, the Payment of Bonus Act and the Equal Remuneration Act. It gives a minimum wage to all employees and bans pay discrimination based on gender.",
+  "why": "It carries out Article 39(d) (equal pay for equal work for men and women) and Article 43 (a living wage), and applies the equality principle of Article 14 at work.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "24"
+   ],
+   "a": [
+    "39",
+    "43"
+   ],
+   "how": "inferred",
+   "text": "Welfare of labour, including conditions of work, is on the Concurrent List (entry 24)."
+  },
+  "points": [
+   "Minimum wages now apply to all employees, not just listed jobs.",
+   "The Centre sets a national 'floor wage'; states cannot fix minimum wages below it.",
+   "No discrimination in pay, recruitment or conditions of work on the ground of gender, including transgender identity.",
+   "Wages must be paid on time, with limits on deductions.",
+   "Annual bonus is payable to eligible employees.",
+   "A common definition of 'wages' is used across the labour codes."
+  ],
+  "articles": [
+   "39",
+   "43",
+   "14",
+   "23"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2019,
+    "text": "Code passed, replacing four laws."
+   },
+   {
+    "year": 2025,
+    "text": "Brought into force on 21 November 2025."
+   }
+  ],
+  "scenarios": [
+   "equal-pay-maternity"
+  ],
+  "themes": [
+   "dpsp",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496699"
+   },
+   {
+    "t": "LiveLaw: Centre brings four labour codes into operation",
+    "u": "https://www.livelaw.in/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772"
+   }
+  ]
+ },
+ {
+  "id": "ir-code-2020",
+  "short": "Industrial Relations Code",
+  "title": "The Industrial Relations Code, 2020",
+  "year": 2020,
+  "no": "35",
+  "u": "8f89967d-6d71-4d1c-bed5-53b6bf63d432",
+  "status": "In force from 21 November 2025. Central rules have been notified. Trade unions have opposed parts of the labour codes.",
+  "summary": "The Code combines the Trade Unions Act, 1926, the Industrial Employment (Standing Orders) Act, 1946 and the Industrial Disputes Act, 1947. It deals with trade unions, service rules, strikes, lay-offs, retrenchment and settling disputes between workers and employers.",
+  "why": "It regulates how workers form unions, a freedom protected by Article 19(1)(c), and relates to Article 43A on workers' participation in management. The government says it simplifies rules; critics argue it makes it easier to dismiss workers and harder to strike.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "22"
+   ],
+   "a": [
+    "19",
+    "43A"
+   ],
+   "how": "inferred",
+   "text": "Trade unions and industrial and labour disputes are on the Concurrent List (entry 22)."
+  },
+  "points": [
+   "Factories, mines and plantations with 300 or more workers (up from 100) need government permission for lay-offs, retrenchment or closure.",
+   "Workers in any industrial establishment must give notice before going on strike.",
+   "Fixed-term employment is allowed, with the same benefits as permanent workers.",
+   "A union with enough support can be recognised as the negotiating union.",
+   "Establishments with 300 or more workers need standing orders on service conditions.",
+   "A re-skilling fund helps retrenched workers.",
+   "Industrial tribunals decide disputes."
+  ],
+  "articles": [
+   "19",
+   "43A",
+   "43",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2020,
+    "text": "Code passed, replacing three laws."
+   },
+   {
+    "year": 2025,
+    "text": "Brought into force on 21 November 2025."
+   }
+  ],
+  "scenarios": [
+   "peaceful-protest"
+  ],
+  "themes": [
+   "dpsp",
+   "free-speech"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496702"
+   },
+   {
+    "t": "PRS: Industrial Relations Code, 2020",
+    "u": "https://prsindia.org/billtrack/the-industrial-relations-code-2020"
+   }
+  ]
+ },
+ {
+  "id": "ss-code-2020",
+  "short": "Social Security Code",
+  "title": "The Code on Social Security, 2020",
+  "year": 2020,
+  "no": "36",
+  "u": "1105cbcb-a765-4321-9758-8b92289371ac",
+  "status": "In force from 21 November 2025. Central rules have been notified; states frame rules for schemes they run.",
+  "summary": "The Code combines nine laws on social security, including those on provident fund, employees' state insurance, gratuity, maternity benefit and building workers' welfare. For the first time it brings gig and platform workers and unorganised workers within a social security law.",
+  "why": "It carries out Article 41 (public help in old age, sickness and disability), Article 42 (maternity relief) and Article 43 (a decent standard of life for workers).",
+  "basis": {
+   "l": "III",
+   "e": [
+    "23",
+    "24"
+   ],
+   "a": [
+    "41",
+    "42",
+    "43"
+   ],
+   "how": "inferred",
+   "text": "Social security, social insurance and welfare of labour are on the Concurrent List."
+  },
+  "points": [
+   "Covers the Employees' Provident Fund, Employees' State Insurance, gratuity and maternity benefit under one law.",
+   "Women get 26 weeks of paid maternity leave, and establishments with 50 or more employees need a creche.",
+   "Gig and platform workers (such as delivery and ride-hailing workers) can be covered by schemes funded partly by platforms.",
+   "Unorganised workers must be registered and can get social security schemes.",
+   "Fixed-term employees can get gratuity after one year of service.",
+   "A social security fund for unorganised, gig and platform workers."
+  ],
+  "articles": [
+   "41",
+   "42",
+   "43",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2020,
+    "text": "Code passed, replacing nine laws."
+   },
+   {
+    "year": 2025,
+    "text": "Brought into force on 21 November 2025."
+   }
+  ],
+  "scenarios": [
+   "equal-pay-maternity"
+  ],
+  "themes": [
+   "dpsp"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496700"
+   },
+   {
+    "t": "Fox Mandal: the new labour codes (2025)",
+    "u": "https://foxmandal.in/Insights/a-new-era-in-indian-labour-law-begins/"
+   }
+  ]
+ },
+ {
+  "id": "osh-code-2020",
+  "short": "OSH Code",
+  "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+  "year": 2020,
+  "no": "37",
+  "u": "68f0e43a-9120-4028-8e08-0f63f5a0e061",
+  "status": "In force from 21 November 2025. Central rules have been notified; states make their own rules.",
+  "summary": "The Code combines 13 laws on safety, health and working conditions, including the Factories Act, 1948, the Mines Act, 1952 and the Contract Labour Act, 1970. It sets rules on working hours, safety, health, leave and welfare facilities across workplaces.",
+  "why": "It carries out Article 42 (just and humane conditions of work) and protects workers' right to life and health under Article 21, along with Article 24's ban on children working in factories, mines and hazardous jobs.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "24",
+    "36"
+   ],
+   "a": [
+    "42",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Welfare of labour and factories are on the Concurrent List; safety in mines is on the Union List (entry 55)."
+  },
+  "points": [
+   "Employers must provide a safe workplace and free annual health check-ups for certain workers.",
+   "Working hours are capped, with overtime paid at twice the normal wage.",
+   "Women may work at night in all kinds of establishments with their consent and with safety arrangements.",
+   "Inter-state migrant workers get rights such as a travel allowance.",
+   "Contract labour rules apply to establishments above a size threshold.",
+   "Safety committees are required in larger workplaces.",
+   "Inspectors act as 'inspector-cum-facilitators' who also advise employers."
+  ],
+  "articles": [
+   "42",
+   "21",
+   "24",
+   "39"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2020,
+    "text": "Code passed, replacing 13 laws."
+   },
+   {
+    "year": 2025,
+    "text": "Brought into force on 21 November 2025."
+   }
+  ],
+  "scenarios": [
+   "child-labour",
+   "forced-labour"
+  ],
+  "themes": [
+   "dpsp",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496701"
+   },
+   {
+    "t": "LiveLaw: Centre brings four labour codes into operation",
+    "u": "https://www.livelaw.in/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772"
+   }
+  ]
+ },
+ {
+  "id": "dpdp-2023",
+  "short": "DPDP Act",
+  "title": "The Digital Personal Data Protection Act, 2023",
+  "year": 2023,
+  "no": "22",
+  "u": "c058fa9f-eaf0-4ca3-98f1-3443b087bca9",
+  "status": "Partly in force. The DPDP Rules were notified in November 2025; the Data Protection Board and the amendment to the RTI Act (s. 44(3)) took effect then, and most duties on companies apply 18 months later, around May 2027. Challenges to parts of the Act are pending in the Supreme Court.",
+  "summary": "The Act controls how companies and government process people's digital personal data. It requires consent and clear notice, gives people rights to see, correct and erase their data, and sets up a Data Protection Board that can impose large fines.",
+  "why": "It is India's first general data protection law, passed after the Supreme Court held in 2017 that privacy is a fundamental right under Article 21. Critics argue its wide exemptions for government and its change to the RTI Act go too far; the government says it balances privacy with other needs.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "97"
+   ],
+   "a": [
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Data protection is not named in any List, so Parliament relies on its residuary power."
+  },
+  "points": [
+   "Personal data can be processed only for a lawful purpose with the person's consent or for certain 'legitimate uses' listed in the Act.",
+   "Companies and other bodies that decide how data is used (data fiduciaries) must give clear notice and keep data secure and accurate.",
+   "People can get a summary of their data, have it corrected or erased, and withdraw consent.",
+   "Processing children's data needs verifiable consent of a parent; tracking and targeted ads aimed at children are barred.",
+   "Data breaches must be reported to the Board and to affected people.",
+   "The Data Protection Board can impose penalties of up to Rs 250 crore for a breach.",
+   "The government can exempt its agencies, for example for security or public order.",
+   "It rewrote the RTI Act's personal-information exemption (s. 44(3))."
+  ],
+  "articles": [
+   "21",
+   "19",
+   "14"
+  ],
+  "cases": [
+   "puttaswamy-privacy",
+   "puttaswamy-aadhaar"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2023,
+    "text": "Act passed in August 2023."
+   },
+   {
+    "year": 2025,
+    "text": "DPDP Rules notified in November 2025; Board set up and phased start begins."
+   },
+   {
+    "year": 2026,
+    "text": "Supreme Court issues notice on challenges to the Act and its RTI amendment."
+   }
+  ],
+  "scenarios": [
+   "data-privacy-aadhaar",
+   "government-information"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496508"
+   },
+   {
+    "t": "The Wire: DPDP rules notified, phased over 18 months",
+    "u": "https://thewire.in/government/rules-under-digital-data-privacy-act-notified-staggered-implementation-over-18-months"
+   },
+   {
+    "t": "India TV: Supreme Court notice on challenges (Feb 2026)",
+    "u": "https://www.indiatvnews.com/news/india/supreme-court-issues-notice-to-centre-on-pleas-challenging-certain-provisions-of-data-protection-law-2026-02-16-1030510"
+   }
+  ]
+ },
+ {
+  "id": "it-act-2000",
+  "short": "IT Act",
+  "title": "The Information Technology Act, 2000",
+  "year": 2000,
+  "no": "21",
+  "u": "d41fe391-b9c0-40b1-afdc-ad034c7ac62f",
+  "status": "In force. Major amendment in 2008; s. 66A was struck down in 2015. In 2023 it was amended by the Jan Vishwas Act and by the DPDP Act (which omits s. 43A on compensation for data breaches). The intermediary rules made under it were amended again in February 2026. A proposed Digital India Act to replace it has not been enacted.",
+  "summary": "The IT Act gives legal recognition to electronic records and digital signatures and sets out cyber crimes such as hacking and identity theft. It also governs online platforms ('intermediaries'), including when the government can block content and when platforms lose protection for users' posts.",
+  "why": "It shapes freedom of speech online under Article 19(1)(a) and privacy under Article 21. Courts have struck down its overreaching parts, such as s. 66A, for violating free speech.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "31",
+    "97"
+   ],
+   "a": [
+    "253",
+    "19"
+   ],
+   "how": "inferred",
+   "text": "The preamble cites the UN model law on electronic commerce, so Parliament relied on Article 253 along with its powers over communications and residuary matters."
+  },
+  "points": [
+   "Electronic records and digital signatures have legal validity.",
+   "Hacking, data theft, identity theft and cheating by impersonation online are offences.",
+   "Publishing or sending obscene or sexually explicit material electronically is punishable.",
+   "The government can order blocking of online content in the interest of sovereignty, security or public order (s. 69A).",
+   "The government can intercept, monitor or decrypt information for listed reasons (s. 69).",
+   "Platforms are protected from liability for users' content if they follow due-diligence rules and act on lawful orders (s. 79).",
+   "Section 66A, which punished 'offensive' online messages, was struck down and cannot be used."
+  ],
+  "articles": [
+   "19",
+   "21",
+   "14",
+   "253"
+  ],
+  "cases": [
+   "shreya-singhal",
+   "anuradha-bhasin",
+   "puttaswamy-privacy"
+  ],
+  "otherCases": [
+   {
+    "name": "Kunal Kamra v. Union of India (Bombay High Court)",
+    "year": 2024,
+    "note": "Struck down the 2023 IT Rules amendment that let a government 'fact check unit' flag online content about the government as false."
+   }
+  ],
+  "history": [
+   {
+    "year": 2000,
+    "text": "Act passed."
+   },
+   {
+    "year": 2008,
+    "text": "Major amendment adds new offences, s. 66A and blocking powers."
+   },
+   {
+    "year": 2015,
+    "text": "Supreme Court strikes down s. 66A in Shreya Singhal."
+   },
+   {
+    "year": 2021,
+    "text": "IT (Intermediary Guidelines and Digital Media Ethics Code) Rules issued."
+   },
+   {
+    "year": 2026,
+    "text": "Intermediary rules amended (notified February 2026)."
+   }
+  ],
+  "scenarios": [
+   "social-media-post",
+   "internet-shutdown"
+  ],
+  "themes": [
+   "free-speech",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496511"
+   },
+   {
+    "t": "Ministry of Electronics and Information Technology",
+    "u": "https://www.meity.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "aadhaar-2016",
+  "short": "Aadhaar Act",
+  "title": "The Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
+  "year": 2016,
+  "no": "18",
+  "u": "fcd3b406-8eae-4130-950f-b94cfb11d2d0",
+  "status": "In force. Upheld by the Supreme Court in 2018, which struck down s. 57 (use by private companies on the basis of a contract) and narrowed other parts. Amended in 2019; that amendment has been challenged. UIDAI has since changed its regulations several times, including in 2025 and 2026.",
+  "summary": "The Act gives every resident a 12-digit Aadhaar number linked to their biometrics and basic details. Government can require Aadhaar to receive subsidies and benefits paid from the Consolidated Fund of India, and the Unique Identification Authority of India (UIDAI) runs the system.",
+  "why": "It aims to target welfare better, but collecting biometric data raises privacy questions under Article 21. It was passed as a Money Bill, which the Supreme Court upheld in 2018 by a majority.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "97"
+   ],
+   "a": [
+    "110",
+    "266",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "The Act ties Aadhaar to spending from the Consolidated Fund of India and was passed as a Money Bill; an identity number system is otherwise a residuary subject."
+  },
+  "points": [
+   "Any resident can get an Aadhaar number by giving demographic and biometric information.",
+   "Government can require Aadhaar authentication to get a subsidy, benefit or service paid from the Consolidated Fund (s. 7).",
+   "If someone has no Aadhaar, they must be offered another way to get the benefit.",
+   "Aadhaar is proof of identity, not of citizenship or domicile.",
+   "Core biometric data (fingerprints and iris scans) cannot be shared.",
+   "After 2018, private companies cannot demand Aadhaar on the basis of a contract alone; the 2019 amendment allows voluntary use for bank and mobile KYC.",
+   "Children enrolled by their parents can choose to cancel their Aadhaar on turning 18."
+  ],
+  "articles": [
+   "21",
+   "14",
+   "110",
+   "266"
+  ],
+  "cases": [
+   "puttaswamy-aadhaar",
+   "puttaswamy-privacy"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2016,
+    "text": "Act passed as a Money Bill."
+   },
+   {
+    "year": 2018,
+    "text": "Supreme Court upholds the Act but strikes down s. 57 and limits other uses."
+   },
+   {
+    "year": 2019,
+    "text": "Amendment allows voluntary Aadhaar use for KYC and adds civil penalties."
+   }
+  ],
+  "scenarios": [
+   "data-privacy-aadhaar",
+   "ration-food"
+  ],
+  "themes": [
+   "rights",
+   "life-liberty"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496376"
+   },
+   {
+    "t": "UIDAI: Acts",
+    "u": "https://uidai.gov.in/acts"
+   }
+  ]
+ },
+ {
+  "id": "telecom-2023",
+  "short": "Telecom Act",
+  "title": "The Telecommunications Act, 2023",
+  "year": 2023,
+  "no": "44",
+  "u": "3b49d32d-5af1-4bb9-9f6c-ddac6d06fb1c",
+  "status": "Partly in force. Large parts began on 26 June 2024, with more sections and rules later in 2024, and rules on authorising telecom services in 2026. It replaces the Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933 (s. 60), with some savings.",
+  "summary": "This Act is the new framework for telecom services and networks, replacing colonial-era telegraph laws. It covers licensing (now called 'authorisation'), spectrum, right of way for cables and towers, user protection, and government powers to intercept messages and suspend services.",
+  "why": "It governs the networks people use to speak and get information, so it touches free speech under Article 19(1)(a) and privacy under Article 21. Government orders to intercept messages or suspend services must meet the tests the Supreme Court set in cases like Anuradha Bhasin.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "31"
+   ],
+   "a": [
+    "19",
+    "21"
+   ],
+   "how": "inferred",
+   "text": "Telephones, wireless, broadcasting and other like forms of communication are on the Union List (entry 31)."
+  },
+  "points": [
+   "Anyone providing telecom services or running networks needs an authorisation from the Central Government.",
+   "Spectrum is assigned by auction, except for listed uses such as some satellite services.",
+   "The government can intercept messages or suspend telecom services on grounds such as public emergency or public safety (s. 20).",
+   "Users must give true identity details, and providers must verify users through biometric-based identification.",
+   "Users can opt out of unwanted commercial messages, and providers must offer a grievance system.",
+   "Telecom companies get right of way to lay cables and put up towers on public and private property.",
+   "The Universal Service Obligation Fund becomes Digital Bharat Nidhi, to widen access."
+  ],
+  "articles": [
+   "19",
+   "21",
+   "14"
+  ],
+  "cases": [
+   "anuradha-bhasin",
+   "puttaswamy-privacy"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2023,
+    "text": "Act passed in December 2023."
+   },
+   {
+    "year": 2024,
+    "text": "Main sections in force from 26 June 2024; rules on cyber security and temporary suspension of services notified."
+   },
+   {
+    "year": 2026,
+    "text": "Rules on authorisation of telecom services notified."
+   }
+  ],
+  "scenarios": [
+   "internet-shutdown"
+  ],
+  "themes": [
+   "free-speech",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496373"
+   },
+   {
+    "t": "PRS: Telecommunications Bill, 2023",
+    "u": "https://prsindia.org/billtrack/the-telecommunication-bill-2023"
+   },
+   {
+    "t": "Trilegal: Government notifies sections of the Act (2024)",
+    "u": "https://trilegal.com/knowledge_repository/trilegal-update-government-notifies-sections-of-the-telecommunications-act-2023/"
+   }
+  ]
+ },
+ {
+  "id": "pmla-2002",
+  "short": "PMLA",
+  "title": "The Prevention of Money-laundering Act, 2002",
+  "year": 2002,
+  "no": "15",
+  "u": "3babfe62-c9c8-49b3-8247-052834d2dfa4",
+  "status": "In force since 1 July 2005 (enacted in January 2003 as Act 15 of 2003). Amended several times, including 2009, 2012 and 2019. Upheld in Vijay Madanlal Choudhary (2022); review petitions against that ruling were still pending in the Supreme Court in 2026.",
+  "summary": "PMLA makes laundering money from crime an offence and lets the Enforcement Directorate (ED) investigate, arrest and attach property linked to listed crimes. Banks and other financial bodies must keep records and report suspicious transactions.",
+  "why": "Parliament passed it to meet India's international commitments against money laundering, but its strict bail rule and wide ED powers raise questions about personal liberty under Articles 20, 21 and 22. Critics say it is misused against political opponents; the government says it targets serious crime.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "97"
+   ],
+   "a": [
+    "253",
+    "21",
+    "22"
+   ],
+   "how": "inferred",
+   "text": "The preamble refers to UN declarations on money laundering, so Parliament relied on Article 253 along with its other powers."
+  },
+  "points": [
+   "Laundering 'proceeds of crime' from listed offences (scheduled offences) is a crime (s. 3).",
+   "The ED can provisionally attach property believed to be proceeds of crime.",
+   "ED officers can arrest a person if they have reason to believe the person is guilty, recorded in writing.",
+   "Bail is harder: the court must be satisfied there are reasonable grounds to believe the accused is not guilty (s. 45).",
+   "ED can summon people and record statements, which can be used as evidence (s. 50).",
+   "Banks and financial institutions must verify customers and report suspicious transactions.",
+   "Special courts try PMLA cases."
+  ],
+  "articles": [
+   "20",
+   "21",
+   "22",
+   "14"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Vijay Madanlal Choudhary v. Union of India",
+    "year": 2022,
+    "note": "Upheld the main PMLA provisions, including ED's arrest powers and the strict bail conditions."
+   },
+   {
+    "name": "Pankaj Bansal v. Union of India",
+    "year": 2023,
+    "note": "Held that the ED must give an arrested person the grounds of arrest in writing."
+   }
+  ],
+  "history": [
+   {
+    "year": 2005,
+    "text": "Act comes into force on 1 July 2005."
+   },
+   {
+    "year": 2012,
+    "text": "Amendment widens the offence and reporting duties."
+   },
+   {
+    "year": 2019,
+    "text": "Amendments clarify that money laundering is a continuing offence."
+   },
+   {
+    "year": 2022,
+    "text": "Supreme Court upholds the Act in Vijay Madanlal Choudhary."
+   }
+  ],
+  "scenarios": [
+   "arrested-not-told-why",
+   "undertrial-long-time"
+  ],
+  "themes": [
+   "life-liberty",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496293"
+   },
+   {
+    "t": "LiveLaw: PMLA review bench reconstituted (2026)",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-pmla-review-bench-reconstituted-by-consent-justice-ujjal-bhuyan-nk-singh-replaced-by-justices-joymalya-bagchi-vmohana-546631"
+   }
+  ]
+ },
+ {
+  "id": "cgst-2017",
+  "short": "CGST Act",
+  "title": "The Central Goods and Services Tax Act, 2017",
+  "year": 2017,
+  "no": "12",
+  "u": "1f98f6d0-ec9d-42f0-bd50-dc34d25998e1",
+  "status": "In force since 1 July 2017. Amended almost every year, most recently by the Finance Act, 2026. GST rates were cut to two main slabs (5% and 18%, plus 40% for some luxury and 'sin' goods) from 22 September 2025, and the GST Appellate Tribunal began work in 2025.",
+  "summary": "The CGST Act lets the Centre levy GST on supplies of goods and services within a state; the state levies its own State GST on the same supply. It covers who must register, how tax is paid, input tax credit, returns, refunds, audits and appeals.",
+  "why": "GST came from the 101st Amendment (2016), which created Article 246A, giving both Parliament and states power to tax the same supplies. Rates are set on the recommendation of the GST Council (Article 279A), a key example of cooperative federalism.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "246A",
+    "279A"
+   ],
+   "how": "stated",
+   "text": "Article 246A gives Parliament and state legislatures power to make laws on GST."
+  },
+  "points": [
+   "Central GST is levied on supplies within a state at rates notified on the GST Council's recommendation (s. 9).",
+   "Alcohol for human consumption is outside GST, and some petroleum products are not yet taxed under it.",
+   "Businesses above a turnover threshold must register.",
+   "Businesses get credit for tax paid on inputs used in their business ('input tax credit').",
+   "Small businesses can opt for a simpler composition scheme.",
+   "Appeals go to appellate authorities and then to the GST Appellate Tribunal."
+  ],
+  "articles": [
+   "246A",
+   "279A",
+   "269A",
+   "270"
+  ],
+  "cases": [
+   "mohit-minerals"
+  ],
+  "otherCases": [
+   {
+    "name": "Chief Commissioner of CGST v. Safari Retreats",
+    "year": 2024,
+    "note": "Held that a building may count as 'plant' for input tax credit depending on its function, decided case by case."
+   }
+  ],
+  "history": [
+   {
+    "year": 2017,
+    "text": "GST begins on 1 July 2017."
+   },
+   {
+    "year": 2022,
+    "text": "Supreme Court holds GST Council recommendations are persuasive, not binding, in Mohit Minerals."
+   },
+   {
+    "year": 2025,
+    "text": "Rates cut to mainly two slabs from 22 September; GST Appellate Tribunal begins work."
+   },
+   {
+    "year": 2026,
+    "text": "Finance Act, 2026 amends the Act, including on appeals against advance rulings."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "finance-tax",
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496310"
+   },
+   {
+    "t": "CBIC: GST",
+    "u": "https://cbic-gst.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "igst-2017",
+  "short": "IGST Act",
+  "title": "The Integrated Goods and Services Tax Act, 2017",
+  "year": 2017,
+  "no": "13",
+  "u": "fa807882-959e-4fda-9981-230235661fad",
+  "status": "In force since 1 July 2017. Amended through later Finance Acts, including the Finance Act, 2026 (place of supply for intermediary services). The rate changes from 22 September 2025 apply to IGST too.",
+  "summary": "The IGST Act lets the Centre levy GST on supplies between states and on imports. The tax is then shared so that the state where the goods or services are consumed gets its share. It also sets the 'place of supply' rules that decide which state is owed the tax.",
+  "why": "Article 269A says GST on inter-state trade is levied and collected by the Union and shared with states as Parliament decides on the GST Council's recommendation. This Act is that law, and it is how a tax based on where things are consumed works across a federal country.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "246A",
+    "269A"
+   ],
+   "how": "stated",
+   "text": "Article 246A(2) gives Parliament exclusive power to tax inter-state supplies, and Article 269A covers how that tax is shared."
+  },
+  "points": [
+   "IGST is charged on inter-state supplies of goods and services and on imports into India (s. 5).",
+   "The rate is roughly equal to central GST plus state GST combined.",
+   "Place-of-supply rules decide whether a supply is inter-state or within a state.",
+   "Exports and supplies to Special Economic Zones are 'zero-rated', so no tax is finally borne on them.",
+   "Input tax credit of IGST can be used to pay central or state GST.",
+   "IGST collected is divided between the Centre and the destination state."
+  ],
+  "articles": [
+   "269A",
+   "246A",
+   "279A",
+   "286"
+  ],
+  "cases": [
+   "mohit-minerals"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2017,
+    "text": "IGST begins on 1 July 2017."
+   },
+   {
+    "year": 2022,
+    "text": "Supreme Court strikes down IGST on ocean freight for imports in Mohit Minerals."
+   },
+   {
+    "year": 2026,
+    "text": "Finance Act, 2026 changes the place of supply for intermediary services."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "finance-tax",
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://www.indiacode.nic.in/handle/123456789/496312"
+   },
+   {
+    "t": "CBIC: GST",
+    "u": "https://cbic-gst.gov.in/"
+   }
+  ]
+ }
+]

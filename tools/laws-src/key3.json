@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "rpa-1950",
+  "short": "Representation of the People Act, 1950",
+  "title": "The Representation of the People Act, 1950",
+  "year": 1950,
+  "no": "43",
+  "u": "d1511220-9dbc-4108-949f-28e1229e7a44",
+  "status": "In force. Amended many times, most recently by the Election Laws (Amendment) Act, 2021 (voluntary Aadhaar linking, four qualifying dates a year). In May 2026 the Supreme Court upheld the Election Commission's power to carry out a Special Intensive Revision (SIR) of electoral rolls under this Act.",
+  "summary": "This Act sets up the machinery for who gets to vote and how many seats each State has. It allocates seats in the Lok Sabha and State legislatures, and lays down how electoral rolls (voter lists) are prepared, revised and corrected, and who may be registered as a voter.",
+  "why": "The Constitution promises one general electoral roll for every constituency with no one excluded on grounds of religion, race, caste or sex (Art. 325), and adult suffrage at 18 (Art. 326). It leaves the details to Parliament (Art. 327); this Act supplies them.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "72"
+   ],
+   "a": [
+    "81",
+    "82",
+    "170",
+    "325",
+    "326",
+    "327"
+   ],
+   "how": "inferred",
+   "text": "Parliament makes laws on elections to Parliament and State legislatures under Article 327 and Union List entry 72."
+  },
+  "points": [
+   "Allocates Lok Sabha and Assembly seats among States and keeps the orders that fix constituency boundaries.",
+   "Every constituency has one electoral roll, prepared by an Electoral Registration Officer under the supervision of a Chief Electoral Officer in each State.",
+   "A person can be registered only in the constituency where they are 'ordinarily resident', and only once.",
+   "A person who is not a citizen of India, or who has been declared of unsound mind by a court, cannot be registered.",
+   "Since 2021 there are four qualifying dates a year (1 January, 1 April, 1 July, 1 October), so young people turning 18 can enrol sooner.",
+   "Since 2021 voters may be asked to give their Aadhaar number to verify their entry, but no one can be refused enrolment or deleted for not having or not giving it.",
+   "Rolls are revised before elections and can also be specially revised when the Election Commission records reasons (s. 21(3)), the power used for the 2025–26 SIR."
+  ],
+  "articles": [
+   "81",
+   "82",
+   "170",
+   "324",
+   "325",
+   "326",
+   "327"
+  ],
+  "cases": [
+   "union-v-adr"
+  ],
+  "otherCases": [
+   {
+    "name": "Association for Democratic Reforms v. Election Commission of India (SIR case)",
+    "year": 2026,
+    "note": "Upheld the Election Commission's power to conduct a Special Intensive Revision of electoral rolls under Article 324 and s. 21(3), while saying it is limited to electoral purposes."
+   },
+   {
+    "name": "Lal Babu Hussein v. Electoral Registration Officer",
+    "year": 1995,
+    "note": "Held that a person already on the roll cannot be struck off as a non-citizen without a fair inquiry and a chance to be heard."
+   }
+  ],
+  "history": [
+   {
+    "year": 1989,
+    "text": "Voting age lowered from 21 to 18 (following the 61st Constitutional Amendment)."
+   },
+   {
+    "year": 2021,
+    "text": "Election Laws (Amendment) Act: voluntary Aadhaar linking, four qualifying dates a year, and gender-neutral 'spouse' for service voters."
+   },
+   {
+    "year": 2025,
+    "text": "Election Commission began a Special Intensive Revision of rolls, starting in Bihar and then extended to other States, sparking a large legal challenge."
+   },
+   {
+    "year": 2026,
+    "text": "Supreme Court upheld the SIR as within the Election Commission's powers (May 2026)."
+   }
+  ],
+  "scenarios": [
+   "voting"
+  ],
+  "themes": [
+   "elections"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/d1511220-9dbc-4108-949f-28e1229e7a44"
+   },
+   {
+    "t": "LiveLaw: Supreme Court upholds Election Commission's power to conduct SIR (2026)",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850"
+   },
+   {
+    "t": "PRS: Election Laws (Amendment) Bill, 2021",
+    "u": "https://prsindia.org/billtrack/the-election-laws-amendment-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "rpa-1951",
+  "short": "Representation of the People Act, 1951",
+  "title": "The Representation of the People Act, 1951",
+  "year": 1951,
+  "no": "43",
+  "u": "c6952b2d-766b-49df-8217-41b17a026fd5",
+  "status": "In force, amended many times. Several parts have been struck down by the Supreme Court: s. 8(4) (protection for sitting legislators who are convicted) in 2013, and the 2017 changes to s. 29C that allowed anonymous electoral bonds in 2024.",
+  "summary": "This is India's main rulebook for running elections. It covers who can stand for election and who is disqualified, how candidates are nominated, how voting and counting happen, how political parties register and report donations, what counts as a corrupt practice, and how an election can be challenged in court.",
+  "why": "Free and fair elections are part of the Constitution's basic structure. Article 327 lets Parliament make the detailed election law, and Articles 102 and 191 let it add disqualifications for MPs and MLAs; this Act does both.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "72"
+   ],
+   "a": [
+    "102",
+    "191",
+    "327",
+    "329"
+   ],
+   "how": "inferred",
+   "text": "Parliament's power comes from Article 327 and Union List entry 72, with Articles 102 and 191 allowing it to add disqualifications by law."
+  },
+  "points": [
+   "A person convicted of certain offences, or sentenced to two years or more for any offence, is disqualified from contesting for the period of the sentence plus six years (s. 8).",
+   "Political parties register with the Election Commission (s. 29A) and must report donations above a set limit (s. 29C).",
+   "Candidates must disclose criminal cases, assets and education in their nomination papers (s. 33A and Election Rules), following the Supreme Court's voter-information ruling.",
+   "Electronic voting machines are legally allowed (s. 61A).",
+   "Candidates must keep accounts of election expenses within limits set under the Act (s. 77).",
+   "Bribery, undue influence and appeals on grounds of religion, race, caste, community or language are 'corrupt practices' that can void an election (s. 123).",
+   "Election disputes are decided by the High Court through election petitions, with an appeal to the Supreme Court.",
+   "Campaigning must stop 48 hours before polls close (s. 126)."
+  ],
+  "articles": [
+   "84",
+   "102",
+   "173",
+   "191",
+   "324",
+   "327",
+   "329"
+  ],
+  "cases": [
+   "indira-gandhi-raj-narain",
+   "union-v-adr",
+   "lily-thomas",
+   "pucl-nota",
+   "electoral-bonds"
+  ],
+  "otherCases": [
+   {
+    "name": "Abhiram Singh v. C.D. Commachen",
+    "year": 2017,
+    "note": "Held that appealing for votes on the basis of the religion, caste or language of the voters, not just the candidate, is a corrupt practice under s. 123(3)."
+   },
+   {
+    "name": "Association for Democratic Reforms v. Union of India (VVPAT)",
+    "year": 2024,
+    "note": "Rejected the demand to return to paper ballots or to count all VVPAT slips, while adding safeguards for checking EVMs after results."
+   }
+  ],
+  "history": [
+   {
+    "year": 1988,
+    "text": "Electronic voting machines allowed by law."
+   },
+   {
+    "year": 2002,
+    "text": "Candidates required to disclose criminal antecedents after the Supreme Court's voter-information ruling; a part limiting disclosure was struck down in 2003."
+   },
+   {
+    "year": 2013,
+    "text": "Supreme Court struck down s. 8(4), so convicted MPs and MLAs lose their seats immediately (Lily Thomas)."
+   },
+   {
+    "year": 2017,
+    "text": "Finance Act amended s. 29C to exempt electoral bond donations from disclosure."
+   },
+   {
+    "year": 2024,
+    "text": "Supreme Court struck down the electoral bond scheme and the related changes to s. 29C."
+   }
+  ],
+  "scenarios": [
+   "voting"
+  ],
+  "themes": [
+   "elections",
+   "legislature"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/c6952b2d-766b-49df-8217-41b17a026fd5"
+   },
+   {
+    "t": "Election Commission of India: Representation of the People Act, 1951",
+    "u": "https://www.eci.gov.in/"
+   },
+   {
+    "t": "Supreme Court Observer: Electoral Bonds case",
+    "u": "https://www.scobserver.in/cases/association-for-democratic-reforms-electoral-bonds-case-background/"
+   }
+  ]
+ },
+ {
+  "id": "delimitation-2002",
+  "short": "Delimitation Act",
+  "title": "The Delimitation Act, 2002",
+  "year": 2002,
+  "no": "33",
+  "u": "88d812cd-3c14-4c5c-943e-29e1fa8e8cf7",
+  "status": "In force; its main work (the 2002–2008 delimitation on the 2001 Census) is complete. A Delimitation Bill, 2026 meant to replace it was dropped after the Constitution (131st Amendment) Bill was defeated in April 2026 and formally withdrawn on 30 November. A Delimitation (Second) Bill, 2026, which would set up a new Delimitation Commission using the 2011 Census, passed the Lok Sabha on 1 December 2026 alongside the Constitution (132nd Amendment) Bill; it is not yet law.",
+  "summary": "This Act set up a Delimitation Commission to redraw the boundaries of Lok Sabha and Assembly constituencies using the 2001 Census, and to decide which seats are reserved for Scheduled Castes and Scheduled Tribes. The total number of seats per State stayed frozen at the 1971 level; only boundaries within each State changed.",
+  "why": "Articles 82 and 170 require constituencies to be readjusted after each census so that each vote carries roughly equal weight. Parliament decides how this is done; this Act was the law used for the most recent nationwide redrawing.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "72"
+   ],
+   "a": [
+    "82",
+    "170",
+    "330",
+    "332"
+   ],
+   "how": "inferred",
+   "text": "Articles 82 and 170 let Parliament decide by law how constituencies are readjusted after each census."
+  },
+  "points": [
+   "The Delimitation Commission was headed by a retired Supreme Court judge, with the Chief Election Commissioner and each State's Election Commissioner as members.",
+   "MPs and MLAs from each State were associated with the Commission to give views, but could not vote on its decisions.",
+   "Boundaries were redrawn using the 2001 Census, keeping the number of seats per State unchanged (frozen until the first Census after 2026).",
+   "The Commission decided which seats are reserved for Scheduled Castes and Scheduled Tribes based on their population share.",
+   "Its final orders were published in the Gazette and have the force of law.",
+   "The exercise was postponed for Jharkhand and some North-Eastern States; Assam's constituencies were later redrawn by the Election Commission in 2023."
+  ],
+  "articles": [
+   "81",
+   "82",
+   "170",
+   "327",
+   "329",
+   "330",
+   "332",
+   "334A"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "Kishorchandra Chhanganlal Rathod v. Union of India",
+    "year": 2024,
+    "note": "Held that Delimitation Commission orders are not wholly immune from judicial review; courts can step in if an order is manifestly arbitrary."
+   },
+   {
+    "name": "Haji Abdul Gani Khan v. Union of India",
+    "year": 2023,
+    "note": "Dismissed a challenge to the Delimitation Commission set up for Jammu and Kashmir in 2020."
+   }
+  ],
+  "history": [
+   {
+    "year": 2003,
+    "text": "Amended to use the 2001 Census (after the 84th and 87th Constitutional Amendments)."
+   },
+   {
+    "year": 2008,
+    "text": "Delimitation orders took effect for most States; first used in the 2008–09 elections."
+   },
+   {
+    "year": 2020,
+    "text": "A new Delimitation Commission was set up for Jammu and Kashmir and four North-Eastern States; J&K's order came in 2022."
+   },
+   {
+    "year": 2026,
+    "text": "April: a Delimitation Bill and a constitutional amendment (the 131st) to redraw seats on the 2011 Census and raise the Lok Sabha to up to 850 seats were introduced; the amendment failed to win two-thirds in the Lok Sabha on 17 April (298 for, 230 against)."
+   },
+   {
+    "year": 2026,
+    "text": "December: a revised package (the 132nd Amendment Bill, giving every State 50% more seats, and a Delimitation (Second) Bill) passed the Lok Sabha on 1 December; the 132nd Amendment Bill passed the Rajya Sabha on 3 December and awaits ratification by the States."
+   }
+  ],
+  "scenarios": [
+   "voting"
+  ],
+  "themes": [
+   "elections",
+   "federalism",
+   "reservation"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/88d812cd-3c14-4c5c-943e-29e1fa8e8cf7"
+   },
+   {
+    "t": "PRS: The Delimitation Bill, 2026",
+    "u": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+   },
+   {
+    "t": "Supreme Court: Kishorchandra Chhanganlal Rathod judgment (2024)",
+    "u": "https://api.sci.gov.in/supremecourt/2012/33795/33795_2012_4_10_53780_Judgement_23-Jul-2024.pdf"
+   },
+   {
+    "t": "PRS: Constitution (132nd Amendment) Bill, 2026",
+    "u": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+   }
+  ],
+  "checked": "December 2026"
+ },
+ {
+  "id": "cec-appointment-2023",
+  "short": "Election Commissioners Appointment Act",
+  "title": "The Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023",
+  "year": 2023,
+  "no": "49",
+  "u": "95e575e3-dbdb-46e7-b60e-5c2bcfbc93a2",
+  "status": "In force since December 2023 and used to appoint Chief Election Commissioner Gyanesh Kumar in 2025. Its validity is under challenge in the Supreme Court; on 23 September 2026 a two-judge bench split and sent the matter to the Chief Justice to set up a larger bench. The Court has not stayed the Act.",
+  "summary": "This Act lays down how the Chief Election Commissioner and the other Election Commissioners are chosen, how long they serve and on what terms. A search committee shortlists names, and a selection committee of the Prime Minister, a Union Cabinet Minister and the Leader of the Opposition recommends appointments to the President.",
+  "why": "Article 324 puts elections under an independent Election Commission, with appointments to be made subject to any law of Parliament. In Anoop Baranwal (2023) the Supreme Court said that, until such a law existed, the panel should include the Chief Justice of India. This Act is that law, and it replaced the Chief Justice with a Cabinet Minister.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "72"
+   ],
+   "a": [
+    "324"
+   ],
+   "how": "stated",
+   "text": "Article 324(2) says appointments to the Election Commission are made subject to any law made by Parliament."
+  },
+  "points": [
+   "A search committee headed by the Law Minister prepares a panel of five names.",
+   "A selection committee of the Prime Minister, a Union Cabinet Minister chosen by the PM, and the Leader of the Opposition (or leader of the largest opposition party) recommends the appointee.",
+   "The selection committee may also consider people outside the search committee's panel.",
+   "An appointment is not invalid just because there is a vacancy on the selection committee.",
+   "Commissioners must be serving or retired officers of the rank of Secretary to the Government of India.",
+   "They serve six years or until age 65, whichever is earlier, and cannot be re-appointed.",
+   "Commissioners are protected from civil and criminal proceedings for acts done in their official duties."
+  ],
+  "articles": [
+   "324"
+  ],
+  "cases": [
+   "anoop-baranwal"
+  ],
+  "otherCases": [
+   {
+    "name": "Jaya Thakur v. Union of India",
+    "year": 2026,
+    "note": "Challenge to the Act; in September 2026 the two judges disagreed on referring it to a larger bench, and the matter went to the Chief Justice to constitute one."
+   }
+  ],
+  "history": [
+   {
+    "year": 2023,
+    "text": "Enacted in December 2023, replacing the Election Commission (Conditions of Service of Election Commissioners and Transaction of Business) Act, 1991."
+   },
+   {
+    "year": 2024,
+    "text": "Supreme Court refused to stay the Act; two Election Commissioners were appointed under it."
+   },
+   {
+    "year": 2025,
+    "text": "Gyanesh Kumar appointed Chief Election Commissioner under the Act."
+   },
+   {
+    "year": 2026,
+    "text": "Split decision on referring the challenge to a larger bench; sent to the Chief Justice (23 September)."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "elections",
+   "executive"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/95e575e3-dbdb-46e7-b60e-5c2bcfbc93a2"
+   },
+   {
+    "t": "PRS: Chief Election Commissioner and Other Election Commissioners Bill, 2023",
+    "u": "https://prsindia.org/billtrack/the-chief-election-commissioner-and-other-election-commissioners-appointment-conditions-of-service-and-term-of-office-bill-2023"
+   },
+   {
+    "t": "Supreme Court Observer: split verdict sends challenge to larger bench (2026)",
+    "u": "https://scobserver.in/reports/sc-delivers-split-verdict-sends-eci-appointments-law-challenge-to-larger-bench"
+   }
+  ]
+ },
+ {
+  "id": "presidential-elections-1952",
+  "short": "Presidential and Vice-Presidential Elections Act",
+  "title": "The Presidential and Vice-Presidential Elections Act, 1952",
+  "year": 1952,
+  "no": "31",
+  "u": "5e60483c-88f6-4b51-a247-1ccdb0fd0ef1",
+  "status": "In force. Last major change in 1997 (more proposers and seconders, higher deposit). Used for the 2022 presidential election and the September 2025 vice-presidential election held after Jagdeep Dhankhar resigned.",
+  "summary": "This Act sets out the practical rules for electing the President and Vice-President: who runs the election, how candidates are nominated, the security deposit, and how a disputed result can be challenged. The voters themselves (the electoral college) are fixed by the Constitution.",
+  "why": "The Constitution says how the President and Vice-President are elected (Articles 54, 55 and 66) and that disputes go only to the Supreme Court (Article 71). Article 71(3) lets Parliament regulate other matters about these elections, which it did through this Act.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "72"
+   ],
+   "a": [
+    "71"
+   ],
+   "how": "stated",
+   "text": "Article 71(3) lets Parliament regulate matters relating to the election of the President and Vice-President, and Union List entry 72 covers these elections."
+  },
+  "points": [
+   "The Election Commission appoints a Returning Officer, usually the Secretary-General of one House of Parliament by rotation.",
+   "A presidential candidate needs at least 50 electors as proposers and 50 as seconders; a vice-presidential candidate needs 20 of each.",
+   "Each candidate must make a security deposit of ₹15,000.",
+   "Voting is by secret ballot using the single transferable vote system (the voting system itself is in the Constitution).",
+   "An election can be challenged only by an election petition filed in the Supreme Court, by a candidate or a group of electors.",
+   "The Act lists the grounds on which an election can be declared void, such as bribery or undue influence."
+  ],
+  "articles": [
+   "54",
+   "55",
+   "56",
+   "58",
+   "62",
+   "66",
+   "68",
+   "71"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1974,
+    "text": "Amended to require proposers and seconders and a security deposit, to discourage non-serious candidates."
+   },
+   {
+    "year": 1997,
+    "text": "Raised the requirement to 50 proposers and 50 seconders for President (20 each for Vice-President) and the deposit to ₹15,000."
+   },
+   {
+    "year": 2025,
+    "text": "Vice-presidential election held in September after the incumbent resigned; C.P. Radhakrishnan was elected."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "elections",
+   "executive"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/5e60483c-88f6-4b51-a247-1ccdb0fd0ef1"
+   },
+   {
+    "t": "Election Commission of India: Presidential elections",
+    "u": "https://www.eci.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "citizenship-1955",
+  "short": "Citizenship Act",
+  "title": "The Citizenship Act, 1955",
+  "year": 1955,
+  "no": "57",
+  "u": "85a9f995-5bfb-4fb4-afef-cd95ccd45ae4",
+  "status": "In force. Amended several times, notably in 1986, 2003 and 2019 (the Citizenship (Amendment) Act, or CAA). CAA Rules were notified in March 2024. Final hearings on the challenges to the CAA were scheduled to begin in the Supreme Court in May 2026; no final judgment had been reported as of November 2026. Section 6A (Assam Accord) was upheld in October 2024.",
+  "summary": "This Act decides how a person becomes an Indian citizen after the Constitution began, and how citizenship can be lost. It covers citizenship by birth, descent, registration and naturalisation, the Overseas Citizen of India (OCI) scheme, and special rules for Assam and, since 2019, for certain migrants from Afghanistan, Bangladesh and Pakistan.",
+  "why": "The Constitution only settled who was a citizen in 1950 (Articles 5–10). Article 11 leaves everything after that to Parliament, and this Act is the law it made.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "17"
+   ],
+   "a": [
+    "11"
+   ],
+   "how": "stated",
+   "text": "Article 11 gives Parliament power to regulate citizenship by law, and Union List entry 17 covers citizenship, naturalisation and aliens."
+  },
+  "points": [
+   "Citizenship by birth: anyone born in India before July 1987 is a citizen; for later births, one or both parents must be citizens and, since 2004, neither parent may be an illegal migrant (s. 3).",
+   "Citizenship can also be acquired by descent, registration or naturalisation (ss. 4, 5, 6).",
+   "Section 6A (added 1985 after the Assam Accord) gives citizenship to migrants who entered Assam from Bangladesh before 25 March 1971, with conditions for those who came between 1966 and 1971.",
+   "The 2019 CAA lets Hindu, Sikh, Buddhist, Jain, Parsi and Christian migrants from Afghanistan, Bangladesh and Pakistan who entered by 31 December 2014 apply for citizenship, with a shorter residence period; it does not cover Muslims or migrants from other countries.",
+   "The CAA does not apply to tribal areas under the Sixth Schedule or to areas covered by the Inner Line Permit system.",
+   "Overseas Citizen of India cardholders get lifelong visa and some other benefits but are not citizens and cannot vote (ss. 7A–7D).",
+   "Indian citizenship is lost on voluntarily acquiring another country's citizenship, and the government can deprive a naturalised or registered citizen of citizenship on set grounds (ss. 9, 10)."
+  ],
+  "articles": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "14",
+   "21"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "In Re: Section 6A of the Citizenship Act",
+    "year": 2024,
+    "note": "A five-judge bench upheld Section 6A (the Assam Accord cut-off of 25 March 1971) by 4:1."
+   },
+   {
+    "name": "Indian Union Muslim League v. Union of India (CAA challenge)",
+    "year": 2024,
+    "note": "The lead challenge to the 2019 CAA; the Court refused to stay the CAA Rules in March 2024 and in February 2026 scheduled final hearings from May 2026."
+   }
+  ],
+  "history": [
+   {
+    "year": 1986,
+    "text": "Citizenship by birth limited to those with at least one Indian-citizen parent (for births after 1 July 1987)."
+   },
+   {
+    "year": 2003,
+    "text": "Concept of 'illegal migrant' tightened, Overseas Citizenship introduced, and the National Register of Citizens provided for in rules."
+   },
+   {
+    "year": 2019,
+    "text": "Citizenship (Amendment) Act: faster path for non-Muslim migrants from three neighbouring countries."
+   },
+   {
+    "year": 2024,
+    "text": "CAA Rules notified (March); Supreme Court upheld Section 6A (October)."
+   },
+   {
+    "year": 2026,
+    "text": "Supreme Court scheduled final hearings on the CAA challenges from May 2026."
+   }
+  ],
+  "scenarios": [
+   "am-i-a-citizen"
+  ],
+  "themes": [
+   "citizenship",
+   "equality"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/85a9f995-5bfb-4fb4-afef-cd95ccd45ae4"
+   },
+   {
+    "t": "Supreme Court Observer: CAA final hearings scheduled for May 2026",
+    "u": "https://www.scobserver.in/reports/citizenship-amendment-act-supreme-court-schedules-final-hearings-in-may-2026/"
+   },
+   {
+    "t": "PRS: Citizenship (Amendment) Bill, 2019",
+    "u": "https://prsindia.org/billtrack/the-citizenship-amendment-bill-2019"
+   }
+  ]
+ },
+ {
+  "id": "official-languages-1963",
+  "short": "Official Languages Act",
+  "title": "The Official Languages Act, 1963",
+  "year": 1963,
+  "no": "19",
+  "u": "dd1d2a69-06dd-462c-aafa-2d6240579cb1",
+  "status": "In force. Amended in 1967 to guarantee that English continues alongside Hindi until non-Hindi-speaking States agree otherwise.",
+  "summary": "This Act lets English continue to be used alongside Hindi for the official work of the Union and in Parliament, beyond the 15-year deadline in the Constitution. It lists documents that must be issued in both Hindi and English and sets up a committee of MPs to review the progress of Hindi.",
+  "why": "Article 343 made Hindi in Devanagari the Union's official language but allowed English for 15 years (until 1965), and let Parliament extend English by law. This Act is that extension, a compromise reached after strong protests in non-Hindi-speaking States.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "343",
+    "348"
+   ],
+   "how": "stated",
+   "text": "Article 343(3) lets Parliament provide by law for continued use of English after 1965."
+  },
+  "points": [
+   "English may continue to be used, in addition to Hindi, for all official purposes of the Union and in Parliament (s. 3).",
+   "Certain documents, such as resolutions, rules, notifications, administrative reports, contracts, licences and tender forms, must be issued in both Hindi and English (s. 3(3)).",
+   "English stays as the language of communication between the Union and a State that has not adopted Hindi, unless that State agrees otherwise.",
+   "The arrangement can be ended only after every non-Hindi-speaking State's legislature passes a resolution and both Houses of Parliament agree.",
+   "A Committee on Official Language, made of 20 Lok Sabha and 10 Rajya Sabha MPs, reviews the use of Hindi and reports to the President (s. 4).",
+   "Authorised Hindi translations of central Acts and rules are provided for."
+  ],
+  "articles": [
+   "120",
+   "343",
+   "344",
+   "345",
+   "346",
+   "348",
+   "351"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1965,
+    "text": "Hindi became the main official language, but English continued under this Act after anti-Hindi protests in Tamil Nadu and elsewhere."
+   },
+   {
+    "year": 1967,
+    "text": "Amended to make English's continued use indefinite, until all non-Hindi States agree to end it."
+   }
+  ],
+  "scenarios": [
+   "mother-tongue"
+  ],
+  "themes": [
+   "language"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/dd1d2a69-06dd-462c-aafa-2d6240579cb1"
+   },
+   {
+    "t": "Department of Official Language: Official Languages Act, 1963",
+    "u": "https://rajbhasha.gov.in/en/official-languages-act-1963"
+   }
+  ]
+ },
+ {
+  "id": "gnctd-1991",
+  "short": "GNCTD Act",
+  "title": "The Government of National Capital Territory of Delhi Act, 1991",
+  "year": 1991,
+  "no": "1",
+  "u": "3c86d484-7d1b-4194-9b03-b0e2060dd61c",
+  "status": "In force. Act No. 1 of 1992 (passed in the 1991 session). Amended in 2021 (more powers for the Lieutenant Governor) and 2023 (control of services through a National Capital Civil Service Authority). The Delhi government's challenge to the 2023 amendment is pending before a Constitution Bench.",
+  "summary": "This Act fills in the details of how Delhi is governed: its Legislative Assembly, its Council of Ministers headed by a Chief Minister, and the role of the Lieutenant Governor who represents the Centre. It decides how business is transacted and when the Lieutenant Governor's views prevail.",
+  "why": "Article 239AA (added by the 69th Amendment in 1991) gave Delhi an elected Assembly and government but kept police, public order and land with the Centre. It lets Parliament make a law to supplement it; this Act is that law, and it sits at the centre of the long Delhi–Centre power dispute.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "239AA",
+    "239AB"
+   ],
+   "how": "stated",
+   "text": "Article 239AA(7) lets Parliament make a law to give effect to and supplement Delhi's special constitutional arrangements."
+  },
+  "points": [
+   "Delhi has a 70-member elected Legislative Assembly that can make laws on State and Concurrent List matters except police, public order and land.",
+   "A Council of Ministers headed by the Chief Minister advises the Lieutenant Governor.",
+   "If the Lieutenant Governor and a Minister disagree, the matter can be referred to the President, whose decision is final.",
+   "Since 2021, 'Government' in laws passed by the Assembly means the Lieutenant Governor, and his opinion must be taken on certain matters before executive action.",
+   "Since 2023, transfers and postings of civil servants in Delhi are recommended by a National Capital Civil Service Authority (the Chief Minister and two senior officers), with the Lieutenant Governor having the final say.",
+   "Bills on certain subjects need the Lieutenant Governor's prior recommendation or must be reserved for the President."
+  ],
+  "articles": [
+   "239",
+   "239AA",
+   "239AB"
+  ],
+  "cases": [
+   "nct-delhi-2018",
+   "nct-delhi-2023"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2018,
+    "text": "Supreme Court held the Lieutenant Governor is generally bound by the aid and advice of Delhi's Council of Ministers."
+   },
+   {
+    "year": 2021,
+    "text": "Amendment gave the Lieutenant Governor a bigger role and required his opinion before many executive actions."
+   },
+   {
+    "year": 2023,
+    "text": "Supreme Court gave Delhi's elected government control of services (May); Parliament reversed this through an ordinance and then the 2023 Amendment Act (August)."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "federalism",
+   "executive",
+   "services"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/3c86d484-7d1b-4194-9b03-b0e2060dd61c"
+   },
+   {
+    "t": "PRS: GNCTD (Amendment) Ordinance/Bill, 2023",
+    "u": "https://prsindia.org/billtrack/the-government-of-national-capital-territory-of-delhi-amendment-ordinance-2023"
+   },
+   {
+    "t": "PRS: GNCTD (Amendment) Bill, 2021",
+    "u": "https://prsindia.org/billtrack/the-government-of-national-capital-territory-of-delhi-amendment-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "jk-reorganisation-2019",
+  "short": "J&K Reorganisation Act",
+  "title": "The Jammu and Kashmir Reorganisation Act, 2019",
+  "year": 2019,
+  "no": "34",
+  "u": "0545d74a-2e1e-416f-acd4-7bde099d06d8",
+  "status": "In force since 31 October 2019. Amended in 2023 (nominated seats for Kashmiri migrants and displaced persons; delimitation-related changes). Upheld in the Article 370 judgment (2023), which accepted the Centre's assurance that statehood would be restored 'at the earliest'. As of November 2026 statehood has not been restored.",
+  "summary": "This Act split the State of Jammu and Kashmir into two Union Territories: Jammu and Kashmir, with an elected legislature, and Ladakh, without one. It moved hundreds of State laws over to central law, divided assets and staff, and set up a new framework of government under a Lieutenant Governor.",
+  "why": "Article 3 lets Parliament form new States and Union Territories and alter boundaries. This Act used that power, together with the 2019 Presidential orders on Article 370, to end J&K's statehood, raising important questions about federalism and consent of the State.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "3",
+    "4",
+    "239",
+    "239A"
+   ],
+   "how": "stated",
+   "text": "Articles 3 and 4 let Parliament reorganise States and make the consequential changes by law."
+  },
+  "points": [
+   "Created the Union Territory of Jammu and Kashmir, with a Legislative Assembly, and the Union Territory of Ladakh, without one.",
+   "Both are run by a Lieutenant Governor appointed by the President; in J&K, police and public order stay with the Lieutenant Governor.",
+   "J&K's Assembly was set at 107 seats (24 of them kept vacant for areas under Pakistan's control), later raised to 114 after the 2022 delimitation.",
+   "The Lieutenant Governor can nominate women members and, since 2023, up to two Kashmiri migrants and one person displaced from Pakistan-occupied areas.",
+   "Many central laws were extended to J&K and many State laws were repealed or changed (listed in the Schedules).",
+   "J&K and Ladakh share a common High Court.",
+   "Lok Sabha seats: five for J&K and one for Ladakh."
+  ],
+  "articles": [
+   "1",
+   "3",
+   "4",
+   "239",
+   "239A",
+   "370"
+  ],
+  "cases": [
+   "article-370",
+   "anuradha-bhasin"
+  ],
+  "otherCases": [
+   {
+    "name": "Haji Abdul Gani Khan v. Union of India",
+    "year": 2023,
+    "note": "Upheld the setting up of the Delimitation Commission for J&K under this Act."
+   }
+  ],
+  "history": [
+   {
+    "year": 2019,
+    "text": "Enacted in August; J&K and Ladakh became Union Territories on 31 October 2019."
+   },
+   {
+    "year": 2022,
+    "text": "Delimitation Commission redrew J&K's constituencies and raised the number of elected seats."
+   },
+   {
+    "year": 2023,
+    "text": "Supreme Court upheld the Article 370 changes and the creation of Ladakh as a UT; amendments added nominated seats for Kashmiri migrants and displaced persons."
+   },
+   {
+    "year": 2024,
+    "text": "First Assembly elections in the UT held in September–October; an elected government took office."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "federalism",
+   "special-states"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/0545d74a-2e1e-416f-acd4-7bde099d06d8"
+   },
+   {
+    "t": "PRS: Jammu and Kashmir Reorganisation (Amendment) Bill, 2023",
+    "u": "https://prsindia.org/billtrack/the-jammu-and-kashmir-reorganisation-amendment-bill-2023"
+   },
+   {
+    "t": "PRS: Jammu and Kashmir Reorganisation Bill, 2019",
+    "u": "https://prsindia.org/billtrack/the-jammu-and-kashmir-reorganisation-bill-2019"
+   }
+  ]
+ },
+ {
+  "id": "states-reorganisation-1956",
+  "short": "States Reorganisation Act",
+  "title": "The States Reorganisation Act, 1956",
+  "year": 1956,
+  "no": "37",
+  "u": "7ac874a6-3ddb-4ed6-abdb-ceebbaa0014a",
+  "status": "In force, though most of its provisions were one-time transfers. Its Zonal Councils (forums for Centre–State cooperation) still meet regularly.",
+  "summary": "This Act redrew India's internal map in 1956, largely along language lines, after the report of the States Reorganisation Commission. It replaced the old Part A, B, C and D States with 14 States and 6 Union Territories, and set up five Zonal Councils for cooperation between neighbouring States.",
+  "why": "Article 3 lets Parliament create States and change their boundaries by ordinary law. This Act, passed alongside the 7th Constitutional Amendment, was the biggest use of that power and shaped Indian federalism around linguistic States.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "3",
+    "4"
+   ],
+   "how": "stated",
+   "text": "Articles 3 and 4 let Parliament form new States and alter boundaries, with consequential changes, by law."
+  },
+  "points": [
+   "Created new States such as Kerala and Mysore (now Karnataka) and enlarged Bombay, Madhya Pradesh and others, mainly on linguistic lines.",
+   "Turned some territories, including Delhi, Himachal Pradesh, Manipur and Tripura, into Union Territories.",
+   "Divided seats in Parliament and State legislatures among the new States.",
+   "Set up five Zonal Councils (Northern, Central, Eastern, Western and Southern) chaired by the Union Home Minister to discuss common issues.",
+   "Divided assets, debts, staff and High Court jurisdiction among the new and old States."
+  ],
+  "articles": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "263"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1956,
+    "text": "Came into force on 1 November 1956 with the 7th Constitutional Amendment."
+   },
+   {
+    "year": 1960,
+    "text": "Bombay State was split into Maharashtra and Gujarat by a separate Act."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "federalism",
+   "language"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/7ac874a6-3ddb-4ed6-abdb-ceebbaa0014a"
+   },
+   {
+    "t": "Ministry of Home Affairs: Zonal Councils",
+    "u": "https://www.mha.gov.in/en/divisionofmha/inter-state-council-secretariat"
+   }
+  ]
+ },
+ {
+  "id": "river-water-disputes-1956",
+  "short": "Inter-State River Water Disputes Act",
+  "title": "The Inter-State River Water Disputes Act, 1956",
+  "year": 1956,
+  "no": "33",
+  "u": "960064c7-67d0-4525-9415-607d6de5a218",
+  "status": "In force. Amended in 2002 to add time limits and make tribunal awards binding like a Supreme Court decree. A 2019 Bill to set up a single permanent tribunal was passed by the Lok Sabha but has not become law.",
+  "summary": "This Act provides a way to settle disputes between States over sharing the water of rivers that flow through more than one State. A State can complain to the Centre, which, if talks fail, sets up a tribunal of judges to decide the dispute; ordinary courts, including the Supreme Court, cannot hear the dispute itself.",
+  "why": "Article 262 lets Parliament provide for adjudicating inter-State river disputes and to bar courts from hearing them. This Act does exactly that, keeping these sensitive federal conflicts in specialist tribunals.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "56"
+   ],
+   "a": [
+    "262"
+   ],
+   "how": "stated",
+   "text": "Article 262 lets Parliament provide by law for settling inter-State river water disputes and to exclude court jurisdiction."
+  },
+  "points": [
+   "A State government can ask the Centre to refer a water dispute to a tribunal (s. 3).",
+   "If negotiation fails, the Centre must set up a Water Disputes Tribunal, made up of serving or retired judges (s. 4).",
+   "The tribunal investigates and gives its decision (award); time limits were added in 2002.",
+   "The published award is final and binding, with the same force as a Supreme Court order (s. 6).",
+   "The Supreme Court and other courts cannot hear a water dispute that can be referred to a tribunal (s. 11), though they can hear challenges on other grounds.",
+   "Tribunals have been set up for rivers such as the Cauvery, Krishna, Godavari, Narmada, Ravi-Beas, Vansadhara, Mahadayi and Mahanadi."
+  ],
+  "articles": [
+   "131",
+   "136",
+   "262"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "State of Karnataka v. State of Tamil Nadu (Cauvery)",
+    "year": 2018,
+    "note": "The Supreme Court heard appeals against the Cauvery tribunal's award, modified the water shares, and directed a scheme to implement it."
+   }
+  ],
+  "history": [
+   {
+    "year": 2002,
+    "text": "Time limits added for setting up tribunals and giving awards; awards given the force of a Supreme Court decree."
+   },
+   {
+    "year": 2019,
+    "text": "Bill for a single permanent tribunal passed by the Lok Sabha; not enacted."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/960064c7-67d0-4525-9415-607d6de5a218"
+   },
+   {
+    "t": "PRS: Inter-State River Water Disputes (Amendment) Bill, 2019",
+    "u": "https://prsindia.org/billtrack/the-inter-state-river-water-disputes-amendment-bill-2019"
+   }
+  ]
+ },
+ {
+  "id": "cag-dpc-1971",
+  "short": "CAG (Duties, Powers and Conditions of Service) Act",
+  "title": "The Comptroller and Auditor-General's (Duties, Powers and Conditions of Service) Act, 1971",
+  "year": 1971,
+  "no": "56",
+  "u": "e606bdfa-c399-4162-87b6-0185dae5fd55",
+  "status": "In force. Amended a few times, notably in 1976, when compiling most Union accounts was moved from the CAG to the ministries.",
+  "summary": "This Act sets out what the Comptroller and Auditor-General (CAG), India's top public auditor, can audit and how, along with the CAG's salary and term. It lets the CAG audit the accounts of the Union, States and Union Territories, government companies and bodies largely funded by government.",
+  "why": "Articles 148–151 create the CAG as an independent constitutional office and let Parliament fix its duties and conditions of service. Audit reports go to Parliament and State legislatures, helping them hold governments to account for public money.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "75",
+    "76"
+   ],
+   "a": [
+    "148",
+    "149"
+   ],
+   "how": "stated",
+   "text": "Article 148(3) and Article 149 let Parliament fix the CAG's conditions of service and duties and powers by law; Union List entries 75 and 76 also cover this."
+  },
+  "points": [
+   "The CAG holds office for six years or until age 65, whichever is earlier (s. 4).",
+   "The CAG audits all spending from the Consolidated Funds of the Union, States and Union Territories, and their contingency funds and public accounts.",
+   "Bodies and authorities substantially financed by government grants or loans can be audited (s. 14).",
+   "Government companies and corporations can be audited as their laws provide.",
+   "The CAG can inspect offices, call for records and ask questions while auditing.",
+   "Audit reports are submitted to the President or Governor, who has them laid before Parliament or the legislature (Article 151)."
+  ],
+  "articles": [
+   "148",
+   "149",
+   "150",
+   "151"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1976,
+    "text": "Union accounts were separated from audit, moving the compiling of most Union accounts to ministries."
+   }
+  ],
+  "scenarios": [
+   "government-information"
+  ],
+  "themes": [
+   "finance-tax",
+   "executive"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/e606bdfa-c399-4162-87b6-0185dae5fd55"
+   }
+  ]
+ },
+ {
+  "id": "frbm-2003",
+  "short": "FRBM Act",
+  "title": "The Fiscal Responsibility and Budget Management Act, 2003",
+  "year": 2003,
+  "no": "39",
+  "u": "32798269-9214-4002-a646-9912c2b274af",
+  "status": "In force. Amended in 2012, 2015 and 2018 (debt became the main target). Targets have been missed and reset several times, notably during COVID-19. From 2026–27 the government has shifted its policy anchor to bringing central debt to about 50% of GDP by 2030–31; the Act's own text still refers to the 2018 targets.",
+  "summary": "This Act requires the central government to keep its borrowing and debt under control and to explain its fiscal plans to Parliament. It sets targets for the fiscal deficit (how much the government borrows each year) and debt, and requires policy statements with each Budget.",
+  "why": "Article 292 lets the Union borrow within limits that Parliament may set by law. This Act is Parliament's attempt to set such limits and make borrowing more transparent, so today's spending does not overburden future taxpayers.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "35"
+   ],
+   "a": [
+    "112",
+    "292"
+   ],
+   "how": "inferred",
+   "text": "Article 292 lets Parliament set limits on Union borrowing by law, and Union List entry 35 covers public debt of the Union."
+  },
+  "points": [
+   "The government must take steps to reduce the fiscal deficit, with a target of 3% of GDP in the law.",
+   "Since 2018, the main target is debt: 60% of GDP for Centre and States together and 40% for the Centre.",
+   "With each Budget, the government must lay fiscal policy statements before Parliament, including a medium-term plan.",
+   "Targets can be relaxed by up to 0.5% of GDP for reasons such as national security, war, national calamity, or a sharp fall in growth (the 'escape clause').",
+   "The Finance Minister must review progress and report to Parliament if targets are missed.",
+   "The RBI generally cannot buy government bonds directly when they are first issued, except in listed situations."
+  ],
+  "articles": [
+   "112",
+   "266",
+   "292",
+   "293"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2012,
+    "text": "Introduced 'effective revenue deficit' and a medium-term expenditure framework."
+   },
+   {
+    "year": 2018,
+    "text": "Shifted to debt targets (40% of GDP for the Centre) and added an escape clause."
+   },
+   {
+    "year": 2020,
+    "text": "Targets set aside during the COVID-19 pandemic as borrowing rose sharply."
+   },
+   {
+    "year": 2026,
+    "text": "Budget 2026–27 adopted central debt to GDP (about 50% by 2030–31) as the main fiscal anchor."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "finance-tax"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/32798269-9214-4002-a646-9912c2b274af"
+   },
+   {
+    "t": "Union Budget: Fiscal Policy Statements",
+    "u": "https://www.indiabudget.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "gst-compensation-2017",
+  "short": "GST Compensation Act",
+  "title": "The Goods and Services Tax (Compensation to States) Act, 2017",
+  "year": 2017,
+  "no": "15",
+  "u": "4d35c34c-a9bf-48ea-815b-094ba4cd61d4",
+  "status": "On the statute book, but its main work is over. Guaranteed compensation to States ended in June 2022; the compensation cess was continued to repay COVID-era loans and was ended on most goods from 22 September 2025 and on tobacco products from 1 February 2026, replaced by excise duty and a new Health Security se National Security Cess.",
+  "summary": "This Act promised States compensation for five years for any revenue they lost by switching to GST in 2017. It created a special cess (an extra tax) on luxury and 'sin' goods like tobacco, pan masala, aerated drinks and cars to pay for this compensation.",
+  "why": "GST (added by the 101st Amendment, 2016) took away important taxes from States. To win their agreement, the Amendment required Parliament to provide compensation for five years on the GST Council's recommendation. This Act kept that promise and is a key part of cooperative fiscal federalism.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "246A",
+    "269A",
+    "279A"
+   ],
+   "how": "stated",
+   "text": "Section 18 of the Constitution (101st Amendment) Act, 2016 required Parliament to provide by law for compensating States for GST revenue loss for five years."
+  },
+  "points": [
+   "States were guaranteed compensation for five years (July 2017 to June 2022) if GST revenue fell short.",
+   "Each State's protected revenue was its 2015–16 base revenue growing at 14% a year.",
+   "A compensation cess was charged on goods like tobacco products, pan masala, aerated drinks, coal and motor vehicles.",
+   "Cess money went into a GST Compensation Fund, used only to pay States.",
+   "When the cess fell short in 2020–22, the Centre borrowed about ₹2.69 lakh crore and passed it to States as 'back-to-back' loans, to be repaid from the cess.",
+   "The cess was extended to March 2026 to repay those loans and was wound down in 2025–26 once they were repaid."
+  ],
+  "articles": [
+   "246A",
+   "269A",
+   "270",
+   "279A"
+  ],
+  "cases": [
+   "mohit-minerals"
+  ],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 2017,
+    "text": "Enacted with the GST rollout on 1 July 2017."
+   },
+   {
+    "year": 2020,
+    "text": "Shortfall during COVID-19; Centre arranged back-to-back loans for States."
+   },
+   {
+    "year": 2022,
+    "text": "Five-year compensation period ended on 30 June 2022; cess continued to repay loans."
+   },
+   {
+    "year": 2025,
+    "text": "GST rate overhaul ended the cess on most goods from 22 September 2025."
+   },
+   {
+    "year": 2026,
+    "text": "Cess on tobacco and pan masala ended on 1 February 2026, replaced by excise duty and a Health Security se National Security Cess."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "finance-tax",
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/4d35c34c-a9bf-48ea-815b-094ba4cd61d4"
+   },
+   {
+    "t": "GST Council",
+    "u": "https://gstcouncil.gov.in/"
+   },
+   {
+    "t": "Business Today: tobacco tax regime replaces GST compensation levy (2026)",
+    "u": "https://www.businesstoday.in/personal-finance/tax/story/tobacco-tax-regime-from-february-1-excise-duty-health-cess-replace-gst-compensation-levy-513811-2026-01-31"
+   }
+  ]
+ },
+ {
+  "id": "finance-commission-1951",
+  "short": "Finance Commission Act",
+  "title": "The Finance Commission (Miscellaneous Provisions) Act, 1951",
+  "year": 1951,
+  "no": "33",
+  "u": "87347255-c3b1-4d5e-b0e5-0501409547d2",
+  "status": "In force, largely unchanged. Used to set up every Finance Commission; the Sixteenth Finance Commission's report (for 2026–31) was tabled on 1 February 2026 and kept States' share of central taxes at 41%.",
+  "summary": "This short Act fills in the details for the Finance Commission, which recommends how central tax money is shared with States. It sets the qualifications of the chairperson and members, the grounds for disqualification, and gives the Commission powers to collect evidence.",
+  "why": "Article 280 requires a Finance Commission every five years and lets Parliament decide its members' qualifications and how they are chosen. Because the Commission decides how a large share of tax revenue reaches States, it is central to fiscal federalism.",
+  "basis": {
+   "l": "",
+   "e": [],
+   "a": [
+    "280"
+   ],
+   "how": "stated",
+   "text": "Article 280(2) lets Parliament set by law the qualifications of Finance Commission members and how they are selected."
+  },
+  "points": [
+   "The chairperson must have experience in public affairs.",
+   "The four other members are chosen from people qualified to be High Court judges, or with special knowledge of government finance and accounts, wide experience in financial matters and administration, or special knowledge of economics.",
+   "A person with a financial or other interest likely to affect their work cannot be a member.",
+   "Members serve for the period the President specifies and may be reappointed.",
+   "The Commission has the powers of a civil court to summon witnesses and require documents.",
+   "It can ask any person for information it considers useful."
+  ],
+  "articles": [
+   "270",
+   "275",
+   "280",
+   "281"
+  ],
+  "cases": [],
+  "otherCases": [],
+  "history": [
+   {
+    "year": 1951,
+    "text": "Enacted; the First Finance Commission was set up the same year."
+   },
+   {
+    "year": 2020,
+    "text": "Fifteenth Finance Commission set the States' share of central taxes at 41%."
+   },
+   {
+    "year": 2026,
+    "text": "Sixteenth Finance Commission report (2026–31) tabled, keeping the 41% share and adding States' contribution to GDP to the sharing formula."
+   }
+  ],
+  "scenarios": [],
+  "themes": [
+   "finance-tax",
+   "federalism"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/87347255-c3b1-4d5e-b0e5-0501409547d2"
+   },
+   {
+    "t": "Union Budget: Sixteenth Finance Commission report",
+    "u": "https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "waqf-1995",
+  "short": "Waqf Act (UMEED Act)",
+  "title": "The Unified Waqf Management, Empowerment, Efficiency and Development Act, 1995 (formerly the Waqf Act, 1995)",
+  "year": 1995,
+  "no": "43",
+  "u": "e5128127-f278-4fea-8343-4c03e1ec34a3",
+  "status": "In force, as heavily amended and renamed by the Waqf (Amendment) Act, 2025 (in force from 8 April 2025). On 15 September 2025 the Supreme Court refused to stay the whole amendment but put some provisions on hold, including the rule that only a person practising Islam for five years can create a waqf. Final hearing on its validity was pending as of November 2026.",
+  "summary": "This Act governs waqf properties, which are properties dedicated by Muslims for religious, charitable or pious purposes. It sets up a Central Waqf Council, State Waqf Boards and Waqf Tribunals to register, manage and protect these properties and settle disputes. The 2025 amendment changed how waqf is created and proved, who sits on the Boards, and how disputes with government land are handled.",
+  "why": "Article 26 gives religious denominations the right to manage their own religious affairs and property 'in accordance with law'. This Act is that law for Muslim endowments, so the 2025 changes raise questions about religious freedom (Articles 25–26), equality (Article 14) and minority rights.",
+  "basis": {
+   "l": "III",
+   "e": [
+    "10",
+    "28"
+   ],
+   "a": [
+    "26"
+   ],
+   "how": "inferred",
+   "text": "Concurrent List entries 10 (trusts) and 28 (charitable and religious endowments and institutions) let Parliament make this law."
+  },
+  "points": [
+   "State Waqf Boards register and supervise waqf properties, and a Central Waqf Council advises governments and Boards.",
+   "Waqf Tribunals decide disputes about waqf property; since 2025 their decisions can be appealed to the High Court.",
+   "Since 2025, all waqfs must be registered on a central online portal (UMEED); the Supreme Court refused to extend the December 2025 deadline in bulk, sending applicants to the Tribunals.",
+   "Since 2025, new 'waqf by user' (land treated as waqf because of long religious use) cannot be recognised; existing registered ones are protected unless disputed or government land.",
+   "Since 2025, the Board's power to declare any property as waqf on its own inquiry was removed, and the Limitation Act now applies to waqf claims.",
+   "Since 2025, non-Muslim members can sit on the Central Council and State Boards; the Supreme Court's interim order capped this at 4 of 22 on the Council and 3 of 11 on a Board.",
+   "Government property identified as waqf is examined by a senior officer; the Supreme Court has said no one can be dispossessed or have records changed until the dispute is decided by the Tribunal."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "25",
+   "26",
+   "29",
+   "30",
+   "300A"
+  ],
+  "cases": [],
+  "otherCases": [
+   {
+    "name": "In Re: Waqf (Amendment) Act, 2025",
+    "year": 2025,
+    "note": "Interim order refusing to stay the whole Act but suspending some parts, including the five-year practice rule and the Collector's power to decide title, and capping non-Muslim members."
+   }
+  ],
+  "history": [
+   {
+    "year": 1995,
+    "text": "Enacted, replacing the Wakf Act, 1954."
+   },
+   {
+    "year": 2013,
+    "text": "Amended to strengthen Boards, bar sale of waqf property and widen Tribunal powers."
+   },
+   {
+    "year": 2025,
+    "text": "Waqf (Amendment) Act renamed the law and made major changes; challenged in the Supreme Court, which partly stayed it in September 2025."
+   }
+  ],
+  "scenarios": [
+   "practise-or-change-religion"
+  ],
+  "themes": [
+   "religion",
+   "rights"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/e5128127-f278-4fea-8343-4c03e1ec34a3"
+   },
+   {
+    "t": "Bar & Bench: Supreme Court stays key provisions of Waqf Amendment Act (2025)",
+    "u": "https://www.barandbench.com/news/litigation/supreme-court-stays-key-provisions-of-waqf-amendment-act-but-no-stay-on-registration-of-waqfs"
+   },
+   {
+    "t": "PRS: Waqf (Amendment) Bill, 2024",
+    "u": "https://prsindia.org/billtrack/the-waqf-amendment-bill-2024"
+   }
+  ]
+ },
+ {
+  "id": "places-of-worship-1991",
+  "short": "Places of Worship Act",
+  "title": "The Places of Worship (Special Provisions) Act, 1991",
+  "year": 1991,
+  "no": "42",
+  "u": "0cb5d60d-8345-4b83-a28b-70cf73b053a0",
+  "status": "In force. Its validity is under challenge in the Supreme Court (lead case: Ashwini Kumar Upadhyay v. Union of India). Since 12 December 2024 the Court has barred courts from registering new suits or ordering surveys over religious sites while it hears the case. In February 2026 the Court said it would fix a date for final hearing; the case was undecided as of November 2026.",
+  "summary": "This Act freezes the religious character of every place of worship as it stood on 15 August 1947. No one can convert a place of worship of one religion, or one section of a religion, into another, and court cases seeking to change a site's 1947 character are barred. The Ram Janmabhoomi–Babri Masjid site in Ayodhya was kept outside the Act.",
+  "why": "The Act aims to protect secularism and the freedom of religion in Articles 25–28 by preventing disputes over historical claims to religious sites. In the 2019 Ayodhya judgment the Supreme Court described it as protecting the secular features of the Constitution; its challengers argue it denies them access to courts and their own religious rights.",
+  "basis": {
+   "l": "I",
+   "e": [
+    "97"
+   ],
+   "a": [
+    "25",
+    "26",
+    "248"
+   ],
+   "how": "inferred",
+   "text": "The Act does not name its source; the Union points to its residuary power (Article 248, Union List entry 97) and Concurrent List entry 28, which challengers dispute."
+  },
+  "points": [
+   "No person may convert a place of worship of any religious denomination, or section of it, into one of a different denomination or section (s. 3).",
+   "The religious character of a place of worship as on 15 August 1947 continues as it was (s. 4(1)).",
+   "Any suit or legal proceeding about changing that character, pending in 1991, ended, and no new one can be filed (s. 4(2)).",
+   "The Ayodhya Ram Janmabhoomi–Babri Masjid dispute was excluded from the Act (s. 5).",
+   "It does not apply to ancient monuments and archaeological sites protected under the 1958 Ancient Monuments Act, or to disputes settled before the Act began.",
+   "Breaking the Act is punishable with up to three years' imprisonment and a fine (s. 6)."
+  ],
+  "articles": [
+   "14",
+   "15",
+   "25",
+   "26",
+   "29",
+   "49",
+   "51A"
+  ],
+  "cases": [
+   "ayodhya"
+  ],
+  "otherCases": [
+   {
+    "name": "Ashwini Kumar Upadhyay v. Union of India",
+    "year": 2024,
+    "note": "Pending challenge to the Act; in December 2024 the Court ordered that no new suits be registered and no surveys be ordered over religious sites until it decides."
+   }
+  ],
+  "history": [
+   {
+    "year": 1991,
+    "text": "Enacted during the Ram Janmabhoomi movement."
+   },
+   {
+    "year": 2019,
+    "text": "Ayodhya judgment praised the Act as protecting secularism."
+   },
+   {
+    "year": 2020,
+    "text": "Petitions challenging the Act filed in the Supreme Court."
+   },
+   {
+    "year": 2024,
+    "text": "Supreme Court froze new suits and surveys over religious sites (Gyanvapi, Mathura, Sambhal and others) pending its decision."
+   }
+  ],
+  "scenarios": [
+   "practise-or-change-religion"
+  ],
+  "themes": [
+   "religion"
+  ],
+  "sources": [
+   {
+    "t": "India Code: text of the Act",
+    "u": "https://indiacode.gov.in/items/0cb5d60d-8345-4b83-a28b-70cf73b053a0"
+   },
+   {
+    "t": "Supreme Court Observer: Constitutionality of the Places of Worship Act",
+    "u": "https://www.scobserver.in/cases/ashwini-kumar-upadhyay-union-of-india-constitutionality-of-the-places-of-worship-act-case-background/"
+   }
+  ]
+ }
+]

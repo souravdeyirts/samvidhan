@@ -193,6 +193,9 @@
     A.$("#gvDateForm").addEventListener("submit", ev => { ev.preventDefault(); const v = A.$("#gvDate").value; if (v) location.hash = "#/govt/date?d=" + v; });
   }
 
+  // a State's name as it was on a date (renamings; earlier units are handled through `unit`)
+  const OLD_NAMES = { kerala: [["2026-08-25", "Kerala"]], odisha: [["2011-11-01", "Orissa"]], uttarakhand: [["2007-01-01", "Uttaranchal"]], karnataka: [["1973-11-01", "Mysore"]], "tamil-nadu": [["1969-01-14", "Madras"]] };
+  const nameAt = (s, iso) => { const o = (OLD_NAMES[s.id] || []).find(([d]) => iso < d); return o ? o[1] : s.name; };
   const PORT_ORDER = ["Home Affairs", "Finance", "Defence", "External Affairs"];
   // portfolios held on a given day: drops "X (to 5 February 1973)" after that date, "Y (from 2 January 1975)" before it
   const isoOf = t => { const v = Date.parse(t + " UTC"); return isNaN(v) ? null : new Date(v).toISOString().slice(0, 10); };
@@ -328,8 +331,8 @@
     const tiles = STATES.map(s => {
       const formed = !s.formed || s.formed <= iso || (s.predecessors || []).some(p => on(p, iso));
       const pr = (prBy.get(s.id) || []).find(r => on(r, iso)), c = atDate(s.cms, iso);
-      if (!formed && !c) return `<div class="gv-tile off"><b>${e(s.name)}</b><span>Not yet formed</span></div>`;
-      return `<a class="gv-tile" href="#/govt/state/${s.id}" style="--pc:${pr ? "var(--muted)" : c ? pp(c.party).c : "var(--line)"}"><b>${e(c && c.unit ? c.unit : s.name)}</b><span>${pr ? "President's Rule" : c ? e(who(c.p).n) + " " + chip(c.party) : "No Chief Minister"}</span></a>`;
+      if (!formed && !c) return `<div class="gv-tile off"><b>${e(nameAt(s, iso))}</b><span>Not yet formed</span></div>`;
+      return `<a class="gv-tile" href="#/govt/state/${s.id}" style="--pc:${pr ? "var(--muted)" : c ? pp(c.party).c : "var(--line)"}"><b>${e(nameAt(s, iso))}</b>${c && c.unit && c.unit !== nameAt(s, iso) ? `<small class="muted">${e(c.unit)}</small>` : ""}<span>${pr ? "President's Rule" : c ? e(who(c.p).n) + " " + chip(c.party) : "No Chief Minister"}</span></a>`;
     }).join("");
     A.render(`
       ${crumbs(["Governments", "#/govt"], ["On " + fmtD(iso)])}
